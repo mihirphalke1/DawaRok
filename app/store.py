@@ -30,7 +30,7 @@ def list_samples(db):
     bill = lambda p: sample_name(p) if p.parent.name == "eval_practice" else sample_name(p).rsplit("_", 1)[0]; done = {bill(p) for sha, p in samples().items() if sha in saved}
     look = lambda p: {"fair": "Phone photo", "poor": "Poor photo", "bad": "Very poor photo"}[levels()[p.name]] if p.parent.name == "eval_practice" else "Poor photo" if p.stem.endswith("_dirty") else "Clear scan"
     have = {sha: src for sha in samples() if (src := reader.saved(sha))}; best = "patram" if "patram" in have.values() else "pretend"
-    return [{"name": sample_name(p), "bill": bill(p), "look": look(p), "source": best, "in_stock": bill(p) in done} for sha, p in samples().items() if have.get(sha) == best]
+    return [{"name": sample_name(p), "bill": bill(p), "look": look(p), "source": best, "in_stock": bill(p) in done} for sha, p in sorted(samples().items(), key=lambda x: x[1].parent.name != "eval_practice") if have.get(sha) == best]      # phone photos first
 
 
 # ---------- adding a page
