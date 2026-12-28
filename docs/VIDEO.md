@@ -22,4 +22,4 @@
 | 2:08 | Results | On 36 unseen bills, Patram alone let 11.4 percent of values through wrong and missed 11 of 50 failed batches. With the app, that was 3.6 percent and 5. No good batch was stopped. |
 | 2:23 | Second test | The test found two faults. We fixed them, and tested again on 36 new bills. Patram alone missed 9 of 49 failed batches. With the app, 1. One of the two fixes was never needed, so it is still unproven. |
 | 2:33 | Self-hosted | It runs on one small GPU: 57 seconds a page, about five and a half dollars per thousand pages. |
-| 2:43 | Limits | The bills are synthetic, and no store has used it yet. Every reply Patram gave is in the repository, and every mistake is listed. |
+| 2:43 | Limits | The bills are synthetic, and no store has used it yet. Every reply behind these results is in the repository, and every mistake is listed. |

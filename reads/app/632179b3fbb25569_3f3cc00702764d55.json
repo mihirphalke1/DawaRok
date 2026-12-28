@@ -1,0 +1,22 @@
+{
+ "source": "patram",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "page": "practice_bill001_clean.png",
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Amlodipine Tablets 5mg\", \"batch\": \"WXK2159\", \"expiry\": \"02/2029\"}, {\"sr\": \"2\", \"product\": \"ORS Powder 21g\", \"batch\": \"W6740\", \"expiry\": \"04/2028\"}, {\"sr\": \"3\", \"product\": \"Ranitidine Tablets 150mg\", \"batch\": \"D8034\", \"expiry\": \"04/2027\"}, {\"sr\": \"4\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"X1582\", \"expiry\": \"02/2027\"}, {\"sr\": \"5\", \"product\": \"Pyrimef DS Suspension\", \"batch\": \"APDS25002\", \"expiry\": \"02/2027\"}]",
+   "seconds": 13.83
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Atorvastatin Tablets 10mg\", \"batch\": \"WKH771970\", \"expiry\": \"09/2028\"}, {\"sr\": \"7\", \"product\": \"Folic Acid Tablets 5mg\", \"batch\": \"SN1792\", \"expiry\": \"09/2029\"}, {\"sr\": \"8\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"MNR18321\", \"expiry\": \"12/2029\"}, {\"sr\": \"9\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"AC4306\", \"expiry\": \"09/2027\"}, {\"sr\": \"10\", \"product\": \"Ranitidine Tablets 150mg\", \"batch\": \"ULS5060\", \"expiry\": \"09/2028\"}]",
+   "seconds": 14.27
+  },
+  {
+   "raw": "[{\"sr\": \"11\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"CF820919\", \"expiry\": \"10/2027\"}, {\"sr\": \"12\", \"product\": \"Absorbent Cotton Wool IP\", \"batch\": \"3289\", \"expiry\": \"02/2028\"}, {\"sr\": \"13\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"ATF51056\", \"expiry\": \"07/2027\"}]",
+   "seconds": 7.94
+  }
+ ]
+}

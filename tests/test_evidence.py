@@ -45,6 +45,6 @@ def test_a_batch_number_without_a_digit_is_asked_about():
 def test_a_page_with_no_second_look_says_so(db, page, monkeypatch):
     from app import reader, store
     monkeypatch.setattr(reader, "live", lambda: True); monkeypatch.setattr(store, "row_outlines", lambda *_: {})
-    monkeypatch.setattr(reader.rb, "ask", lambda *_: ('{"doc_type": "purchase_bill", "distributor": "A", "bill_no": "1", "bill_date": "01/11/2026", "total": "2.00", "rows": [{"sr": "1", "product": "Losartan Tablets 50mg", "batch": "AB12", "expiry": "01/2029", "qty": "2", "rate": "1", "amount": "2"}]}', 1.0))
+    monkeypatch.setattr(reader.rb, "ask", lambda *_: ('{"doc_type": "purchase_bill", "distributor": "SAMPLE PHARMA DISTRIBUTORS", "bill_no": "1", "bill_date": "01/11/2026", "total": "2.00", "rows": [{"sr": "1", "product": "Losartan Tablets 50mg", "batch": "AB12", "expiry": "01/2029", "qty": "2", "rate": "1", "amount": "2"}]}', 1.0))
     b = store.add_page(db, page("bill001_clean")); assert b["second"] == "none" and [d["grp"] for d in b["doubts"]] == ["unseen"]
     b = store.settle(db, b["id"], b["doubts"][0]["key"]); assert b["doubts"] == [] and store.save(db, b["id"])["status"] == "saved"

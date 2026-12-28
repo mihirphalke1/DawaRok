@@ -1,14 +1,16 @@
 import json, pathlib, shutil, sys
 import pytest
 ROOT = pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT))
-from app import base, lists, reader
+from app import base, lists, pretend, reader, store
 
 @pytest.fixture
 def db(tmp_path, monkeypatch):
-    """A fresh, empty store, checked against the bundled 60-row sample, with no Patram connected."""
+    """A store with no stock, checked against the bundled 60-row sample, with no Patram connected. It has bought from the sellers on the synthetic bills before."""
     monkeypatch.setattr(base, "DATA", tmp_path / "data"); monkeypatch.setattr(lists, "FULL", tmp_path / "none.csv")
     monkeypatch.setattr(reader, "REAL", tmp_path / "real"); monkeypatch.setattr(reader, "live", lambda: False)
-    c = base.connect(); yield c; c.close()
+    c = base.connect()
+    for name in sorted({h[0] for h in pretend.HEAD.values()}): c.execute("INSERT INTO distributors (name, name_key) VALUES (?,?)", (name, store.seller_key(name)))
+    c.commit(); yield c; c.close()
 
 @pytest.fixture(scope="session")
 def key(): return json.loads((ROOT / "bills/dev/answers.json").read_text())

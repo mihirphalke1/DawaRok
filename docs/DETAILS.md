@@ -14,6 +14,7 @@
 | Rows | a missing or repeated row number, a reply that was cut off |
 | Failed list | a batch one slip away from a failed one |
 | Medicine names | almost a known name, like “Amiodipine”. Never corrected by itself |
+| New distributor | the first bill from a name the register has never bought from, because Patram sometimes gives the buyer as the seller. Asked once |
 | Batch shape | no digit in the batch number, so it may be the maker's code |
 | Enlarged second look | the enlarged rows say something else, or there was no second look |
 

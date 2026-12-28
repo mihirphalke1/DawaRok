@@ -96,7 +96,19 @@ def seen_words(db):
 
 
 def unseen(b): return b["source"] == "patram" and b["second_state"] in ("none", "done") and not b["second"]      # no second look was possible
-def doubts(db, b, rows): return ev.find_doubts(b, rows, b["complete"], lists.current(db).check, seen=seen_words(db), second=b["second"], unseen=unseen(b))
+def seller_key(name): return clean_name(name) or name.upper()
+
+
+def new_seller(db, b):
+    """When Patram gets the distributor wrong, it gives the buyer, whose name is on the bill too. Returns and recalls depend on this name,
+    so the first bill from anyone is asked about, once. After that the register knows them."""
+    if not b["distributor"] or db.execute("SELECT 1 FROM distributors WHERE name_key = ?", (seller_key(b["distributor"]),)).fetchone(): return []
+    d = {"row_id": None, "sr": None, "grp": "distributor", "fields": ["distributor"], "sig": f"seller|{seller_key(b['distributor'])}",
+         "reasons": [{"kind": "seller", "text": f"This is the first bill from “{b['distributor']}”. Make sure it is the seller, not the buyer"}]}
+    return [d] if b["confirmed"].get("distributor") != d["sig"] else []
+
+
+def doubts(db, b, rows): return ev.find_doubts(b, rows, b["complete"], lists.current(db).check, seen=seen_words(db), second=b["second"], unseen=unseen(b)) + new_seller(db, b)
 
 
 def value_of(b, rows, d):
@@ -174,8 +186,8 @@ def _confirm(db, bid, row_id, grps, before):
     A value a person has just typed can hold a slip too. If it still looks wrong, it is asked about once more, not accepted in silence."""
     b, rows = load(db, bid); r = next((r for r in rows if r["id"] == row_id), None); target = b if row_id is None else r
     t = {**target, "confirmed": {}}; today = datetime.date.today()
-    found = ev.bill_doubts(t, rows, b["complete"], today, b["second"], unseen(b)) if row_id is None else ev.row_doubts(t, lists.current(db).check, today, seen_words(db), b["second"])
-    slip = lambda d: any(x["kind"] != "unread" for x in d["reasons"]) and any(before.get(f) != target[f] for f in d["fields"])
+    found = ev.bill_doubts(t, rows, b["complete"], today, b["second"], unseen(b)) + new_seller(db, t) if row_id is None else ev.row_doubts(t, lists.current(db).check, today, seen_words(db), b["second"])
+    slip = lambda d: any(x["kind"] not in ("unread", "seller") for x in d["reasons"]) and any(before.get(f) != target[f] for f in d["fields"])
     c = {**target["confirmed"], **{d["grp"]: d["sig"] for d in found if d["grp"] in grps and not slip(d)}}
     db.execute(f"UPDATE {'bills' if row_id is None else 'bill_rows'} SET confirmed = ? WHERE id = ?", (json.dumps(c, ensure_ascii=False), target["id"]))
 
@@ -252,7 +264,7 @@ def save(db, bid, another_page=False, without_second=False):
         if b["second_state"] in ("waiting", "failed") and not without_second: raise Problem(409, "Patram has not finished its second look at the rows.", "second_look")
         left = doubts(db, b, rows)
         if left: raise Problem(409, f"{len(left)} question{'s are' if len(left) > 1 else ' is'} still open.", "open")
-        key = clean_name(b["distributor"]) or b["distributor"].upper()
+        key = seller_key(b["distributor"])
         db.execute("INSERT OR IGNORE INTO distributors (name, name_key) VALUES (?,?)", (b["distributor"], key))
         did = db.execute("SELECT id FROM distributors WHERE name_key = ?", (key,)).fetchone()["id"]
         twin = db.execute("SELECT id FROM bills WHERE status = 'saved' AND distributor_id = ? AND UPPER(bill_no) = UPPER(?)", (did, b["bill_no"])).fetchone()

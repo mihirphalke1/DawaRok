@@ -172,7 +172,7 @@ function Question({ d, bill, busy, act, place, paper }: { d: Doubt; bill: B; bus
       {missing ? (
         <Cells fields={CELLS} start={{}} busy={busy} submit={`Add row ${missing}`} first onSubmit={(v) => act("/rows", "POST", { sr: missing, values: v })}>{plain("No row is missing", false)}</Cells>
       ) : d.fields.length ? (
-        <Cells fields={d.fields} start={row ?? bill} rest={row} busy={busy} submit="Save change" keep={row?.changed.some((c) => d.fields.includes(c)) || row?.added ? "It is printed like this" : "Keep as read"} first onSubmit={settle}>
+        <Cells fields={d.fields} start={row ?? bill} rest={row} busy={busy} submit="Save change" keep={row?.changed.some((c) => d.fields.includes(c)) || row?.added ? "It is printed like this" : d.reasons.some((r) => r.kind === "seller") ? "Yes, this is the seller" : "Keep as read"} first onSubmit={settle}>
           {bigger && field && <button type="button" className="btn" disabled={busy} onClick={() => void settle({ [field]: bigger })}>Use {field === "product" ? "the enlarged reading" : <span className={field === "batch" ? "batch" : ""}>{bigger}</span>}</button>}
           {(d.grp === "batch" || d.grp === "expiry") && <button type="button" className="btn" disabled={busy} onClick={() => void settle({ [d.grp]: "" })}>Not printed</button>}
           {d.grp === "total" && !bill.total && plain("No total printed", false)}

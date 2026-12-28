@@ -1,0 +1,18 @@
+{
+ "source": "patram",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "page": "bill002_clean.png",
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Amlodipine Tablets 5mg\", \"batch\": \"V00921\", \"expiry\": \"May-29\"}, {\"sr\": \"2\", \"product\": \"ORS Powder 21g\", \"batch\": \"N9518\", \"expiry\": \"Oct-29\"}, {\"sr\": \"3\", \"product\": \"Losartan Tablets 50mg\", \"batch\": \"BN54935\", \"expiry\": \"Jun-27\"}, {\"sr\": \"4\", \"product\": \"ORS Powder 21g\", \"batch\": \"AE85142\", \"expiry\": \"Jul-27\"}, {\"sr\": \"5\", \"product\": \"Flupirtine Maleate and Paracetamol Tablets\", \"batch\": \"T26H297\", \"expiry\": \"Jul-28\"}, {\"sr\": \"6\", \"product\": \"Ondansetron Hydrochloride Injection IP\", \"batch\": \"NON09\", \"expiry\": \"Jun-28\"}]",
+   "seconds": 15.74
+  },
+  {
+   "raw": "[{\"sr\": \"7\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"C9276\", \"expiry\": \"Jun-28\"}, {\"sr\": \"8\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"V774573\", \"expiry\": \"Feb-28\"}, {\"sr\": \"9\", \"product\": \"Ranitidine Tablets 150mg\", \"batch\": \"U15905\", \"expiry\": \"Feb-29\"}, {\"sr\": \"10\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"MCV7806\", \"expiry\": \"Jul-27\"}, {\"sr\": \"11\", \"product\": \"Ranitidine Tablets 150mg\", \"batch\": \"D411271\", \"expiry\": \"Sep-28\"}, {\"sr\": \"12\", \"product\": \"Folic Acid Tablets 5mg\", \"batch\": \"GE00925\", \"expiry\": \"Jul-28\"}]",
+   "seconds": 15.9
+  }
+ ]
+}

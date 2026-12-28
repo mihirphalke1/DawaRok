@@ -46,7 +46,7 @@ We then drew 36 new bills in six new layouts (2,064 values, 49 failed batches), 
 | The app as first tested | 32 (1.6%) | 15.3% | 1 of 49 |
 | **The app now** | **30 (1.5%)** | 15.7% | **1 of 49** |
 
-The app held up. The "no second look" fix was needed on one page and caught both wrong batch numbers there. The maker's code fix is still unproven, because Patram did not make that mistake once on these pages. No good batch was stopped. The new pages were easier for Patram, so this is not a before and after.
+The app held up. The "no second look" fix was needed on one page and caught both wrong batch numbers there. The maker's code fix is still unproven, because Patram did not make that mistake once on these pages. No good batch was stopped. The new pages were easier for Patram, so this is not a before and after. In both tests, every wrong distributor name was the buyer's. The app now asks once about each distributor it has not bought from before. That came after the tests and is not in these numbers.
 
 ## Speed, cost and quantisation
 | On Tesla T4 GPUs | Time a page | Pages a minute | Cost per 1,000 pages |
@@ -59,4 +59,4 @@ On the second test, 4-bit took 63 s a page ($6.11). Cost is at $0.35 per T4 hour
 ## What it cannot do yet
 The bills are synthetic: real ones bring handwriting, carbon copies and thermal print. No store has used it yet. More than half of its questions are about values that were right. There is no login. The pack scanner has not met real packs. Next: ten real bills with permission, one store for a month, and fewer needless questions on discounts and GST.
 
-**Check it yourself:** every reply Patram gave is in the repository, and one command rebuilds each table with no GPU and no key. Every value Patram got wrong is listed, with what caught it or that nothing did.
+**Check it yourself:** every reply behind these tables is in the repository, and one command rebuilds each table with no GPU and no key. Every value Patram got wrong is listed, with what caught it or that nothing did.

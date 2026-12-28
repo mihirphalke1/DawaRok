@@ -165,3 +165,17 @@ def test_a_bill_is_not_saved_in_silence_without_its_second_look(db, page, monkey
     assert e.value.code == "second_look" and store.save(db, b["id"], without_second=True)["status"] == "saved"
 
 def test_a_pretend_read_never_gets_a_second_look(db, page): b = store.add_page(db, page("bill001_dirty")); assert b["second"] == "none" == store.second_look(db, b["id"])["second"]
+
+
+def test_the_first_bill_from_a_seller_is_asked_about_once(db, page):
+    db.execute("DELETE FROM distributors"); db.commit(); b = store.add_page(db, page("bill005_clean")); assert [(d["grp"], d["reasons"][0]["kind"]) for d in b["doubts"]] == [("distributor", "seller")]
+    with pytest.raises(store.Problem): store.save(db, b["id"])
+    b = store.settle(db, b["id"], "bill:distributor"); assert b["doubts"] == []; store.save(db, b["id"])
+    b = store.add_page(db, page("bill001_clean")); assert b["distributor"] == "SAMPLE PHARMA DISTRIBUTORS" and not any(d["grp"] == "distributor" for d in b["doubts"])      # known now
+
+def test_the_buyer_read_as_the_seller_is_caught(db, page):
+    b = store.add_page(db, page("bill005_clean")); assert b["doubts"] == []
+    b = store.edit_header(db, b["id"], {"distributor": "Sample Hospital Store"}); assert b["doubts"] == []      # a person typed it, so it is not questioned
+    db.execute("UPDATE bills SET distributor = 'Sample Hospital Store', confirmed = '{}' WHERE id = ?", (b["id"],)); db.commit(); b = store.view(db, b["id"]); d = b["doubts"][0]
+    assert d["fields"] == ["distributor"] and "not the buyer" in d["reasons"][0]["text"]
+    b = store.settle(db, b["id"], d["key"], {"distributor": "A SELLER NEVER SEEN BEFORE"}); assert b["doubts"] == [] and b["distributor"] == "A SELLER NEVER SEEN BEFORE"      # typed from the paper: not asked twice

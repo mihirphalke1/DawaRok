@@ -24,6 +24,7 @@ Pages where the rows could not be found: test2_009. Time for the app's read and 
 - **The maker code fix is still unproven.** 18 of these 36 pages have a maker column, and Patram did not once give the maker's code as the batch number, so the new check never fired. It also asked nothing needlessly. We cannot say from this test that it works.
 - **The one missed batch** was read as `14020115` in both looks. The paper says `24020111`. When Patram makes the same mistake twice, nothing here notices.
 - **Bad photos are the problem.** 21 of the 30 mistakes nobody was asked about are on the 12 bad pages, and only 2 are on the 12 fair ones. Half of the 30 are batch numbers, mostly look-alikes such as O for 0.
+- **A third fault, fixed after this test.** Every wrong distributor name in both tests was the buyer's name, and nobody was asked. The register now asks once about each distributor it has never bought from (`app/store.py`). That is not in these tables, and it is not tested on new pages.
 - These pages were easier for Patram than those of the first test, so the two tables should not be read as an improvement from one to the other.
 - **What changed after the freeze.** `app/lists.py` and `app/reader.py` changed only for the public demo: where files are kept, and remembering an answer instead of working it out again. `eval/second_test.py` gained only the line that adds this section. The frozen version (commit `976cb73`) gives the same tables from the same replies.
 

@@ -1,0 +1,18 @@
+{
+ "source": "patram",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "page": "bill005_dirty.png",
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Domperidone Tablets 10mg\", \"batch\": \"SUF733426\", \"expiry\": \"04/29\"}, {\"sr\": \"2\", \"product\": \"Cefixime Tablets IP\", \"batch\": \"25460922\", \"expiry\": \"04/27\"}, {\"sr\": \"3\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"KWW7161\", \"expiry\": \"08/29\"}, {\"sr\": \"4\", \"product\": \"Folic Acid Tablets 5mg\", \"batch\": \"P41784\", \"expiry\": \"07/28\"}, {\"sr\": \"5\", \"product\": \"Losartan Tablets 50mg\", \"batch\": \"RBE40105\", \"expiry\": \"11/27\"}]",
+   "seconds": 13.56
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"XPG16034\", \"expiry\": \"03/28\"}, {\"sr\": \"7\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"MH73599\", \"expiry\": \"01/27\"}, {\"sr\": \"8\", \"product\": \"Paracetamol Syrup 60ml\", \"batch\": \"UF3871\", \"expiry\": \"01/27\"}, {\"sr\": \"9\", \"product\": \"Domperidone Tablets 10mg\", \"batch\": \"BHC63055\", \"expiry\": \"01/27\"}, {\"sr\": \"10\", \"product\": \"Metformin Tablets 500mg\", \"batch\": \"D67686\", \"expiry\": \"06/28\"}]",
+   "seconds": 13.75
+  }
+ ]
+}

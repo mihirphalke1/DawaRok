@@ -1,0 +1,18 @@
+{
+ "source": "patram",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "page": "bill003_clean.png",
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Ibuprofen Tablets 400mg\", \"batch\": \"BN93333\", \"expiry\": \"05/2029\"}, {\"sr\": \"2\", \"product\": \"Ondansetron Hydrochloride Injection IP\", \"batch\": \"NON89\", \"expiry\": \"06/2028\"}, {\"sr\": \"3\", \"product\": \"Ranitidine Tablets 150mg\", \"batch\": \"K50062\", \"expiry\": \"08/2028\"}, {\"sr\": \"4\", \"product\": \"Amlodipine Tablets 5mg\", \"batch\": \"M09179\", \"expiry\": \"05/2028\"}, {\"sr\": \"5\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"FVC039898\", \"expiry\": \"12/2029\"}, {\"sr\": \"6\", \"product\": \"Metformin Tablets 500mg\", \"batch\": \"DSR76442\", \"expiry\": \"09/2028\"}]",
+   "seconds": 16.37
+  },
+  {
+   "raw": "[{\"sr\": \"7\", \"product\": \"Lorazepam Tablets IP 2 mg\", \"batch\": \"4660\", \"expiry\": \"02/2030\"}, {\"sr\": \"8\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"WXA311283\", \"expiry\": \"03/2028\"}, {\"sr\": \"9\", \"product\": \"Loperamide Hydrochloride Tablets IP 2 mg\", \"batch\": \"LOP25014\", \"expiry\": \"01/2029\"}, {\"sr\": \"10\", \"product\": \"Paracetamol Syrup 60ml\", \"batch\": \"VWW724424\", \"expiry\": \"10/2029\"}, {\"sr\": \"11\", \"product\": \"Losartan Tablets 50mg\", \"batch\": \"W635722\", \"expiry\": \"09/2028\"}]",
+   "seconds": 14.31
+  }
+ ]
+}

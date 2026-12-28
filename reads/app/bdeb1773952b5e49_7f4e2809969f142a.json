@@ -1,0 +1,10 @@
+{
+ "source": "patram",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "page": "bill003_clean.png",
+ "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"DEMO MEDICAL AGENCIES\", \"bill_no\": \"T1-003\", \"bill_date\": \"23/11/2026\", \"rows\": [{\"sr\": 1, \"product\": \"Ibuprofen Tablets 400mg\", \"batch\": \"BN93333\", \"expiry\": \"05/2029\", \"qty\": 20, \"rate\": 68.85, \"amount\": 1377.0}, {\"sr\": 2, \"product\": \"Ondansetron Hydrochloride Injection IP\", \"batch\": \"NON89\", \"expiry\": \"06/2028\", \"qty\": 20, \"rate\": 48.07, \"amount\": 961.4}, {\"sr\": 3, \"product\": \"Ranitidine Tablets 150mg\", \"batch\": \"K50062\", \"expiry\": \"08/2028\", \"qty\": 50, \"rate\": 165.0, \"amount\": 8250.0}, {\"sr\": 4, \"product\": \"Amlodipine Tablets 5mg\", \"batch\": \"M09179\", \"expiry\": \"05/2028\", \"qty\": 10, \"rate\": 137.1, \"amount\": 1371.0}, {\"sr\": 5, \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"FVC039898\", \"expiry\": \"12/2029\", \"qty\": 20, \"rate\": 40.42, \"amount\": 808.4}, {\"sr\": 6, \"product\": \"Metformin Tablets 500mg\", \"batch\": \"DSR76442\", \"expiry\": \"09/2028\", \"qty\": 50, \"rate\": 9.98, \"amount\": 499.0}, {\"sr\": 7, \"product\": \"Lorazepam Tablets IP 2 mg\", \"batch\": \"4660\", \"expiry\": \"02/2030\", \"qty\": 20, \"rate\": 54.95, \"amount\": 1099.0}, {\"sr\": 8, \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"WXA311283\", \"expiry\": \"03/2028\", \"qty\": 100, \"rate\": 24.24, \"amount\": 2424.0}, {\"sr\": 9, \"product\": \"Loperamide Hydrochloride Tablets IP 2 mg\", \"batch\": \"LOP25014\", \"expiry\": \"01/2029\", \"qty\": 10, \"rate\": 40.32, \"amount\": 403.2}, {\"sr\": 10, \"product\": \"Paracetamol Syrup 60ml\", \"batch\": \"VWW724424\", \"expiry\": \"10/2029\", \"qty\": 30, \"rate\": 184.97, \"amount\": 5549.1}, {\"sr\": 11, \"product\": \"Losartan Tablets 50mg\", \"batch\": \"W635722\", \"expiry\": \"09/2028\", \"qty\": 30, \"rate\": 38.06, \"amount\": 1141.8}], \"total\": 23883.9}",
+ "seconds": 51.68
+}

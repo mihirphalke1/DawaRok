@@ -78,7 +78,7 @@ def test_one_batch_from_two_distributors_goes_back_to_each_only_what_they_suppli
     def bill(who, no, qty):
         pid = db.execute("INSERT INTO page_reads (image_sha, image_file, source, prompt_sig, raw, complete) VALUES (?, 'f', 'pretend', 'p', '{}', 1)", (no,)).lastrowid
         bid = db.execute("INSERT INTO bills (page_read_id, distributor, bill_no, bill_date, total) VALUES (?,?,?, '01/11/2026', ?)", (pid, who, no, f"{qty * 2}.00")).lastrowid
-        db.execute("INSERT INTO bill_rows (bill_id, pos, sr, product, batch, expiry, qty, rate, amount) VALUES (?,1,'1','Cetirizine Tablets 10mg','AB1234','01/2027',?,'2.00',?)", (bid, str(qty), f"{qty * 2}.00")); store.save(db, bid)
+        db.execute("INSERT INTO bill_rows (bill_id, pos, sr, product, batch, expiry, qty, rate, amount) VALUES (?,1,'1','Cetirizine Tablets 10mg','AB1234','01/2027',?,'2.00',?)", (bid, str(qty), f"{qty * 2}.00")); store.settle(db, bid, "bill:distributor"); store.save(db, bid)
     bill("ALPHA", "A1", 10); bill("BETA", "B1", 30); l = by(db, "AB1234"); ds = {s["distributor"]: s["distributor_id"] for s in l["sources"]}; assert l["left"] == 40
     a, b = returns.start(db, ds["ALPHA"], [l["id"]]), returns.start(db, ds["BETA"], [l["id"]]); assert (a["lines"][0]["qty"], b["lines"][0]["qty"], a["worth"], b["worth"]) == (10, 30, "20.00", "60.00")
     returns.send(db, a["id"]); returns.send(db, b["id"]); assert by(db, "AB1234")["left"] == 0 and code(returns.start, db, ds["ALPHA"], [l["id"]]) == "empty"

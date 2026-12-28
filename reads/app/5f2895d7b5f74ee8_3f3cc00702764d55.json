@@ -1,0 +1,22 @@
+{
+ "source": "patram",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "page": "bill004_dirty.png",
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"XMB62991\", \"expiry\": \"Nov-29\"}, {\"sr\": \"2\", \"product\": \"ORS Powder 21g\", \"batch\": \"X99394\", \"expiry\": \"Aug-29\"}, {\"sr\": \"3\", \"product\": \"Cefpodoxime & Potassium Clavulanate tablets\", \"batch\": \"VT260343\", \"expiry\": \"Oct-27\"}, {\"sr\": \"4\", \"product\": \"Ibuprofen Tablets 400mg\", \"batch\": \"FES9550\", \"expiry\": \"Apr-29\"}, {\"sr\": \"5\", \"product\": \"Salbutamol Sulphate Tablets IP 4mg\", \"batch\": \"SST25006\", \"expiry\": \"Aug-27\"}]",
+   "seconds": 14.17
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"NF488134\", \"expiry\": \"Apr-27\"}, {\"sr\": \"7\", \"product\": \"Losartan Tablets 50mg\", \"batch\": \"UW1759\", \"expiry\": \"Nov-29\"}, {\"sr\": \"8\", \"product\": \"Paracetamol Syrup 60ml\", \"batch\": \"UKR317353\", \"expiry\": \"Nov-29\"}, {\"sr\": \"9\", \"product\": \"Domperidone Tablets 10mg\", \"batch\": \"HN67771\", \"expiry\": \"Oct-28\"}, {\"sr\": \"10\", \"product\": \"Folic Acid Tablets 5mg\", \"batch\": \"XGD615659\", \"expiry\": \"Oct-28\"}]",
+   "seconds": 13.78
+  },
+  {
+   "raw": "[{\"sr\": \"11\", \"product\": \"Folic Acid Tablets 5mg\", \"batch\": \"BXE207173\", \"expiry\": \"Mar-28\"}, {\"sr\": \"12\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"G74634\", \"expiry\": \"Aug-28\"}, {\"sr\": \"13\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"MS00417\", \"expiry\": \"Dec-27\"}]",
+   "seconds": 7.99
+  }
+ ]
+}

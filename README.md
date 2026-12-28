@@ -78,6 +78,8 @@ No single kind of evidence does it. Bill maths catches prices but never a batch 
 
 The app held up on new pages. The "no second look" fix was needed on one page, and caught both wrong batch numbers there. **The maker code fix is still unproven:** half of the new bills have a maker column, but Patram did not make that mistake once. These pages were also easier for Patram, so the two tables are not a before and after.
 
+After both tests we fixed one more thing they showed: every wrong distributor name was the buyer's. The app now asks once about each distributor it has not bought from before. That is not in these numbers.
+
 **Speed and cost** for both looks at a page, at $0.35 per T4 hour:
 
 | | Time a page | Pages a minute | Cost per 1,000 pages |
@@ -111,7 +113,7 @@ To read the pages again on Kaggle's free GPUs, see `kaggle/eval_pages.ipynb` and
 | `web/` | the phone and desktop app, in React |
 | `serve/` | runs Patram 1.5 on your own GPU |
 | `eval/` | the tests: how pages are drawn, frozen and scored |
-| `bills/`, `reads/` | synthetic bills, and every reply Patram gave |
+| `bills/`, `reads/` | synthetic bills, and every reply behind the test results |
 | `docs/` | [how it works in detail](docs/DETAILS.md), [the two-page write-up](docs/WRITEUP.md) |
 
 Tests: `.venv/bin/python -m pytest tests`
