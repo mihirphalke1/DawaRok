@@ -1,0 +1,35 @@
+{
+ "page": "test2_024.jpg",
+ "sha": "8f8d3d204373576a682d01637f7c3c0887a0cc7d3823b5b3439c6402603c5fbe",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 26.34,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Aspirin Tablets IP 150mg\", \"batch\": \"TAS75011AL\", \"expiry\": \"May-27\"}, {\"sr\": \"2\", \"product\": \"Torsemide Tablets 10mg\", \"batch\": \"Y56333\", \"expiry\": \"Dec-28\"}, {\"sr\": \"3\", \"product\": \"Heparin Injection 5ml\", \"batch\": \"V43Y975\", \"expiry\": \"Dec-29\"}, {\"sr\": \"4\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"PQ5112\", \"expiry\": \"May-28\"}, {\"sr\": \"5\", \"product\": \"Pantoprazole for Injection IP 40 mg\", \"batch\": \"25GF05A\", \"expiry\": \"May-27\"}]",
+   "seconds": 12.16,
+   "tokens_in": 1309,
+   "tokens_out": 184,
+   "size": [
+    1800,
+    252
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Levocetirizine Tablets 5mg\", \"batch\": \"NEV24G30\", \"expiry\": \"Apr-28\"}, {\"sr\": \"7\", \"product\": \"Pregabalin Capsules 75mg\", \"batch\": \"436489\", \"expiry\": \"May-29\"}, {\"sr\": \"8\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"KP-88341\", \"expiry\": \"Feb-28\"}, {\"sr\": \"9\", \"product\": \"Spironolactone Tablets 25mg\", \"batch\": \"T72972\", \"expiry\": \"May-27\"}, {\"sr\": \"10\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"G00W707\", \"expiry\": \"Jul-28\"}]",
+   "seconds": 12.37,
+   "tokens_in": 1309,
+   "tokens_out": 188,
+   "size": [
+    1800,
+    252
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

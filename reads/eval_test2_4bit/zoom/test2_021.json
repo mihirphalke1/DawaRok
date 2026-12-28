@@ -1,0 +1,35 @@
+{
+ "page": "test2_021.jpg",
+ "sha": "0b344b932f2d40242fa97fcc3327428a703975c89098952a3b919de02d3deaae",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 26.1,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"H69T559\", \"expiry\": \"10/28\"}, {\"sr\": \"2\", \"product\": \"Levocetirizine Tablets 5mg\", \"batch\": \"MLI84028\", \"expiry\": \"06/28\"}, {\"sr\": \"3\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"9504I\", \"expiry\": \"09/28\"}, {\"sr\": \"4\", \"product\": \"Ramipril Tablets IP 2.5 mg\", \"batch\": \"TA26161\", \"expiry\": \"03/28\"}, {\"sr\": \"5\", \"product\": \"Ciprofloxacin HCl Tablets I.P\", \"batch\": \"CXHDT5006\", \"expiry\": \"03/28\"}]",
+   "seconds": 12.32,
+   "tokens_in": 1309,
+   "tokens_out": 188,
+   "size": [
+    1800,
+    222
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Dexamethasone Injection 2ml\", \"batch\": \"WG-20839\", \"expiry\": \"03/29\"}, {\"sr\": \"7\", \"product\": \"Albendazole Tablets 400mg\", \"batch\": \"0127X\", \"expiry\": \"11/27\"}, {\"sr\": \"8\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"D89966\", \"expiry\": \"01/29\"}, {\"sr\": \"9\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"FRO25196\", \"expiry\": \"01/27\"}, {\"sr\": \"10\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"0838P\", \"expiry\": \"11/29\"}]",
+   "seconds": 12.06,
+   "tokens_in": 1309,
+   "tokens_out": 183,
+   "size": [
+    1800,
+    222
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

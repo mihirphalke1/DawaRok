@@ -1,0 +1,25 @@
+{
+ "page": "test2_026.jpg",
+ "sha": "d869b3e8db5044aa58543f733a54fdbd74031db3d129e8526f13d14d65a11f87",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 43.17,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"PROTOTYPE MEDICOS\", \"bill_no\": \"E991/026\", \"bill_date\": \"05/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Sucralfate Suspension 200ml\", \"batch\": \"KLX24548\", \"expiry\": \"03/2028\", \"qty\": \"30\", \"rate\": \"45.90\", \"amount\": \"1377.00\"}, {\"sr\": \"2\", \"product\": \"Sucralfate Suspension 200ml\", \"batch\": \"8114Z\", \"expiry\": \"08/2027\", \"qty\": \"100\", \"rate\": \"233.29\", \"amount\": \"23329.00\"}, {\"sr\": \"3\", \"product\": \"Levocetirizine Tablets 5mg\", \"batch\": \"XL-59963\", \"expiry\": \"03/2028\", \"qty\": \"100\", \"rate\": \"310.18\", \"amount\": \"31018.00\"}, {\"sr\": \"4\", \"product\": \"Carvedilol Tablets 6.25mg\", \"batch\": \"KAG08988\", \"expiry\": \"10/2027\", \"qty\": \"5\", \"rate\": \"216.77\", \"amount\": \"1083.85\"}, {\"sr\": \"5\", \"product\": \"Mupirocin Ointment 5g\", \"batch\": \"HAA73296\", \"expiry\": \"03/2027\", \"qty\": \"30\", \"rate\": \"252.25\", \"amount\": \"7567.50\"}, {\"sr\": \"6\", \"product\": \"Bicyclomine Hydrochloride & Paracetamol Tablets\", \"batch\": \"26005005\", \"expiry\": \"11/2027\", \"qty\": \"20\", \"rate\": \"308.77\", \"amount\": \"6175.40\"}, {\"sr\": \"7\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"050M525\", \"expiry\": \"03/2027\", \"qty\": \"30\", \"rate\": \"172.33\", \"amount\": \"5169.90\"}, {\"sr\": \"8\", \"product\": \"Glimepiride Tablets IP 1mg\", \"batch\": \"M26799025\", \"expiry\": \"08/2027\", \"qty\": \"25\", \"rate\": \"77.82\", \"amount\": \"1945.50\"}, {\"sr\": \"9\", \"product\": \"Budesonide Inhaler 200mcg\", \"batch\": \"2007W\", \"expiry\": \"07/2028\", \"qty\": \"30\", \"rate\": \"17.17\", \"amount\": \"515.10\"}, {\"sr\": \"10\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"N24275\", \"expiry\": \"08/2029\", \"qty\": \"5\", \"rate\": \"381.12\", \"amount\": \"1905.60\"}], \"total\": \"80086.85\"}",
+   "seconds": 43.17,
+   "tokens_in": 1793,
+   "tokens_out": 665,
+   "size": [
+    1080,
+    729
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

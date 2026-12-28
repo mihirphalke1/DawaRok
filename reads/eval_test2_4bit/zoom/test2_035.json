@@ -1,0 +1,35 @@
+{
+ "page": "test2_035.jpg",
+ "sha": "b78d25a1ea9fc5dff6941374fc7dfb011c4bbe6e56e982a79ebf96f4216ca2d3",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 22.03,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Torsamide Tablets 10mg\", \"batch\": \"LZK70480\", \"expiry\": \"04/2020\"}, {\"sr\": \"2\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"G85U086\", \"expiry\": \"03/2020\"}, {\"sr\": \"3\", \"product\": \"Tramadol Injection 2ml\", \"batch\": \"7057O\", \"expiry\": \"07/2028\"}, {\"sr\": \"4\", \"product\": \"Ramipril Tablets 5mg\", \"batch\": \"OG-50888\", \"expiry\": \"03/2027\"}]",
+   "seconds": 10.08,
+   "tokens_in": 1309,
+   "tokens_out": 149,
+   "size": [
+    1800,
+    215
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Cefixime and Azithromycin Tablets 250mg\", \"batch\": \"GNT451H\", \"expiry\": \"02/2027\"}, {\"sr\": \"6\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"873643\", \"expiry\": \"10/2020\"}, {\"sr\": \"7\", \"product\": \"Colecalciferol Drops\", \"batch\": \"26XJFD008\", \"expiry\": \"00/2027\"}, {\"sr\": \"8\", \"product\": \"Pregabalin Capsules 75mg\", \"batch\": \"EG8000\", \"expiry\": \"00/2020\"}]",
+   "seconds": 10.25,
+   "tokens_in": 1309,
+   "tokens_out": 152,
+   "size": [
+    1800,
+    215
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "test2_033.jpg",
+ "sha": "12d7bfac6ecec166b0513ca489468e011c0324e72d134e17b45efc1d3e8cbf79",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 25.86,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Budesonide Inhaler 200mcg\", \"batch\": \"049213\", \"expiry\": \"08/28\"}, {\"sr\": \"2\", \"product\": \"Carvedilol Tablets 6.25mg\", \"batch\": \"BRE620\", \"expiry\": \"06/28\"}, {\"sr\": \"3\", \"product\": \"Folic Acid Tablets IP\", \"batch\": \"FOL1T6010\", \"expiry\": \"09/27\"}, {\"sr\": \"4\", \"product\": \"Pregabalin Capsules 75mg\", \"batch\": \"000303\", \"expiry\": \"04/27\"}, {\"sr\": \"5\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"P62764\", \"expiry\": \"04/28\"}]",
+   "seconds": 11.9,
+   "tokens_in": 1309,
+   "tokens_out": 180,
+   "size": [
+    1800,
+    233
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Paracetamol Tablets 500mg\", \"batch\": \"QM-30969\", \"expiry\": \"03/28\"}, {\"sr\": \"7\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"H18882\", \"expiry\": \"11/28\"}, {\"sr\": \"8\", \"product\": \"Mupirocin Ointment 5g\", \"batch\": \"J57K463\", \"expiry\": \"10/28\"}, {\"sr\": \"9\", \"product\": \"Glimepiride Tablets 1mg\", \"batch\": \"H18882\", \"expiry\": \"03/28\"}, {\"sr\": \"10\", \"product\": \"Sitagliptin Tablets 100mg\", \"batch\": \"JX-64382\", \"expiry\": \"12/27\"}]",
+   "seconds": 12.17,
+   "tokens_in": 1309,
+   "tokens_out": 185,
+   "size": [
+    1800,
+    233
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

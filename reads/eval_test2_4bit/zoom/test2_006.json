@@ -1,0 +1,35 @@
+{
+ "page": "test2_006.jpg",
+ "sha": "7527b61511eb598c8cb51c633f479a7bd0a0a450a8755de3d80d87ecf3c3831c",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 26.62,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Tapentadol Hydrochloride Tablets\", \"batch\": \"T065J15\", \"expiry\": \"Dec-27\"}, {\"sr\": \"2\", \"product\": \"Levocetirizine Tablets 5mg\", \"batch\": \"OI-79451\", \"expiry\": \"May-28\"}, {\"sr\": \"3\", \"product\": \"Povidone Iodine Solution 100ml\", \"batch\": \"EG2660\", \"expiry\": \"Feb-28\"}, {\"sr\": \"4\", \"product\": \"Amoxycillin & Potassium Clavulanate Tablets IP\", \"batch\": \"CT25663\", \"expiry\": \"Apr-27\"}, {\"sr\": \"5\", \"product\": \"Heparin Injection 5ml\", \"batch\": \"TEN42E38\", \"expiry\": \"Jan-27\"}]",
+   "seconds": 12.5,
+   "tokens_in": 1309,
+   "tokens_out": 190,
+   "size": [
+    1800,
+    246
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"UI5127\", \"expiry\": \"Nov-27\"}, {\"sr\": \"7\", \"product\": \"Amoxicillin , Cloxacillin and Lactic Acid Bacillus Capsules\", \"batch\": \"BCC25032\", \"expiry\": \"May-27\"}, {\"sr\": \"8\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"R01Y066\", \"expiry\": \"Nov-27\"}, {\"sr\": \"9\", \"product\": \"Fexofenadine Tablets 120mg\", \"batch\": \"R45V243\", \"expiry\": \"Apr-28\"}, {\"sr\": \"10\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"PN8167\", \"expiry\": \"Jun-29\"}]",
+   "seconds": 12.35,
+   "tokens_in": 1309,
+   "tokens_out": 187,
+   "size": [
+    1800,
+    246
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

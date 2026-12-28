@@ -1,0 +1,35 @@
+{
+ "page": "test2_031.jpg",
+ "sha": "d6937cb26d40de54d7a6586a969c27d89aff96f36f8197f19f86512c46f42255",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 18.46,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"FYN0\", \"batch\": \"OD7380\", \"expiry\": \"01/27\"}, {\"sr\": \"2\", \"product\": \"EVRM\", \"batch\": \"560722\", \"expiry\": \"12/29\"}, {\"sr\": \"3\", \"product\": \"CEDR\", \"batch\": \"BIV020\", \"expiry\": \"07/27\"}, {\"sr\": \"4\", \"product\": \"EVRM\", \"batch\": \"1617460\", \"expiry\": \"07/26\"}]",
+   "seconds": 8.42,
+   "tokens_in": 1309,
+   "tokens_out": 119,
+   "size": [
+    1800,
+    200
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"DNPL Bisoprolol Tablets 5mg\", \"batch\": \"TJ3980\", \"expiry\": \"04/28\"}, {\"sr\": \"6\", \"product\": \"DNPL Sitagliptin Tablets 100mg\", \"batch\": \"WA9032\", \"expiry\": \"04/28\"}, {\"sr\": \"7\", \"product\": \"EVRM Pantoprazole Granule Resistant Tablets IP\", \"batch\": \"HT25203\", \"expiry\": \"04/28\"}]",
+   "seconds": 8.4,
+   "tokens_in": 1309,
+   "tokens_out": 118,
+   "size": [
+    1800,
+    160
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

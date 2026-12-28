@@ -1,0 +1,25 @@
+{
+ "page": "test2_001.jpg",
+ "sha": "c7cfde5cc2a13951727329b9308a99854725c387c919d43770da1a2f873f4193",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 32.42,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"OUTLINE HEALTH SUPPLIES\", \"bill_no\": \"E646/001\", \"bill_date\": \"08/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Povidone Iodine Solution 100ml\", \"batch\": \"QJM60H13\", \"expiry\": \"03/29\", \"qty\": \"30\", \"rate\": \"9.26\", \"amount\": \"277.80\"}, {\"sr\": \"2\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"941175\", \"expiry\": \"03/29\", \"qty\": \"30\", \"rate\": \"142.95\", \"amount\": \"4288.50\"}, {\"sr\": \"3\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"DG-24344\", \"expiry\": \"06/29\", \"qty\": \"10\", \"rate\": \"322.33\", \"amount\": \"3223.30\"}, {\"sr\": \"4\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"6195V\", \"expiry\": \"12/29\", \"qty\": \"50\", \"rate\": \"108.37\", \"amount\": \"5418.50\"}, {\"sr\": \"5\", \"product\": \"Albendazole Tablets 400mg\", \"batch\": \"AKZ28023\", \"expiry\": \"12/29\", \"qty\": \"20\", \"rate\": \"388.27\", \"amount\": \"7765.40\"}, {\"sr\": \"6\", \"product\": \"Pantoprazole Tablets IP\", \"batch\": \"T3006\", \"expiry\": \"04/27\", \"qty\": \"5\", \"rate\": \"363.45\", \"amount\": \"1817.25\"}, {\"sr\": \"7\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"IZ-45984\", \"expiry\": \"01/29\", \"qty\": \"100\", \"rate\": \"322.67\", \"amount\": \"32267.00\"}], \"total\": \"57810.64\"}",
+   "seconds": 32.42,
+   "tokens_in": 2123,
+   "tokens_out": 467,
+   "size": [
+    1240,
+    721
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

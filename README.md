@@ -1,105 +1,125 @@
-# Dawa Rok starter kit
+# Dawa Rok
 
-Reads medicine purchase bills with Patram 1.5 and flags batches on the government's failed list.
-Patram reads the page. Plain Python makes the decision.
+**A stock register for small hospital stores and chemists that fills itself from paper purchase bills, and finds failed medicines after they have reached the ward.**
 
-## 1. Try it with no key (5 minutes)
-    pip install -r requirements.txt
-    python 2_make_bills.py --set dev --bills 5 --seed 1 --list data/sample_failed_batches.csv
-    python 3_read_bills.py --set dev --fake
-    python 4_check.py --reads dev_fake --list data/sample_failed_batches.csv
-    python 5_score.py --set dev --reads dev_fake --list data/sample_failed_batches.csv
-`--fake` pretends to be Patram and plants single-character mistakes. It proves the code runs.
-Never report its scores as results.
-The dev bills were made from the sample list, so name it with `--list`. With the full list the same seed makes different bills.
+Photograph a bill. Patram 1.5 reads it. Plain Python checks every value and asks you only about the doubtful ones. Then the bill is in stock, and every batch you have ever received is checked against the government's list of failed batches, today and each time a new list comes out.
 
-## 2. Get the real list
-    python 1_get_list.py
-This saves `data/failed_batches.csv`. Until then the scripts use a 60-row sample of public CDSCO
-records, taken from the StripSafe project's saved copy, for trying things out only.
-`data/SOURCE.txt` says where the list came from and when. The app can also fetch it itself, in Recall.
+![A bill being checked: the strip of paper, the value Patram read, and why the app is asking](docs/bill.png)
 
-## 3. Read with real Patram
-Copy `.env.example` to `.env` and fill it in. Then:
-    python 3_read_bills.py --set dev --limit 1
-    python 3_read_bills.py --set dev
-    python 5_score.py --set dev --list data/sample_failed_batches.csv
-One page is one request. Saved pages are not sent again unless the page or the prompt changes,
-so changing PROMPT resends everything.
+India's drug regulator, CDSCO, publishes a list of batches that failed testing every month. September to November 2026 added about 960. A small store has those batch numbers only on paper bills, so nobody can check them all, and by the time a batch is listed it may already be in a ward.
 
-## 4. Run the app
-    python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-    (cd web && npm install && npm run build)
-    .venv/bin/python -m app.pretend
-    .venv/bin/python -m uvicorn app.main:app --port 8000
-Open http://localhost:8000. Without `PATRAM_API_URL`, only the synthetic sample bills open. They use **pretend reads**
-with planted mistakes, labelled on screen. They are not Patram's reads and must never be reported as results.
-With `PATRAM_API_URL` set, new photos go to Patram, every reply is saved, and pretend reads are never used.
-A bill is two kinds of request: one read of the whole page, then the table rows cut out, straightened and enlarged, up to six at a time.
-Patram is not told what it said the first time. Where the two differ, the app asks a person. If the rows cannot be found there is no second look.
-Tests: `.venv/bin/python -m pytest tests`. Bills and stock are kept in `storage/`, which is not committed.
+## What it does
+- **Add a bill** from a phone photo. Each question shows the strip of paper it is about.
+- **Stock**: search by medicine or batch. Every number opens the bill it came from.
+- **Recall**: load the new list, and see which failed batches you hold, which ward has them, and who supplied them.
+- **Expiry and returns**: what expires soon, and a return note for each distributor.
+- **Issue** to a ward or counter. A failed batch cannot be issued.
+- Scan the code on a pack, print shelf labels, send a hold notice by WhatsApp, download Excel or CSV, install it on a phone.
 
-To see a recall with stock already bought and issued, fill a separate practice store and open it on port 8001:
-    DAWAROK_DATA=storage/demo .venv/bin/python -m app.demo
-    DAWAROK_DATA=storage/demo .venv/bin/python -m uvicorn app.main:app --port 8001
-Under Bills, Sample 1 is a bill this store has never seen, so you can take it all the way into stock. It was made with
-`2_make_bills.py --set practice --bills 1 --seed 9 --list data/sample_failed_batches.csv` and is never used for scoring.
-The store holds synthetic bills checked only against the failed list up to August 2026. In Recall, press "Get the newest list
-from CDSCO" or load `data/sample_failed_batches.csv`. Batches listed later are then found, with the wards that hold them.
+## Try it now, with no key
+```bash
+docker build -t dawa-rok . && docker run -p 7860:7860 dawa-rok
+```
+Open http://localhost:7860. Or without Docker, with Python 3.12 and Node 22:
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+(cd web && npm install && npm run build)
+DAWAROK_DEMO=1 DAWAROK_DATA=storage/public .venv/bin/python -m uvicorn app.main:app --port 7860
+```
+The bills are synthetic. Patram really read them, and its saved replies are used as they came, mistakes included. A new photo needs Patram connected, as below.
 
-How stock is kept:
-- Stock is always the sum of its movements (received, issued, sent back). Movements are never edited or deleted.
-- The database itself refuses stock below zero, and a ward sending back more than it holds.
-- A new failed list is added to the old ones, and every batch ever received is checked again, finished ones too.
-- A medicine name that is almost a known one, like “Amiodipine”, is asked about, never corrected. Names already in stock are not asked about again.
-- A value typed by hand that still fails a check (maths, expiry, close to a failed batch) is asked about once more, never refused.
-- An exact match goes on hold at once. A close match cannot be issued until someone looks at the pack.
-- A failed batch stays in the stock list while any ward still has some, even when the store shelf is empty.
+**Two minutes worth trying:** open Recall and load the newest list. The practice store was last checked in August 2026, so batches that were bought and issued in good faith now turn up as failed, with the wards that hold them.
 
-Expiry and returns:
-- Expiry lists what has expired or will within the months you choose, grouped by distributor.
-- A return note starts from that list. Change it, print it, then mark it as sent. Stock leaves the register only then.
-- The database refuses returning more than you have, or more than that distributor supplied. A sent note cannot be changed.
-  If the distributor does not take a row, put it back in store. The note keeps the row, crossed out.
+![A failed batch traced from its distributor and bill to the three wards that hold it](docs/trail.png)
 
-Scan, labels, notices and files:
-- Scan reads QR codes, Data Matrix codes and barcodes on the device itself. Pictures are not uploaded and links are never opened.
-  A code that holds only a web link or a product number has no batch number, and the app says so.
-- Indian rules say what a pack's code must contain but not how it is laid out. The reader is tested on codes we made, not yet on real packs.
-- Shelf and hold labels carry a QR code that opens the batch. Print them from the address other phones will use, not from `localhost`.
-- A hold notice opens WhatsApp with the text filled in. You choose the person and press send. The app sends nothing.
-- Stock, movements, recall matches, expiry and return notes download as Excel or CSV.
+## Put the demo online
+It needs no GPU and no key, and runs in 512 MB of memory. On [Render](https://render.com/docs/free), choose **New**, **Blueprint** and this repository: `render.yaml` fills in the rest, on the free plan. A free server sleeps after 15 minutes without visitors, and the next one waits about a minute. For a Hugging Face Space, which now needs a paid plan, see `deploy/space.py`.
 
-On a phone: open the app's address and use "Install on this device", or on an iPhone Share, then Add to Home Screen.
-Browsers allow installing and live scanning only on an `https` address (or `localhost`). On a plain `http` address, scan by taking a photo.
-Without a connection the app opens and says it cannot reach the server. It never shows old stock.
+## Use it for real, with your own Patram
+On a machine with a 16 GB GPU, after accepting the terms on the [Patram 1.5 page](https://huggingface.co/bharatgenai/Patram1.5-7B):
+```bash
+pip install -r serve/requirements.txt && hf auth login
+python serve/patram_server.py --port 8100
+```
+Then copy `.env.example` to `.env`, set the address, and start the app:
+```bash
+.venv/bin/python -m uvicorn app.main:app --port 8000
+```
+Any address that speaks the OpenAI chat format and runs Patram works too. Bills never leave the machines you choose.
 
-Before other people use it:
-- There is no login yet. Open it only on a network you trust.
-- "Expired" and "today" use the server's clock. On a hosted server set `TZ=Asia/Kolkata`.
-- A store made by an earlier version is updated by itself the first time it is opened. Copy `storage/` first if it matters.
+## How Patram is used
+**Patram does all the reading. Python makes every decision.**
 
-## The evaluation
-`RESULTS.md` is built from saved Patram replies, so it can be rebuilt with no GPU and no key:
-    .venv/bin/python eval/score.py test
-    .venv/bin/python eval/write_results.py
-`eval/after.py` sorts the mistakes by cause. It was written after the test and changes no result.
-- `eval/make_pages.py` draws the pages. Practice pages use two layouts, test pages use six others and other medicines.
-- `eval/FROZEN.json` holds the fingerprint of every rule, prompt and page, written before any test page was read.
-  `write_results.py` checks them again and says so in the report if anything has changed since.
-- `kaggle/eval_pages.ipynb` reads the pages with the official weights on two T4 GPUs, and with a 4-bit version on one.
-  It needs your own access to Patram on Hugging Face. `kaggle/pack.py` makes the folder it reads.
-- The public benchmark is CORD v2 by NAVER CLOVA (CC BY 4.0). Its pictures are not copied here.
+1. Patram reads the whole page into rows: medicine, batch, expiry, quantity, rate, amount.
+2. The app finds the table rows in the photo, straightens and enlarges them, and Patram reads them again without being told what it said before.
+3. Python looks for evidence of a mistake: the two reads differ, the maths does not add up, a date is impossible, a name or batch is almost a known one, a batch number has no digit.
+4. A person settles each doubt with the paper in front of them. Nothing is corrected silently, and the app never calls a medicine safe.
 
-## What the statuses mean
-| Status | Meaning |
+## Does it work?
+We asked: **which kind of evidence catches the mistakes Patram makes without knowing it?** The rules, prompts and pages were frozen before any test page was read, and every page was read once.
+
+**First test:** 36 synthetic bills in six layouts not used for tuning, as fair, poor and bad phone photos. 2,010 printed values and 50 real failed batches from the CDSCO list.
+
+| | Wrong values accepted | Values a person is asked about | Failed batches missed | Good batches stopped |
+|---|---|---|---|---|
+| Patram alone | 229 (11.4%) | 0.2% | 11 of 50 | 0 of 261 |
+| **With the app** | **73 (3.6%)** | 18.7% | **5 of 50** | 0 of 261 |
+| With the app, 4-bit on one T4 | 79 (3.9%) | 18.0% | 4 of 50 | 0 of 261 |
+
+No single kind of evidence does it. Bill maths catches prices but never a batch number. An enlarged second look at the rows catches batch mistakes as well as a second full read, in half the time.
+
+**Second test:** the first one showed two faults. On bills with a maker column, Patram sometimes gave the maker's code as the batch number. And when the rows could not be found for a second look, the app did not say so. Both were fixed, then tested on 36 new bills in six new layouts, 2,064 values and 49 failed batches, frozen and read once.
+
+| Second test, 4-bit | Wrong values accepted | Values a person is asked about | Failed batches missed | Good batches stopped |
+|---|---|---|---|---|
+| Patram alone | 156 (7.6%) | 0.2% | 9 of 49 | 0 of 271 |
+| The app as first tested | 32 (1.6%) | 15.3% | 1 of 49 | 0 of 271 |
+| **The app now** | **30 (1.5%)** | 15.7% | **1 of 49** | 0 of 271 |
+
+The app held up on new pages. The "no second look" fix was needed on one page, and caught both wrong batch numbers there. **The maker code fix is still unproven:** half of the new bills have a maker column, but Patram did not make that mistake once. These pages were also easier for Patram, so the two tables are not a before and after.
+
+**Speed and cost** for both looks at a page, at $0.35 per T4 hour:
+
+| | Time a page | Pages a minute | Cost per 1,000 pages |
+|---|---|---|---|
+| Full weights (fp16), two T4s | 79 s | 0.76 | $15.30 |
+| 4-bit (NF4), one T4 | 57 s | 1.06 | $5.52 |
+| 4-bit, on the second test | 63 s | 0.95 | $6.11 |
+
+**Public benchmark:** on 50 CORD v2 test receipts, Patram read 95.7% of totals, 97.6% of prices, 100% of counts and 79.4% of item names right.
+
+Every table, accuracy for each field, and **every value Patram got wrong** are in [RESULTS.md](RESULTS.md) and [RESULTS_2.md](RESULTS_2.md).
+
+Everything can be rebuilt from the saved replies, with no GPU and no key:
+```bash
+.venv/bin/python eval/write_results.py        # RESULTS.md
+.venv/bin/python eval/second_test.py          # RESULTS_2.md
+```
+To read the pages again on Kaggle's free GPUs, see `kaggle/eval_pages.ipynb` and `kaggle/pack.py`.
+
+## What it cannot do yet
+- **The bills in every test are synthetic**, drawn and damaged by a program. Real bills will be harder: handwriting, carbon copies, thermal print.
+- **No chemist or hospital store has used it yet.**
+- There is no login. Run it on a network you trust.
+- The pack scanner has been tested on codes we made, not on real packs.
+- It asks about nearly one value in five, and more than half of those questions turn out to be about values that were right.
+
+## Where things are
+| Folder | What is in it |
 |---|---|
-| STOP | Batch and medicine match a failed batch |
-| CHECK | Close match. A person must look at the pack |
-| UNREAD | Batch number could not be read |
-| NOT_LISTED | No match. This does not mean the medicine is safe |
+| `app/` | the server: reading, evidence, stock, recall, returns |
+| `web/` | the phone and desktop app, in React |
+| `serve/` | runs Patram 1.5 on your own GPU |
+| `eval/` | the tests: how pages are drawn, frozen and scored |
+| `bills/`, `reads/` | synthetic bills, and every reply Patram gave |
+| `docs/` | [how it works in detail](docs/DETAILS.md), [the two-page write-up](docs/WRITEUP.md) |
 
-## Rules to keep
-- Tune only on `dev`, `practice` and `eval_practice`. `eval_test` is read once, after the rules are frozen.
+Tests: `.venv/bin/python -m pytest tests`
+
+## Rules this project keeps
+- Rules and prompts are tuned only on practice pages. A test set is read once, after it is frozen.
 - Use synthetic bills, or real ones with written permission and names covered.
+- Pretend reads are always labelled and never reported as results.
 - Never commit `.env`.
+
+The failed list is public data from [CDSCO](https://cdscoonline.gov.in/CDSCO/viewPublicNSQDrug). The public benchmark is [CORD v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2) by NAVER CLOVA (CC BY 4.0). Patram 1.5 is by BharatGen and has its own terms.

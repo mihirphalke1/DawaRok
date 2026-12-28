@@ -1,0 +1,35 @@
+{
+ "page": "test2_016.jpg",
+ "sha": "a6497f2abf5702a4bdba2a518bc10d9f7fd229ba9bc984d171fbd087995a48f9",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 24.28,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Diclofenac Sodium Tablets 1P 50 mg\", \"batch\": \"B2G/2015\", \"expiry\": \"May-27\"}, {\"sr\": \"2\", \"product\": \"Carvedilol Tablets 0.25mg\", \"batch\": \"ZD7/2016\", \"expiry\": \"Oct-26\"}, {\"sr\": \"3\", \"product\": \"Budesonide Inhaler 200mcg\", \"batch\": \"WKP/2018\", \"expiry\": \"May-26\"}, {\"sr\": \"4\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"T45/2011\", \"expiry\": \"Feb-26\"}, {\"sr\": \"5\", \"product\": \"Pragatatin Capsules 75mg\", \"batch\": \"AE-02452\", \"expiry\": \"Nov-26\"}]",
+   "seconds": 12.89,
+   "tokens_in": 1309,
+   "tokens_out": 198,
+   "size": [
+    1800,
+    240
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Lorazepam Tablets 5mg\", \"batch\": \"K0150001\", \"expiry\": \"May 27\"}, {\"sr\": \"7\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"K02047\", \"expiry\": \"Jul 26\"}, {\"sr\": \"8\", \"product\": \"Single use Hypodermic Needle\", \"batch\": \"455620\", \"expiry\": \"Oct 30\"}, {\"sr\": \"9\", \"product\": \"Albendazole Tablets 400mg\", \"batch\": \"571710\", \"expiry\": \"Jul 26\"}]",
+   "seconds": 9.66,
+   "tokens_in": 1309,
+   "tokens_out": 141,
+   "size": [
+    1800,
+    200
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

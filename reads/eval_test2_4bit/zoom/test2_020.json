@@ -1,0 +1,35 @@
+{
+ "page": "test2_020.jpg",
+ "sha": "f07cad5c7c733320423a7b296aa7106257f9b520ea925e97cbf8b32d7f46ee18",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 24.71,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Torsemide Tablets 10mg\", \"batch\": \"579031\", \"expiry\": \"11/2028\"}, {\"sr\": \"2\", \"product\": \"Pregabalin Capsules 75mg\", \"batch\": \"749650\", \"expiry\": \"02/2028\"}, {\"sr\": \"3\", \"product\": \"Carvedilol Tablets 6.25mg\", \"batch\": \"JS5217\", \"expiry\": \"11/2028\"}, {\"sr\": \"4\", \"product\": \"Ramipril Tablets 5mg\", \"batch\": \"G12169\", \"expiry\": \"10/2027\"}, {\"sr\": \"5\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"YUD92410\", \"expiry\": \"07/2028\"}]",
+   "seconds": 12.04,
+   "tokens_in": 1309,
+   "tokens_out": 183,
+   "size": [
+    1800,
+    264
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Hebulizer Mask Peadtric with Chamber and Tubing.\", \"batch\": \"R26NMCG801\", \"expiry\": \"01/2029\"}, {\"sr\": \"7\", \"product\": \"Sorbitol Solution 70% IP (Non-Crystallizing)\", \"batch\": \"KA017\", \"expiry\": \"07/2030\"}, {\"sr\": \"8\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"S08018\", \"expiry\": \"08/2027\"}, {\"sr\": \"9\", \"product\": \"Dexamethasone sodium Phosphate Injection IP\", \"batch\": \"DIH22710\", \"expiry\": \"09/2027\"}]",
+   "seconds": 10.86,
+   "tokens_in": 1309,
+   "tokens_out": 162,
+   "size": [
+    1800,
+    220
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

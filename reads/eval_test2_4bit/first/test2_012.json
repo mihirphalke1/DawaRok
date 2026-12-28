@@ -1,0 +1,25 @@
+{
+ "page": "test2_012.jpg",
+ "sha": "15207ce7f88ac8516c884451ff06e76433d3d3d95ba975ffd4ff99c10ce88ae7",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 34.55,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"TEMPLATE DRUG AGENCY\",\n  \"bill_no\": \"E912/012\",\n  \"bill_date\": \"01/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": 1,\n      \"product\": \"Spironolactone Tablets 25mg\",\n      \"batch\": \"XO1292\",\n      \"expiry\": \"Aug-28\",\n      \"qty\": \"30+1\",\n      \"rate\": \"378.11\",\n      \"amount\": \"11343.30\"\n    },\n    {\n      \"sr\": 2,\n      \"product\": \"Fexofenadine Tablets 120mg\",\n      \"batch\": \"QE0991\",\n      \"expiry\": \"Dec-29\",\n      \"qty\": \"25\",\n      \"rate\": \"9.73\",\n      \"amount\": \"243.25\"\n    },\n    {\n      \"sr\": 3,\n      \"product\": \"Etodolac Tablets IP\",\n      \"batch\": \"PNT51764A\",\n      \"expiry\": \"Feb-28\",\n      \"qty\": \"10\",\n      \"rate\": \"310.82\",\n      \"amount\": \"3108.20\"\n    },\n    {\n      \"sr\": 4,\n      \"product\": \"Amoxicillin Capsules 500mg\",\n      \"batch\": \"SU2760\",\n      \"expiry\": \"Jul-27\",\n      \"qty\": \"30+1\",\n      \"rate\": \"154.78\",\n      \"amount\": \"4643.40\"\n    },\n    {\n      \"sr\": 5,\n      \"product\": \"Amoxicillin Capsules 500mg\",\n      \"batch\": \"LG5783\",\n      \"expiry\": \"Apr-29\",\n      \"qty\": \"100\",\n      \"rate\": \"268.56\",\n      \"amount\": \"26856.00\"\n    },\n    {\n      \"sr\": 6,\n      \"product\": \"Gabapentin Capsules 300mg\",\n      \"batch\": \"BOF40M16\",\n      \"expiry\": \"Jul-28\",\n      \"qty\": \"10\",\n      \"rate\": \"286.79\",\n      \"amount\": \"2867.90\"\n    },\n    {\n      \"sr\": 7,\n      \"product\": \"Gentamicin Injection IP-40mg/ml-2ml\",\n      \"batch\": \"683511\",\n      \"expiry\": \"Oct-27\",\n      \"qty\": \"30\",\n      \"rate\": \"105.44\",\n      \"amount\": \"3163.20\"\n    }\n  ],\n  \"total\": \"52225.25\"\n}\n```",
+   "seconds": 34.55,
+   "tokens_in": 1363,
+   "tokens_out": 566,
+   "size": [
+    1080,
+    639
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

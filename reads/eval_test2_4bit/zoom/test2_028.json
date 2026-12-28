@@ -1,0 +1,35 @@
+{
+ "page": "test2_028.jpg",
+ "sha": "dfb007864c7b4a75cc73c95bf32778cc050103df36eaf076aaafc6fc5602da32",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 20.85,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Tramadol Injection 2ml\", \"batch\": \"O87149\", \"expiry\": \"Jun-27\"}, {\"sr\": \"2\", \"product\": \"Tramadol Injection 2ml\", \"batch\": \"PT8635\", \"expiry\": \"Apr-27\"}, {\"sr\": \"3\", \"product\": \"Dispersible Aspirin Tablets\", \"batch\": \"T6705\", \"expiry\": \"Jun-27\"}, {\"sr\": \"4\", \"product\": \"Hydroxyzine Oral Solution i.P.\", \"batch\": \"HO1LF082\", \"expiry\": \"May-27\"}]",
+   "seconds": 9.62,
+   "tokens_in": 1309,
+   "tokens_out": 141,
+   "size": [
+    1800,
+    187
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"3296P\", \"expiry\": \"Nov-27\"}, {\"sr\": \"6\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"DM9666\", \"expiry\": \"Oct-27\"}, {\"sr\": \"7\", \"product\": \"Paracetamol Tablets IP\", \"batch\": \"PPETL009\", \"expiry\": \"Sep-28\"}, {\"sr\": \"8\", \"product\": \"Ramipril Tablets 5mg\", \"batch\": \"6464K\", \"expiry\": \"Mar-28\"}]",
+   "seconds": 9.6,
+   "tokens_in": 1309,
+   "tokens_out": 140,
+   "size": [
+    1800,
+    187
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

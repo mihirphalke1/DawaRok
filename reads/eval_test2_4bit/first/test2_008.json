@@ -1,0 +1,25 @@
+{
+ "page": "test2_008.jpg",
+ "sha": "e8d04f99d5dadc84786260f618ed98f7eebf894e90f9bb445196a5d15dc8d671",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 46.35,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"PROTOTYPE MEDICOS\", \"bill_no\": \"E205/008\", \"bill_date\": \"24/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Povidone Iodine Solution 100ml\", \"batch\": \"FB0349\", \"expiry\": \"02/2029\", \"qty\": \"30\", \"rate\": \"223.28\", \"amount\": \"6698.40\"}, {\"sr\": \"2\", \"product\": \"Ramipril Tablets 5mg\", \"batch\": \"262276\", \"expiry\": \"06/2028\", \"qty\": \"50\", \"rate\": \"134.87\", \"amount\": \"6743.50\"}, {\"sr\": \"3\", \"product\": \"Ramipril Tablets 5mg\", \"batch\": \"K41V796\", \"expiry\": \"11/2028\", \"qty\": \"20\", \"rate\": \"316.23\", \"amount\": \"6324.60\"}, {\"sr\": \"4\", \"product\": \"Gabapentin Capsules 300mg\", \"batch\": \"1645H\", \"expiry\": \"05/2027\", \"qty\": \"12\", \"rate\": \"104.92\", \"amount\": \"1259.04\"}, {\"sr\": \"5\", \"product\": \"Compound Sodium Lactate Injection IP\", \"batch\": \"CGF250596\", \"expiry\": \"04/2027\", \"qty\": \"100\", \"rate\": \"192.30\", \"amount\": \"19230.00\"}, {\"sr\": \"6\", \"product\": \"Heparin Injection 5ml\", \"batch\": \"LIX34006\", \"expiry\": \"10/2027\", \"qty\": \"10\", \"rate\": \"268.83\", \"amount\": \"2688.30\"}, {\"sr\": \"7\", \"product\": \"Sucralfate Suspension 200ml\", \"batch\": \"YAY13503\", \"expiry\": \"11/2027\", \"qty\": \"25\", \"rate\": \"262.41\", \"amount\": \"6560.25\"}, {\"sr\": \"8\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"EK-12978\", \"expiry\": \"05/2028\", \"qty\": \"25\", \"rate\": \"67.39\", \"amount\": \"1684.75\"}, {\"sr\": \"9\", \"product\": \"Gabapentin Capsules 300mg\", \"batch\": \"XFM60A00\", \"expiry\": \"12/2028\", \"qty\": \"50\", \"rate\": \"80.02\", \"amount\": \"4001.00\"}, {\"sr\": \"10\", \"product\": \"Tramadol Hydrochloride & Paracetamol Tablets IP\", \"batch\": \"MT1231\", \"expiry\": \"10/2027\", \"qty\": \"12\", \"rate\": \"114.69\", \"amount\": \"1376.28\"}, {\"sr\": \"11\", \"product\": \"Sitagliptin Tablets 100mg\", \"batch\": \"W53392\", \"expiry\": \"09/2028\", \"qty\": \"50\", \"rate\": \"299.63\", \"amount\": \"14981.50\"}], \"total\": \"71547.62\"}",
+   "seconds": 46.35,
+   "tokens_in": 1793,
+   "tokens_out": 713,
+   "size": [
+    1080,
+    756
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

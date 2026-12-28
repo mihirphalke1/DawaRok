@@ -1,0 +1,35 @@
+{
+ "page": "test2_007.jpg",
+ "sha": "abb78af99ca6a2ec73f4d72ee873d11d45db06bb6eb3d63de1b5f1f4d2448173",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 18.65,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"ARVO\", \"batch\": \"FO1TE033\", \"expiry\": \"09/27\"}, {\"sr\": \"2\", \"product\": \"CEDR\", \"batch\": \"747893\", \"expiry\": \"02/29\"}, {\"sr\": \"3\", \"product\": \"H7\", \"batch\": \"AN4887\", \"expiry\": \"06/27\"}, {\"sr\": \"4\", \"product\": \"DNPL\", \"batch\": \"WT25337\", \"expiry\": \"06/27\"}]",
+   "seconds": 8.43,
+   "tokens_in": 1309,
+   "tokens_out": 119,
+   "size": [
+    1800,
+    205
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"ARVO\", \"batch\": \"RJ3081\", \"expiry\": \"07/28\"}, {\"sr\": \"6\", \"product\": \"EVRM\", \"batch\": \"208867\", \"expiry\": \"09/27\"}, {\"sr\": \"7\", \"product\": \"KYRA\", \"batch\": \"S48334\", \"expiry\": \"02/28\"}, {\"sr\": \"8\", \"product\": \"CEDR\", \"batch\": \"ER7625\", \"expiry\": \"09/29\"}]",
+   "seconds": 8.49,
+   "tokens_in": 1309,
+   "tokens_out": 120,
+   "size": [
+    1800,
+    205
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

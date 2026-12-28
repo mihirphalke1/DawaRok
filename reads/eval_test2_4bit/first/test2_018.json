@@ -1,0 +1,25 @@
+{
+ "page": "test2_018.jpg",
+ "sha": "15fcc981b42dd30f1a67f8eac189b9d15f9d6808d2bbb611273670a334f7ad99",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 25.72,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"SKETCH PHARMA TRADERS\", \"bill_no\": \"E835/018\", \"bill_date\": \"03/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Aceclofenac & Paracetamol Tablets\", \"batch\": \"T2602007\", \"expiry\": \"Jan-28\", \"qty\": \"50\", \"rate\": \"378.73\", \"amount\": \"18936.50\"}, {\"sr\": \"2\", \"product\": \"Amoxicillin Capsules 500mg\", \"batch\": \"O41877\", \"expiry\": \"Jan-29\", \"qty\": \"50\", \"rate\": \"222.78\", \"amount\": \"11139.00\"}, {\"sr\": \"3\", \"product\": \"Spironolactone Tablets 25mg\", \"batch\": \"LQJ89L80\", \"expiry\": \"Jul-27\", \"qty\": \"25\", \"rate\": \"65.72\", \"amount\": \"1643.00\"}, {\"sr\": \"4\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"491740\", \"expiry\": \"Jun-27\", \"qty\": \"100\", \"rate\": \"254.08\", \"amount\": \"25408.00\"}, {\"sr\": \"5\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"8477Y\", \"expiry\": \"Sep-27\", \"qty\": \"30\", \"rate\": \"159.31\", \"amount\": \"4785.30\"}, {\"sr\": \"6\", \"product\": \"Carvedilol Tablets 6.25mg\", \"batch\": \"MCH10G62\", \"expiry\": \"May-27\", \"qty\": \"50\", \"rate\": \"341.04\", \"amount\": \"17052.00\"}], \"total\": \"78963.80\"}",
+   "seconds": 25.72,
+   "tokens_in": 1363,
+   "tokens_out": 418,
+   "size": [
+    1000,
+    568
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

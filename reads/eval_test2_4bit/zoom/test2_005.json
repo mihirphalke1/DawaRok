@@ -1,0 +1,35 @@
+{
+ "page": "test2_005.jpg",
+ "sha": "0a1f200d06419f4f77a9cc31512c86adae38f0f50bd486f5af2281767152961f",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 26.43,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Albendazole Tablets 400mg\", \"batch\": \"81860\", \"expiry\": \"10/2028\"}, {\"sr\": \"2\", \"product\": \"Pregabalin Capsules 75mg\", \"batch\": \"T32P755\", \"expiry\": \"07/2028\"}, {\"sr\": \"3\", \"product\": \"Gabapentin Capsules 300mg\", \"batch\": \"B03204\", \"expiry\": \"07/2029\"}, {\"sr\": \"4\", \"product\": \"Albendazole Tablets 400mg\", \"batch\": \"Y60030\", \"expiry\": \"10/2027\"}, {\"sr\": \"5\", \"product\": \"Albendazole Tablets 400mg\", \"batch\": \"I24123\", \"expiry\": \"02/2028\"}]",
+   "seconds": 12.03,
+   "tokens_in": 1309,
+   "tokens_out": 184,
+   "size": [
+    1800,
+    258
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Amoxycillin And Potassium Clavunate Tablets\", \"batch\": \"SPAR25007\", \"expiry\": \"01/2027\"}, {\"sr\": \"7\", \"product\": \"Sucralfate Suspension 200ml\", \"batch\": \"NDP23290\", \"expiry\": \"09/2027\"}, {\"sr\": \"8\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"663509\", \"expiry\": \"07/2029\"}, {\"sr\": \"9\", \"product\": \"Sitagliptin Tablets 100mg\", \"batch\": \"J62832\", \"expiry\": \"12/2027\"}, {\"sr\": \"10\", \"product\": \"Povidone Iodine Solution 100ml\", \"batch\": \"2956H\", \"expiry\": \"12/2029\"}]",
+   "seconds": 12.47,
+   "tokens_in": 1309,
+   "tokens_out": 190,
+   "size": [
+    1800,
+    258
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

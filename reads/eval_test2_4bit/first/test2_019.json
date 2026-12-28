@@ -1,0 +1,25 @@
+{
+ "page": "test2_019.jpg",
+ "sha": "507e361e26475fd7eeb177d73ce73b073b177e24c262a8c5731dbec04672f160",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 44.17,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"BLANK SURGICAL STORES\", \"bill_no\": \"E898/019\", \"bill_date\": \"03/12/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Gabapentin Capsules 300mg\", \"batch\": \"S48B996\", \"expiry\": \"09/28\", \"qty\": \"20\", \"rate\": \"77.86\", \"amount\": \"1557.20\"}, {\"sr\": \"2\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"TVL73R08\", \"expiry\": \"09/27\", \"qty\": \"10\", \"rate\": \"30.92\", \"amount\": \"309.20\"}, {\"sr\": \"3\", \"product\": \"Amitriptyline Tablets IP 25mg\", \"batch\": \"VSPT2545\", \"expiry\": \"08/27\", \"qty\": \"50\", \"rate\": \"129.96\", \"amount\": \"6498.00\"}, {\"sr\": \"4\", \"product\": \"Dexamethasone Sodium Phosphate Injection IP\", \"batch\": \"UMI25267\", \"expiry\": \"09/27\", \"qty\": \"10\", \"rate\": \"334.69\", \"amount\": \"3346.90\"}, {\"sr\": \"5\", \"product\": \"Levocetirizine Tablets 5mg\", \"batch\": \"2268A\", \"expiry\": \"08/29\", \"qty\": \"25\", \"rate\": \"259.60\", \"amount\": \"6490.00\"}, {\"sr\": \"6\", \"product\": \"Paracetamol Tablets IP 500mg\", \"batch\": \"47675\", \"expiry\": \"03/27\", \"qty\": \"100\", \"rate\": \"101.88\", \"amount\": \"10188.00\"}, {\"sr\": \"7\", \"product\": \"Gabapentin Capsules 300mg\", \"batch\": \"X00K306\", \"expiry\": \"06/29\", \"qty\": \"10\", \"rate\": \"18.04\", \"amount\": \"180.40\"}, {\"sr\": \"8\", \"product\": \"Lactulose Syrup 100ml\", \"batch\": \"DCH02Y18\", \"expiry\": \"11/27\", \"qty\": \"20\", \"rate\": \"316.84\", \"amount\": \"6336.80\"}, {\"sr\": \"9\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"RDP45010\", \"expiry\": \"02/29\", \"qty\": \"30\", \"rate\": \"193.68\", \"amount\": \"5810.40\"}, {\"sr\": \"10\", \"product\": \"Warfarin Tablets 5mg\", \"batch\": \"PSO21C35\", \"expiry\": \"03/29\", \"qty\": \"30\", \"rate\": \"18.85\", \"amount\": \"565.50\"}], \"total\": \"43346.52\"}",
+   "seconds": 44.17,
+   "tokens_in": 2123,
+   "tokens_out": 652,
+   "size": [
+    1240,
+    808
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

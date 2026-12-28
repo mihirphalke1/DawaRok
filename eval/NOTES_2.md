@@ -1,0 +1,8 @@
+## What this shows, written after the pages were read
+- **The app holds up on new pages.** Of 2,064 values, Patram alone got 156 wrong with nobody asked (7.6%) and missed 9 of 49 failed batches. With the app that was 30 (1.5%) and 1. No good batch was stopped. It asked a person about 15.7% of the values, and 194 of those 325 questions were about values that were right.
+- **The "no second look" fix worked the one time it was needed.** On `test2_009` the rows could not be found. Two batch numbers there were wrong, and only the new question caught them. It cost 8 needless questions.
+- **The maker code fix is still unproven.** 18 of these 36 pages have a maker column, and Patram did not once give the maker's code as the batch number, so the new check never fired. It also asked nothing needlessly. We cannot say from this test that it works.
+- **The one missed batch** was read as `14020115` in both looks. The paper says `24020111`. When Patram makes the same mistake twice, nothing here notices.
+- **Bad photos are the problem.** 21 of the 30 mistakes nobody was asked about are on the 12 bad pages, and only 2 are on the 12 fair ones. Half of the 30 are batch numbers, mostly look-alikes such as O for 0.
+- These pages were easier for Patram than those of the first test, so the two tables should not be read as an improvement from one to the other.
+- **What changed after the freeze.** `app/lists.py` and `app/reader.py` changed only for the public demo: where files are kept, and remembering an answer instead of working it out again. `eval/second_test.py` gained only the line that adds this section. The frozen version (commit `976cb73`) gives the same tables from the same replies.

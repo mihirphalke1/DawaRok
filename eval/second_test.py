@@ -61,6 +61,7 @@ Read once with `{d['model']}` in {d['precision'].replace('4bit', '4-bit (NF4)')}
 {o['gap']}.
 Pages where the rows could not be found: {', '.join(o['unseen']) or 'none'}. Time for the app's read and enlarged look: {o['speed'][0]:.0f} s a page, ${o['speed'][1]:.2f} per 1,000 pages at ${r.T4:.2f} per T4 hour.
 
+{(s.ROOT / 'eval/NOTES_2.md').read_text(encoding='utf-8')}
 ## Failed batches the app still missed
 {o['missed']}
 

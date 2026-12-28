@@ -1,0 +1,25 @@
+{
+ "page": "test2_029.jpg",
+ "sha": "9fd5c4a99356299726860e8848ee169adcf69eadf5cd75a70ba147fb5c77bd5f",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 38.94,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"Sample Hospital Store\", \"bill_no\": \"E864/029\", \"bill_date\": \"01/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Fexofenadine Tablets 120mg\", \"batch\": \"AHR70E38\", \"expiry\": \"07/2027\", \"qty\": \"30\", \"rate\": \"245.22\", \"amount\": \"7356.60\"}, {\"sr\": \"2\", \"product\": \"Fexofenadine Tablets 120mg\", \"batch\": \"LSL30X38\", \"expiry\": \"01/2029\", \"qty\": \"10\", \"rate\": \"157.31\", \"amount\": \"1573.10\"}, {\"sr\": \"3\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"UJ-96198\", \"expiry\": \"02/2028\", \"qty\": \"25\", \"rate\": \"18.06\", \"amount\": \"451.50\"}, {\"sr\": \"4\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"G23K660\", \"expiry\": \"10/2028\", \"qty\": \"40\", \"rate\": \"373.25\", \"amount\": \"3732.50\"}, {\"sr\": \"5\", \"product\": \"Budesonide Inhaler 200mcg\", \"batch\": \"XZ6704\", \"expiry\": \"05/2029\", \"qty\": \"10\", \"rate\": \"176.89\", \"amount\": \"1768.90\"}, {\"sr\": \"6\", \"product\": \"Amoxicillin Capsules 500mg\", \"batch\": \"FT6800\", \"expiry\": \"07/2029\", \"qty\": \"50\", \"rate\": \"253.78\", \"amount\": \"12689.00\"}, {\"sr\": \"7\", \"product\": \"Pantoprazole Gastro-resistant Tablets IP\", \"batch\": \"GD25214\", \"expiry\": \"11/2027\", \"qty\": \"50\", \"rate\": \"306.57\", \"amount\": \"15328.50\"}, {\"sr\": \"8\", \"product\": \"Spironolactone Tablets 25mg\", \"batch\": \"KLR88670\", \"expiry\": \"11/2028\", \"qty\": \"50\", \"rate\": \"366.86\", \"amount\": \"18343.00\"}, {\"sr\": \"9\", \"product\": \"Tramadol Injection 2ml\", \"batch\": \"963561\", \"expiry\": \"11/2027\", \"qty\": \"30\", \"rate\": \"144.89\", \"amount\": \"4346.70\"}], \"total\": \"68869.29\"}",
+   "seconds": 38.94,
+   "tokens_in": 1793,
+   "tokens_out": 599,
+   "size": [
+    1080,
+    686
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

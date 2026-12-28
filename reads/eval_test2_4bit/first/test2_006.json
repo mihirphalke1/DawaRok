@@ -1,0 +1,25 @@
+{
+ "page": "test2_006.jpg",
+ "sha": "7527b61511eb598c8cb51c633f479a7bd0a0a450a8755de3d80d87ecf3c3831c",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 45.15,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"BLANK SURGICAL STORES\", \"bill_no\": \"E326/006\", \"bill_date\": \"12/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Tapentadol Hydrochloride Tablets\", \"batch\": \"T065J15\", \"expiry\": \"Dec-27\", \"qty\": \"30+2\", \"rate\": \"267.55\", \"amount\": \"8026.50\"}, {\"sr\": \"2\", \"product\": \"Levocetirizine Tablets 5mg\", \"batch\": \"OI-79451\", \"expiry\": \"May-28\", \"qty\": \"10+2\", \"rate\": \"237.90\", \"amount\": \"2379.00\"}, {\"sr\": \"3\", \"product\": \"Povidone Iodine Solution 100ml\", \"batch\": \"EG2660\", \"expiry\": \"Feb-28\", \"qty\": \"25\", \"rate\": \"208.63\", \"amount\": \"5215.75\"}, {\"sr\": \"4\", \"product\": \"Amoxycillin & Potassium Clavulanate Tablets IP\", \"batch\": \"CT25663\", \"expiry\": \"Apr-27\", \"qty\": \"25+1\", \"rate\": \"16.53\", \"amount\": \"413.25\"}, {\"sr\": \"5\", \"product\": \"Heparin Injection 5ml\", \"batch\": \"TEN42E38\", \"expiry\": \"Jan-27\", \"qty\": \"5+1\", \"rate\": \"330.53\", \"amount\": \"1652.65\"}, {\"sr\": \"6\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"UI5127\", \"expiry\": \"Nov-27\", \"qty\": \"100\", \"rate\": \"167.29\", \"amount\": \"16729.00\"}, {\"sr\": \"7\", \"product\": \"Amoxicillin , Cloxacillin and Lactic Acid Bacillus Capsules\", \"batch\": \"BCC25032\", \"expiry\": \"May-27\", \"qty\": \"12+1\", \"rate\": \"330.52\", \"amount\": \"3966.24\"}, {\"sr\": \"8\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"R01Y066\", \"expiry\": \"Nov-27\", \"qty\": \"100\", \"rate\": \"244.60\", \"amount\": \"24460.00\"}, {\"sr\": \"9\", \"product\": \"Fexofenadine Tablets 120mg\", \"batch\": \"R45V243\", \"expiry\": \"Apr-28\", \"qty\": \"5\", \"rate\": \"60.26\", \"amount\": \"301.30\"}, {\"sr\": \"10\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"PN8167\", \"expiry\": \"Jun-29\", \"qty\": \"10\", \"rate\": \"347.52\", \"amount\": \"3475.20\"}], \"total\": \"66618.89\"}",
+   "seconds": 45.15,
+   "tokens_in": 2123,
+   "tokens_out": 666,
+   "size": [
+    1240,
+    820
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "test2_001.jpg",
+ "sha": "c7cfde5cc2a13951727329b9308a99854725c387c919d43770da1a2f873f4193",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 17.41,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"EVRM\", \"batch\": \"QJM60H13\", \"expiry\": \"03/29\"}, {\"sr\": \"2\", \"product\": \"FYNO\", \"batch\": \"941175\", \"expiry\": \"03/29\"}, {\"sr\": \"3\", \"product\": \"N2L\", \"batch\": \"DG-24344\", \"expiry\": \"06/29\"}, {\"sr\": \"4\", \"product\": \"H7\", \"batch\": \"6195V\", \"expiry\": \"12/29\"}]",
+   "seconds": 8.7,
+   "tokens_in": 1309,
+   "tokens_out": 123,
+   "size": [
+    1800,
+    215
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"FYNO\", \"batch\": \"AKZ28023\", \"expiry\": \"12/29\"}, {\"sr\": \"6\", \"product\": \"H7\", \"batch\": \"T3006\", \"expiry\": \"04/27\"}, {\"sr\": \"7\", \"product\": \"N2L\", \"batch\": \"IZ-45984\", \"expiry\": \"01/29\"}]",
+   "seconds": 6.96,
+   "tokens_in": 1309,
+   "tokens_out": 93,
+   "size": [
+    1800,
+    172
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "test2_011.jpg",
+ "sha": "95ec0720a9059415a053c72b475aaf94c326943403f4126b184f367714b10a49",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 29.65,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Lactulose Syrup 100ml\", \"batch\": \"GCK76518\", \"expiry\": \"07/2027\"}, {\"sr\": \"2\", \"product\": \"Triclosan, Salicylic Acid and Vitamin E Acetate Soap\", \"batch\": \"D1900\", \"expiry\": \"01/2028\"}, {\"sr\": \"3\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"D63T315\", \"expiry\": \"07/2028\"}, {\"sr\": \"4\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"OHW75G45\", \"expiry\": \"01/2028\"}, {\"sr\": \"5\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"AH-01975\", \"expiry\": \"06/2029\"}, {\"sr\": \"6\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"3403Y\", \"expiry\": \"05/2029\"}]",
+   "seconds": 15.07,
+   "tokens_in": 1309,
+   "tokens_out": 233,
+   "size": [
+    1800,
+    294
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"7\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"698300\", \"expiry\": \"03/2029\"}, {\"sr\": \"8\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"467336\", \"expiry\": \"10/2027\"}, {\"sr\": \"9\", \"product\": \"Pregabalin Capsules 75mg\", \"batch\": \"J18451\", \"expiry\": \"10/2027\"}, {\"sr\": \"10\", \"product\": \"Gabapentin Capsules 300mg\", \"batch\": \"233415\", \"expiry\": \"09/2029\"}, {\"sr\": \"11\", \"product\": \"Voglibose, Glimepiride & Metformin HCl (SR) Tablets.\", \"batch\": \"TPT26010\", \"expiry\": \"12/2027\"}]",
+   "seconds": 12.63,
+   "tokens_in": 1309,
+   "tokens_out": 193,
+   "size": [
+    1800,
+    252
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

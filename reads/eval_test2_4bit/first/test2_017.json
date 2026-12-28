@@ -1,0 +1,25 @@
+{
+ "page": "test2_017.jpg",
+ "sha": "4090dcf81067dd5ad4160aa550a8a3200680c405ccca8be7f4e5b0178d9a40ab",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 42.59,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"TEMPLATE DRUG AGENCY\",\n  \"bill_no\": \"E325/017\",\n  \"bill_date\": \"26/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Vancomycin Injection 500mg\",\n      \"batch\": \"3747L\",\n      \"expiry\": \"11/2029\",\n      \"qty\": \"100\",\n      \"rate\": \"59.15\",\n      \"amount\": \"5915.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Sucralfate Suspension 200ml\",\n      \"batch\": \"G09367\",\n      \"expiry\": \"02/2027\",\n      \"qty\": \"100\",\n      \"rate\": \"146.10\",\n      \"amount\": \"14610.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Heparin Injection 5ml\",\n      \"batch\": \"M360879\",\n      \"expiry\": \"10/2028\",\n      \"qty\": \"12\",\n      \"rate\": \"191.19\",\n      \"amount\": \"2294.28\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Heparin Injection 5ml\",\n      \"batch\": \"VP9859\",\n      \"expiry\": \"09/2028\",\n      \"qty\": \"10\",\n      \"rate\": \"331.52\",\n      \"amount\": \"3315.20\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Vildagliptin Tablets 50mg\",\n      \"batch\": \"893514\",\n      \"expiry\": \"10/2027\",\n      \"qty\": \"100\",\n      \"rate\": \"256.89\",\n      \"amount\": \"25689.00\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Meropenem Injection 1g\",\n      \"batch\": \"W45058\",\n      \"expiry\": \"08/2028\",\n      \"qty\": \"50\",\n      \"rate\": \"215.65\",\n      \"amount\": \"10782.50\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Paracetamol Dispersible Tablets BP 500mg\",\n      \"batch\": \"273619\",\n      \"expiry\": \"05/2028\",\n      \"qty\": \"12\",\n      \"rate\": \"298.88\",\n      \"amount\": \"3586.56\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Paracetamol Tablets 650mg\",\n      \"batch\": \"HPJ405\",\n      \"expiry\": \"08/2027\",\n      \"qty\": \"20\",\n      \"rate\": \"250.16\",\n      \"amount\": \"5003.20\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Paracetamol Tablets 650mg\",\n      \"batch\": \"C16812\",\n      \"expiry\": \"01/2028\",\n      \"qty\": \"50\",\n      \"rate\": \"55.37\",\n      \"amount\": \"2768.50\"\n    }\n  ],\n  \"total\": \"77662.45\"\n}\n```",
+   "seconds": 42.59,
+   "tokens_in": 1363,
+   "tokens_out": 698,
+   "size": [
+    1000,
+    635
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

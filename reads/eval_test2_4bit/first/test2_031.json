@@ -1,0 +1,25 @@
+{
+ "page": "test2_031.jpg",
+ "sha": "d6937cb26d40de54d7a6586a969c27d89aff96f36f8197f19f86512c46f42255",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 29.05,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"SKETCH PHARMA TRADERS\", \"bill_no\": \"E816/031\", \"bill_date\": \"12/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Spirinolactone Tablets 25mg\", \"batch\": \"OD7380\", \"expiry\": \"01/27\", \"qty\": \"100\", \"rate\": \"348.25\", \"amount\": \"34825.00\"}, {\"sr\": \"2\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"560722\", \"expiry\": \"12/29\", \"qty\": \"30\", \"rate\": \"32.59\", \"amount\": \"977.70\"}, {\"sr\": \"3\", \"product\": \"Infusion Set (BMO)\", \"batch\": \"BIV020\", \"expiry\": \"07/27\", \"qty\": \"12\", \"rate\": \"337.59\", \"amount\": \"4051.08\"}, {\"sr\": \"4\", \"product\": \"Vildagliptin Tablets 50mg\", \"batch\": \"6117466\", \"expiry\": \"07/26\", \"qty\": \"10\", \"rate\": \"305.95\", \"amount\": \"3059.50\"}, {\"sr\": \"5\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"TJ3880\", \"expiry\": \"04/28\", \"qty\": \"100\", \"rate\": \"194.09\", \"amount\": \"19409.00\"}, {\"sr\": \"6\", \"product\": \"Sitagliptin Tablets 100mg\", \"batch\": \"WA9032\", \"expiry\": \"04/28\", \"qty\": \"50\", \"rate\": \"97.95\", \"amount\": \"4897.50\"}, {\"sr\": \"7\", \"product\": \"Pantoprazole Gastro Resistant Tablets 1P\", \"batch\": \"HT25203\", \"expiry\": \"04/28\", \"qty\": \"25\", \"rate\": \"111.97\", \"amount\": \"2799.25\"}], \"total\": \"73519.98\"}",
+   "seconds": 29.05,
+   "tokens_in": 1363,
+   "tokens_out": 471,
+   "size": [
+    1000,
+    581
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

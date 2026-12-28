@@ -1,0 +1,35 @@
+{
+ "page": "test2_015.jpg",
+ "sha": "cd4370821a6b1c8278a5b4b3c7816bd6e96e5af9fed5aef5d65c270a3d6e0337",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 20.54,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Sampal-650 (Paracetamol Tablets) 3.9 - 650mg\", \"batch\": \"14020115\", \"expiry\": \"01/07\"}, {\"sr\": \"2\", \"product\": \"Ketoprofen Injection 100\", \"batch\": \"132899\", \"expiry\": \"05/08\"}, {\"sr\": \"3\", \"product\": \"Vancocin Injection 500mg\", \"batch\": \"31551\", \"expiry\": \"07/07\"}, {\"sr\": \"4\", \"product\": \"Paracetamol Phenylephrine 100, Diphenhydramine\", \"batch\": \"A071423\", \"expiry\": \"10/07\"}]",
+   "seconds": 10.75,
+   "tokens_in": 1309,
+   "tokens_out": 161,
+   "size": [
+    1800,
+    185
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Spironelectone Tablets 25mg\", \"batch\": \"XPR98C15\", \"expiry\": \"07/28\"}, {\"sr\": \"6\", \"product\": \"Levocetirizine Tablets 5mg\", \"batch\": \"CA9543\", \"expiry\": \"07/28\"}, {\"sr\": \"7\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"UZ04623\", \"expiry\": \"07/28\"}]",
+   "seconds": 8.16,
+   "tokens_in": 1309,
+   "tokens_out": 115,
+   "size": [
+    1800,
+    148
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

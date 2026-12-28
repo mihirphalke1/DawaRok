@@ -1,0 +1,25 @@
+{
+ "page": "test2_014.jpg",
+ "sha": "a629064f27112d5f5677ce57bffbf6c8b223b1262b91b9fae3b42986fdaacdde",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 32.98,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"PROTOTYPE MEDICOS\", \"bill_no\": \"E670/014\", \"bill_date\": \"23/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Itraconazole Capsules USP 100 mg\", \"batch\": \"ITR19\", \"expiry\": \"06/2027\", \"qty\": \"30\", \"rate\": \"165.94\", \"amount\": \"4978.20\"}, {\"sr\": \"2\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"EFY42906\", \"expiry\": \"03/2028\", \"qty\": \"30\", \"rate\": \"382.37\", \"amount\": \"11471.10\"}, {\"sr\": \"3\", \"product\": \"Sitagliptin Tablets 100mg\", \"batch\": \"CX02045\", \"expiry\": \"08/2029\", \"qty\": \"20\", \"rate\": \"339.44\", \"amount\": \"6788.80\"}, {\"sr\": \"4\", \"product\": \"Cefpodoxime Proxetil Tablets IP\", \"batch\": \"GLRTG1336\", \"expiry\": \"06/2027\", \"qty\": \"20\", \"rate\": \"57.07\", \"amount\": \"1141.40\"}, {\"sr\": \"5\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"YN175179\", \"expiry\": \"02/2027\", \"qty\": \"100\", \"rate\": \"363.42\", \"amount\": \"36342.00\"}, {\"sr\": \"6\", \"product\": \"Vildagliptin Tablets 50mg\", \"batch\": \"BV9641\", \"expiry\": \"03/2028\", \"qty\": \"5\", \"rate\": \"255.70\", \"amount\": \"1278.50\"}, {\"sr\": \"7\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"XST83355\", \"expiry\": \"06/2027\", \"qty\": \"100\", \"rate\": \"285.24\", \"amount\": \"28524.00\"}, {\"sr\": \"8\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"529467\", \"expiry\": \"05/2028\", \"qty\": \"100\", \"rate\": \"165.08\", \"amount\": \"16508.00\"}], \"total\": \"107032.00\"}",
+   "seconds": 32.98,
+   "tokens_in": 1363,
+   "tokens_out": 537,
+   "size": [
+    1000,
+    624
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

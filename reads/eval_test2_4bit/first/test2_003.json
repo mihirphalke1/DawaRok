@@ -1,0 +1,25 @@
+{
+ "page": "test2_003.jpg",
+ "sha": "8a848befd7ec346b6f647a5041f6de68988aef2126cfa431c7c2bacdbc8068b9",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 36.92,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"SKETCH PHARMA TRADERS\", \"bill_no\": \"E485/003\", \"bill_date\": \"14/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"ZGU34481\", \"expiry\": \"02/28\", \"qty\": \"10+2\", \"rate\": \"262.51\", \"amount\": \"2625.10\"}, {\"sr\": \"2\", \"product\": \"Vildagliptin Tablets 50mg\", \"batch\": \"ZF0058\", \"expiry\": \"01/27\", \"qty\": \"5\", \"rate\": \"134.92\", \"amount\": \"674.60\"}, {\"sr\": \"3\", \"product\": \"Sucralfate Suspension 200ml\", \"batch\": \"MBQ28205\", \"expiry\": \"07/29\", \"qty\": \"20\", \"rate\": \"378.83\", \"amount\": \"7576.60\"}, {\"sr\": \"4\", \"product\": \"Ramipril Tablets 5mg\", \"batch\": \"A23V953\", \"expiry\": \"12/29\", \"qty\": \"10\", \"rate\": \"327.84\", \"amount\": \"3278.40\"}, {\"sr\": \"5\", \"product\": \"Gabapentin Tablets IP 300 mg\", \"batch\": \"TSFD0897\", \"expiry\": \"04/27\", \"qty\": \"20+1\", \"rate\": \"162.06\", \"amount\": \"3241.20\"}, {\"sr\": \"6\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"WE-76759\", \"expiry\": \"10/27\", \"qty\": \"25+1\", \"rate\": \"22.18\", \"amount\": \"554.50\"}, {\"sr\": \"7\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"UU4633\", \"expiry\": \"06/28\", \"qty\": \"25\", \"rate\": \"92.32\", \"amount\": \"2308.00\"}, {\"sr\": \"8\", \"product\": \"Loperamide Hydrochloride Tablets IP 2 mg\", \"batch\": \"LGK25007\", \"expiry\": \"12/28\", \"qty\": \"5\", \"rate\": \"13.62\", \"amount\": \"68.10\"}], \"total\": \"20326.50\"}",
+   "seconds": 36.92,
+   "tokens_in": 2123,
+   "tokens_out": 535,
+   "size": [
+    1240,
+    749
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

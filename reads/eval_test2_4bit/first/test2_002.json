@@ -1,0 +1,25 @@
+{
+ "page": "test2_002.jpg",
+ "sha": "9c7f30f4dda71031288844c579d04a8661c63a84a4a003a4a22762da9e1d2f9c",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 46.54,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"SKETCH PHARMA TRADERS\", \"bill_no\": \"E607/002\", \"bill_date\": \"04/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Tramadol Injection 2ml\", \"batch\": \"OSE42L78\", \"expiry\": \"07/2029\", \"qty\": \"30\", \"rate\": \"222.62\", \"amount\": \"6678.60\"}, {\"sr\": \"2\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"WEV05480\", \"expiry\": \"12/2027\", \"qty\": \"10\", \"rate\": \"96.75\", \"amount\": \"967.50\"}, {\"sr\": \"3\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"G63202\", \"expiry\": \"07/2029\", \"qty\": \"20\", \"rate\": \"316.64\", \"amount\": \"6332.80\"}, {\"sr\": \"4\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"566334\", \"expiry\": \"01/2027\", \"qty\": \"50\", \"rate\": \"106.12\", \"amount\": \"5306.00\"}, {\"sr\": \"5\", \"product\": \"Deflazacort Tablets\", \"batch\": \"TGT25092\", \"expiry\": \"03/2027\", \"qty\": \"100\", \"rate\": \"277.53\", \"amount\": \"27753.00\"}, {\"sr\": \"6\", \"product\": \"Carvedilol Tablets 6.25mg\", \"batch\": \"KPF65206\", \"expiry\": \"06/2027\", \"qty\": \"100\", \"rate\": \"188.66\", \"amount\": \"18866.00\"}, {\"sr\": \"7\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"638700\", \"expiry\": \"12/2028\", \"qty\": \"10\", \"rate\": \"135.69\", \"amount\": \"1356.90\"}, {\"sr\": \"8\", \"product\": \"Carvedilol Tablets 6.25mg\", \"batch\": \"JCY24977\", \"expiry\": \"01/2029\", \"qty\": \"50\", \"rate\": \"265.27\", \"amount\": \"13263.50\"}, {\"sr\": \"9\", \"product\": \"Fexofenadine Tablets 120mg\", \"batch\": \"CYZ61610\", \"expiry\": \"11/2027\", \"qty\": \"12\", \"rate\": \"266.13\", \"amount\": \"3193.56\"}, {\"sr\": \"10\", \"product\": \"Amlodipine & Atenolol Tablets I.P.\", \"batch\": \"18261454A\", \"expiry\": \"09/2029\", \"qty\": \"100\", \"rate\": \"355.29\", \"amount\": \"35529.00\"}, {\"sr\": \"11\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"3578P\", \"expiry\": \"01/2027\", \"qty\": \"25\", \"rate\": \"17.58\", \"amount\": \"439.50\"}], \"total\": \"119686.36\"}",
+   "seconds": 46.54,
+   "tokens_in": 2123,
+   "tokens_out": 719,
+   "size": [
+    1240,
+    869
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

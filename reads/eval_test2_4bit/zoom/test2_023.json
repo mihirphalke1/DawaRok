@@ -1,0 +1,35 @@
+{
+ "page": "test2_023.jpg",
+ "sha": "279fb6364504ab937a5ec1fdf37b1bc91a456a6aeafb9e740c717eb05cca7473",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 22.5,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"629840\", \"expiry\": \"05/2029\"}, {\"sr\": \"2\", \"product\": \"Amoxycillin and Potassium Clavulanate Tablets IP\", \"batch\": \"25443966\", \"expiry\": \"03/2027\"}, {\"sr\": \"3\", \"product\": \"Telmisartan & Amlodipine Tablets I.P.\", \"batch\": \"2510095\", \"expiry\": \"09/2027\"}, {\"sr\": \"4\", \"product\": \"Lactulose Syrup 100ml\", \"batch\": \"940709\", \"expiry\": \"04/2027\"}]",
+   "seconds": 10.52,
+   "tokens_in": 1309,
+   "tokens_out": 156,
+   "size": [
+    1800,
+    220
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Rabeprazole Sodium & Domperidone Tablets\", \"batch\": \"SPT41866\", \"expiry\": \"12/2027\"}, {\"sr\": \"6\", \"product\": \"Torsemide Tablets 10mg\", \"batch\": \"DO4353\", \"expiry\": \"05/2028\"}, {\"sr\": \"7\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"YQT61O64\", \"expiry\": \"04/2027\"}, {\"sr\": \"8\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"318726\", \"expiry\": \"10/2028\"}]",
+   "seconds": 10.26,
+   "tokens_in": 1309,
+   "tokens_out": 151,
+   "size": [
+    1800,
+    220
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

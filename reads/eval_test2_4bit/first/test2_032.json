@@ -1,0 +1,25 @@
+{
+ "page": "test2_032.jpg",
+ "sha": "ca730a3f434f9efed5234977b790b92262d98c7da4e266250d71f2c2832ac973",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 38.52,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"OUTLINE HEALTH SUPPLIES\", \"bill_no\": \"E676/032\", \"bill_date\": \"23/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"SG-25800\", \"expiry\": \"01/2029\", \"qty\": \"12\", \"rate\": \"257.19\", \"amount\": \"3086.28\"}, {\"sr\": \"2\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"B78888\", \"expiry\": \"04/2028\", \"qty\": \"12\", \"rate\": \"174.79\", \"amount\": \"2097.48\"}, {\"sr\": \"3\", \"product\": \"Dexamethasone Sodium Phosphate Injection IP\", \"batch\": \"V250519\", \"expiry\": \"04/2027\", \"qty\": \"25\", \"rate\": \"262.51\", \"amount\": \"6562.75\"}, {\"sr\": \"4\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"ED3074\", \"expiry\": \"07/2029\", \"qty\": \"12\", \"rate\": \"67.68\", \"amount\": \"812.16\"}, {\"sr\": \"5\", \"product\": \"Dexamethasone Injection 2ml\", \"batch\": \"JZ070A35\", \"expiry\": \"03/2028\", \"qty\": \"50\", \"rate\": \"30.16\", \"amount\": \"1508.00\"}, {\"sr\": \"6\", \"product\": \"Iron And Folic Acid Syrup IP\", \"batch\": \"0507255PB1\", \"expiry\": \"06/2027\", \"qty\": \"10\", \"rate\": \"332.06\", \"amount\": \"3320.60\"}, {\"sr\": \"7\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"424337\", \"expiry\": \"03/2027\", \"qty\": \"10\", \"rate\": \"328.92\", \"amount\": \"3289.20\"}, {\"sr\": \"8\", \"product\": \"Sucralfate Suspension 200ml\", \"batch\": \"079962\", \"expiry\": \"03/2029\", \"qty\": \"5\", \"rate\": \"43.85\", \"amount\": \"219.25\"}, {\"sr\": \"9\", \"product\": \"Lactulose Syrup 100ml\", \"batch\": \"0648U\", \"expiry\": \"07/2028\", \"qty\": \"100\", \"rate\": \"292.02\", \"amount\": \"29202.00\"}], \"total\": \"50097.72\"}",
+   "seconds": 38.52,
+   "tokens_in": 1793,
+   "tokens_out": 591,
+   "size": [
+    1000,
+    649
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

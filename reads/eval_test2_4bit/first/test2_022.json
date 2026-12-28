@@ -1,0 +1,25 @@
+{
+ "page": "test2_022.jpg",
+ "sha": "a26551f4f12e2b6547de82912fffd7960d1ee2f449fd67ddcb8010642f12bda1",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 32.15,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"BLANK SURGICAL STORES\", \"bill_no\": \"E101/022\", \"bill_date\": \"11/12/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Vitamin B-Complex Capsules\", \"batch\": \"KBC2521\", \"expiry\": \"Oct-27\", \"qty\": \"12\", \"rate\": \"30.54\", \"amount\": \"366.48\"}, {\"sr\": \"2\", \"product\": \"Aceclofenac and Paracetamol\", \"batch\": \"T251109\", \"expiry\": \"Oct-27\", \"qty\": \"50\", \"rate\": \"10.15\", \"amount\": \"482.13\"}, {\"sr\": \"3\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"LG-14874\", \"expiry\": \"Jul-29\", \"qty\": \"50\", \"rate\": \"166.51\", \"amount\": \"8325.50\"}, {\"sr\": \"4\", \"product\": \"Lactulose Syrup 100ml\", \"batch\": \"H77664\", \"expiry\": \"May-27\", \"qty\": \"12\", \"rate\": \"107.12\", \"amount\": \"1156.90\"}, {\"sr\": \"5\", \"product\": \"Amoxicillin Capsules 500mg\", \"batch\": \"0963N\", \"expiry\": \"Dec-27\", \"qty\": \"100\", \"rate\": \"132.12\", \"amount\": \"13212.00\"}, {\"sr\": \"6\", \"product\": \"Amoxicillin Capsules 500mg\", \"batch\": \"Q53R774\", \"expiry\": \"Dec-27\", \"qty\": \"10\", \"rate\": \"368.63\", \"amount\": \"3686.30\"}, {\"sr\": \"7\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"5387S\", \"expiry\": \"Feb-29\", \"qty\": \"50\", \"rate\": \"154.45\", \"amount\": \"7722.50\"}], \"total\": \"34951.81\"}",
+   "seconds": 32.15,
+   "tokens_in": 2123,
+   "tokens_out": 466,
+   "size": [
+    1240,
+    682
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

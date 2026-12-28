@@ -1,0 +1,25 @@
+{
+ "page": "test2_004.jpg",
+ "sha": "75ca2c919cbe48ffb03916bcdea189c0c6fef9df5829e19f8fce28b2d8b221da",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 33.01,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"BLANK SURGICAL STORES\", \"bill_no\": \"E360/004\", \"bill_date\": \"19/12/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Dexamethasone Injection 2ml\", \"batch\": \"VN-36473\", \"expiry\": \"Sep-27\", \"qty\": \"25\", \"rate\": \"327.32\", \"amount\": \"7364.70\"}, {\"sr\": \"2\", \"product\": \"Calcium and Vitamin D3 Tablets IP\", \"batch\": \"MT25D71\", \"expiry\": \"Mar-27\", \"qty\": \"100\", \"rate\": \"79.64\", \"amount\": \"7964.00\"}, {\"sr\": \"3\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"STM82J41\", \"expiry\": \"May-27\", \"qty\": \"10\", \"rate\": \"366.79\", \"amount\": \"3301.11\"}, {\"sr\": \"4\", \"product\": \"ALBEKAL 400 (Albendazole Tablets I.P. 400 mg)\", \"batch\": \"ALB02F5A\", \"expiry\": \"May-27\", \"qty\": \"12\", \"rate\": \"292.49\", \"amount\": \"3509.88\"}, {\"sr\": \"5\", \"product\": \"Vildagliptin Tablets 50mg\", \"batch\": \"YJ0736\", \"expiry\": \"Nov-28\", \"qty\": \"10\", \"rate\": \"328.97\", \"amount\": \"3289.70\"}, {\"sr\": \"6\", \"product\": \"Sitagliptin Tablets 100mg\", \"batch\": \"U68149\", \"expiry\": \"Jun-27\", \"qty\": \"25\", \"rate\": \"42.66\", \"amount\": \"959.85\"}, {\"sr\": \"7\", \"product\": \"Povidone Iodine Solution 100ml\", \"batch\": \"EN0548\", \"expiry\": \"Jan-29\", \"qty\": \"5\", \"rate\": \"255.01\", \"amount\": \"1275.05\"}], \"total\": \"27664.29\"}",
+   "seconds": 33.0,
+   "tokens_in": 2123,
+   "tokens_out": 482,
+   "size": [
+    1240,
+    682
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

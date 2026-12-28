@@ -1,0 +1,25 @@
+{
+ "page": "test2_028.jpg",
+ "sha": "dfb007864c7b4a75cc73c95bf32778cc050103df36eaf076aaafc6fc5602da32",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 31.47,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"BLANK SURGICAL STORES\", \"bill_no\": \"E469/028\", \"bill_date\": \"10/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Tramadol Injection 2ml\", \"batch\": \"O87149\", \"expiry\": \"Jun-27\", \"qty\": \"100\", \"rate\": \"75.02\", \"amount\": \"6751.80\"}, {\"sr\": \"2\", \"product\": \"Tramadol Injection 2ml\", \"batch\": \"PT8635\", \"expiry\": \"Apr-27\", \"qty\": \"50\", \"rate\": \"386.64\", \"amount\": \"17398.80\"}, {\"sr\": \"3\", \"product\": \"Dispersible Aspirin Tablets\", \"batch\": \"T6705\", \"expiry\": \"Jun-27\", \"qty\": \"25\", \"rate\": \"250.81\", \"amount\": \"5643.23\"}, {\"sr\": \"4\", \"product\": \"Hydroxyzine Oral Solution I.P.\", \"batch\": \"HO1LF082\", \"expiry\": \"May-27\", \"qty\": \"30\", \"rate\": \"96.66\", \"amount\": \"2899.80\"}, {\"sr\": \"5\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"3296P\", \"expiry\": \"Nov-27\", \"qty\": \"10\", \"rate\": \"375.21\", \"amount\": \"3376.89\"}, {\"sr\": \"6\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"DM9666\", \"expiry\": \"Oct-27\", \"qty\": \"10\", \"rate\": \"37.97\", \"amount\": \"360.72\"}, {\"sr\": \"7\", \"product\": \"Paracetamol Tablets IP\", \"batch\": \"PPETL009\", \"expiry\": \"Sep-28\", \"qty\": \"12\", \"rate\": \"363.16\", \"amount\": \"4140.02\"}, {\"sr\": \"8\", \"product\": \"Ranpiril Tablets 5mg\", \"batch\": \"6464K\", \"expiry\": \"Mar-28\", \"qty\": \"12\", \"rate\": \"25.38\", \"amount\": \"304.56\"}], \"total\": \"40875.82\"}",
+   "seconds": 31.47,
+   "tokens_in": 1363,
+   "tokens_out": 515,
+   "size": [
+    1080,
+    617
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "test2_029.jpg",
+ "sha": "9fd5c4a99356299726860e8848ee169adcf69eadf5cd75a70ba147fb5c77bd5f",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 24.69,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Fexofenadine Tablets 120mg\", \"batch\": \"AHR70E38\", \"expiry\": \"07/2027\"}, {\"sr\": \"2\", \"product\": \"Fexofenadine Tablets 120mg\", \"batch\": \"LSL30X38\", \"expiry\": \"01/2029\"}, {\"sr\": \"3\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"UJ-96138\", \"expiry\": \"02/2028\"}, {\"sr\": \"4\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"G23K660\", \"expiry\": \"10/2028\"}, {\"sr\": \"5\", \"product\": \"Budesonide Inhaler 200mcg\", \"batch\": \"XZ6704\", \"expiry\": \"05/2029\"}]",
+   "seconds": 12.76,
+   "tokens_in": 1309,
+   "tokens_out": 196,
+   "size": [
+    1800,
+    264
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Amoxicillin Capsules 500mg\", \"batch\": \"FT6800\", \"expiry\": \"07/2029\"}, {\"sr\": \"7\", \"product\": \"Pantoprazole Gastro-resistant Tablets IP\", \"batch\": \"GD25214\", \"expiry\": \"11/2027\"}, {\"sr\": \"8\", \"product\": \"Spironolactone Tablets 25mg\", \"batch\": \"KLR88670\", \"expiry\": \"11/2028\"}, {\"sr\": \"9\", \"product\": \"Tramadol Injection 2ml\", \"batch\": \"963561\", \"expiry\": \"11/2027\"}]",
+   "seconds": 10.12,
+   "tokens_in": 1309,
+   "tokens_out": 149,
+   "size": [
+    1800,
+    220
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

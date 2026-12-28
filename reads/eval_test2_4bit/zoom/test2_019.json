@@ -1,0 +1,35 @@
+{
+ "page": "test2_019.jpg",
+ "sha": "507e361e26475fd7eeb177d73ce73b073b177e24c262a8c5731dbec04672f160",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 22.69,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"DNPL\", \"batch\": \"S48B996\", \"expiry\": \"09/28\"}, {\"sr\": \"2\", \"product\": \"GRCX\", \"batch\": \"TVL73R08\", \"expiry\": \"09/27\"}, {\"sr\": \"3\", \"product\": \"BLX\", \"batch\": \"VSPT2545\", \"expiry\": \"08/27\"}, {\"sr\": \"4\", \"product\": \"GRCX\", \"batch\": \"UMI25267\", \"expiry\": \"09/27\"}, {\"sr\": \"5\", \"product\": \"DNPL\", \"batch\": \"2268A\", \"expiry\": \"08/29\"}]",
+   "seconds": 10.51,
+   "tokens_in": 1309,
+   "tokens_out": 155,
+   "size": [
+    1800,
+    252
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"FYNO\", \"batch\": \"47675\", \"expiry\": \"03/27\"}, {\"sr\": \"7\", \"product\": \"DNPL\", \"batch\": \"X00K306\", \"expiry\": \"06/29\"}, {\"sr\": \"8\", \"product\": \"CEDR\", \"batch\": \"DCH02Y18\", \"expiry\": \"11/27\"}, {\"sr\": \"9\", \"product\": \"FYNO\", \"batch\": \"RDP45010\", \"expiry\": \"02/29\"}, {\"sr\": \"10\", \"product\": \"GRCX\", \"batch\": \"PSO21C35\", \"expiry\": \"03/29\"}]",
+   "seconds": 10.38,
+   "tokens_in": 1309,
+   "tokens_out": 153,
+   "size": [
+    1800,
+    252
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "test2_004.jpg",
+ "sha": "75ca2c919cbe48ffb03916bcdea189c0c6fef9df5829e19f8fce28b2d8b221da",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 20.26,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Dexamethasone Injection 2ml\", \"batch\": \"VN-36473\", \"expiry\": \"Sep-27\"}, {\"sr\": \"2\", \"product\": \"Calcium and Vitamin D3 Tablets IP\", \"batch\": \"MT25D71\", \"expiry\": \"Mar-27\"}, {\"sr\": \"3\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"STM82J41\", \"expiry\": \"May-27\"}, {\"sr\": \"4\", \"product\": \"ALBEKAL 400 (Albendazole Tablets I.P. 400 mg)\", \"batch\": \"ALB02F5A\", \"expiry\": \"May-27\"}]",
+   "seconds": 10.69,
+   "tokens_in": 1309,
+   "tokens_out": 159,
+   "size": [
+    1800,
+    180
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Vildagliptin Tablets 50mg\", \"batch\": \"YJ0736\", \"expiry\": \"Nov-28\"}, {\"sr\": \"6\", \"product\": \"Sitagliptin Tablets 100mg\", \"batch\": \"U68149\", \"expiry\": \"Jun-27\"}, {\"sr\": \"7\", \"product\": \"Povidone Iodine Solution 100ml\", \"batch\": \"EN0548\", \"expiry\": \"Jan-29\"}]",
+   "seconds": 8.0,
+   "tokens_in": 1309,
+   "tokens_out": 112,
+   "size": [
+    1800,
+    144
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

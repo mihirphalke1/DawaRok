@@ -1,0 +1,25 @@
+{
+ "page": "test2_015.jpg",
+ "sha": "cd4370821a6b1c8278a5b4b3c7816bd6e96e5af9fed5aef5d65c270a3d6e0337",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 36.29,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"DRAFT MEDICAL HALL\",\n  \"bill_no\": \"R944/015\",\n  \"bill_date\": \"24/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Pamol-650 (Paracetamol Tablets) 1.9. 650mg\",\n      \"batch\": \"14020115\",\n      \"expiry\": \"01/12\",\n      \"qty\": \"30 1X10\",\n      \"rate\": \"101.92\",\n      \"amount\": \"3045.60\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Meropenem Injection 1g\",\n      \"batch\": \"31551\",\n      \"expiry\": \"07/24\",\n      \"qty\": \"100 1X8\",\n      \"rate\": \"327.35\",\n      \"amount\": \"32735.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Vancomycin Injection 500mg\",\n      \"batch\": \"AHT1428\",\n      \"expiry\": \"03/24\",\n      \"qty\": \"25 1X8\",\n      \"rate\": \"83.14\",\n      \"amount\": \"2078.50\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Paracetamol Phenyphenazine Hcl. Diphen\",\n      \"batch\": \"KPS98C11\",\n      \"expiry\": \"03/24\",\n      \"qty\": \"25 60ML\",\n      \"rate\": \"78.18\",\n      \"amount\": \"3909.00\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Spironeclorone Tablets 25mg\",\n      \"batch\": \"A9S43\",\n      \"expiry\": \"03/24\",\n      \"qty\": \"50 1X8\",\n      \"rate\": \"271.68\",\n      \"amount\": \"6792.00\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Levocetirizine Tablets 5mg\",\n      \"batch\": \"UXD04239\",\n      \"expiry\": \"03/24\",\n      \"qty\": \"20 1X10\",\n      \"rate\": \"298.94\",\n      \"amount\": \"7471.50\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Fluconazole Tablets 150mg\",\n      \"batch\": null,\n      \"expiry\": null,\n      \"qty\": \"35 1X8\",\n      \"rate\": null,\n      \"amount\": null\n    }\n  ],\n  \"total\": \"42492.35\"\n}\n```",
+   "seconds": 36.29,
+   "tokens_in": 1363,
+   "tokens_out": 591,
+   "size": [
+    1000,
+    583
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

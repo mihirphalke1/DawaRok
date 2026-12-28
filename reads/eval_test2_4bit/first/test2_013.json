@@ -1,0 +1,25 @@
+{
+ "page": "test2_013.jpg",
+ "sha": "5719c0b44063475227fe13a31a111a42a833e997c54fe14227f32cf2074ae2bb",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 49.8,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"SKETCH PHARMA TRADERS\", \"bill_no\": \"E172/013\", \"bill_date\": \"16/12/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Torsamide Tablets 10mg\", \"batch\": \"QE6277\", \"expiry\": \"03/27\", \"qty\": \"50\", \"rate\": \"210.91\", \"amount\": \"10545.50\"}, {\"sr\": \"2\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"ZGG08M79\", \"expiry\": \"02/28\", \"qty\": \"12\", \"rate\": \"109.99\", \"amount\": \"1319.88\"}, {\"sr\": \"3\", \"product\": \"Pregabalin Capsules 75mg\", \"batch\": \"192564\", \"expiry\": \"03/28\", \"qty\": \"12\", \"rate\": \"92.65\", \"amount\": \"1111.80\"}, {\"sr\": \"4\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"0018B\", \"expiry\": \"06/29\", \"qty\": \"25\", \"rate\": \"39.22\", \"amount\": \"980.50\"}, {\"sr\": \"5\", \"product\": \"Sucralfate Suspension 200ml\", \"batch\": \"N77209\", \"expiry\": \"05/27\", \"qty\": \"50\", \"rate\": \"237.44\", \"amount\": \"11872.00\"}, {\"sr\": \"6\", \"product\": \"Aceclofenac and Paracetamol\", \"batch\": \"SPT251764A\", \"expiry\": \"07/27\", \"qty\": \"12\", \"rate\": \"254.59\", \"amount\": \"3055.08\"}, {\"sr\": \"7\", \"product\": \"Budesonide Inhaler 200mcg\", \"batch\": \"FH206R05\", \"expiry\": \"04/29\", \"qty\": \"20\", \"rate\": \"188.48\", \"amount\": \"3769.60\"}, {\"sr\": \"8\", \"product\": \"Amoxicillin Capsules 500mg\", \"batch\": \"584003\", \"expiry\": \"03/29\", \"qty\": \"10\", \"rate\": \"475.49\", \"amount\": \"3804.00\"}, {\"sr\": \"9\", \"product\": \"Gabapentin Capsules 300mg\", \"batch\": \"G1177/1\", \"expiry\": \"01/27\", \"qty\": \"10\", \"rate\": \"140.19\", \"amount\": \"1401.90\"}, {\"sr\": \"10\", \"product\": \"Aceclofenac & Paracetamol Tablets I.P.\", \"batch\": \"5725004\", \"expiry\": \"02/28\", \"qty\": \"50\", \"rate\": \"333.85\", \"amount\": \"16692.50\"}, {\"sr\": \"11\", \"product\": \"Sodium Polystyrene Sulfonate EP\", \"batch\": \"SC42098M24\", \"expiry\": \"07/29\", \"qty\": \"20\", \"rate\": \"51.51\", \"amount\": \"1030.20\"}, {\"sr\": \"12\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"P90506\", \"expiry\": \"05/28\", \"qty\": \"25\", \"rate\": \"56.05\", \"amount\": \"1401.25\"}], \"total\": \"59833.42\"}",
+   "seconds": 49.8,
+   "tokens_in": 1793,
+   "tokens_out": 770,
+   "size": [
+    1000,
+    698
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

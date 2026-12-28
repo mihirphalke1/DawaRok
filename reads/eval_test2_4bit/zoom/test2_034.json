@@ -1,0 +1,35 @@
+{
+ "page": "test2_034.jpg",
+ "sha": "6509a5b2b3ae6219f5e015f7c08825d7b1f4607641ab6cc656803bb26ebc271d",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 19.85,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Montelukast and Levocetirizine Tablet (Dumetil)\", \"batch\": \"BML062\", \"expiry\": \"Nov-27\"}, {\"sr\": \"2\", \"product\": \"Lamotrigine Disposable Tablets 25 mg\", \"batch\": \"C190X16\", \"expiry\": \"Jul-27\"}, {\"sr\": \"3\", \"product\": \"Lactulose Syrup 100ml\", \"batch\": \"V200453\", \"expiry\": \"Feb-28\"}, {\"sr\": \"4\", \"product\": \"Amoxicillin Capsules 500mg\", \"batch\": \"2203W\", \"expiry\": \"May-28\"}]",
+   "seconds": 10.46,
+   "tokens_in": 1309,
+   "tokens_out": 156,
+   "size": [
+    1800,
+    194
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Fexofenadine Tablets 120mg\", \"batch\": \"5601G\", \"expiry\": \"Dec-28\"}, {\"sr\": \"6\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"7513B\", \"expiry\": \"Aug-29\"}, {\"sr\": \"7\", \"product\": \"Warfarin Tablets 5mg\", \"batch\": \"8642N\", \"expiry\": \"Sep-28\"}]",
+   "seconds": 7.92,
+   "tokens_in": 1309,
+   "tokens_out": 110,
+   "size": [
+    1800,
+    155
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

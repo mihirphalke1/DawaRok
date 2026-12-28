@@ -1,0 +1,35 @@
+{
+ "page": "test2_013.jpg",
+ "sha": "5719c0b44063475227fe13a31a111a42a833e997c54fe14227f32cf2074ae2bb",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 26.0,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"KYRA\", \"batch\": \"QE6277\", \"expiry\": \"03/27\"}, {\"sr\": \"2\", \"product\": \"EVRM\", \"batch\": \"ZGG08M79\", \"expiry\": \"02/28\"}, {\"sr\": \"3\", \"product\": \"N2L\", \"batch\": \"192564\", \"expiry\": \"03/28\"}, {\"sr\": \"4\", \"product\": \"EVRM\", \"batch\": \"0018B\", \"expiry\": \"06/29\"}, {\"sr\": \"5\", \"product\": \"KYRA\", \"batch\": \"N77209\", \"expiry\": \"05/27\"}, {\"sr\": \"6\", \"product\": \"H7\", \"batch\": \"SPT251764A\", \"expiry\": \"07/27\"}]",
+   "seconds": 12.0,
+   "tokens_in": 1309,
+   "tokens_out": 183,
+   "size": [
+    1800,
+    301
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"7\", \"product\": \"ARVO\", \"batch\": \"FH206R05\", \"expiry\": \"04/29\"}, {\"sr\": \"8\", \"product\": \"BLX\", \"batch\": \"58-1903\", \"expiry\": \"03/29\"}, {\"sr\": \"9\", \"product\": \"KYRA\", \"batch\": \"G11771\", \"expiry\": \"01/27\"}, {\"sr\": \"10\", \"product\": \"N2L\", \"batch\": \"5725004\", \"expiry\": \"02/28\"}, {\"sr\": \"11\", \"product\": \"H7\", \"batch\": \"SC42098M24\", \"expiry\": \"07/29\"}, {\"sr\": \"12\", \"product\": \"GRCX\", \"batch\": \"P90596\", \"expiry\": \"05/28\"}]",
+   "seconds": 12.03,
+   "tokens_in": 1309,
+   "tokens_out": 182,
+   "size": [
+    1800,
+    301
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

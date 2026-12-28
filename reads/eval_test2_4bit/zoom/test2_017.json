@@ -1,0 +1,35 @@
+{
+ "page": "test2_017.jpg",
+ "sha": "4090dcf81067dd5ad4160aa550a8a3200680c405ccca8be7f4e5b0178d9a40ab",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 23.76,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Vancomycin Injection 500mg\", \"batch\": \"3747L\", \"expiry\": \"11/2029\"}, {\"sr\": \"2\", \"product\": \"Sucralfate Suspension 200ml\", \"batch\": \"G09307\", \"expiry\": \"02/2027\"}, {\"sr\": \"3\", \"product\": \"Heparin Injection 5ml\", \"batch\": \"M360879\", \"expiry\": \"10/2028\"}, {\"sr\": \"4\", \"product\": \"Heparin Injection 5ml\", \"batch\": \"VP9850\", \"expiry\": \"09/2028\"}, {\"sr\": \"5\", \"product\": \"Vildagliptin Tablets 50mg\", \"batch\": \"893514\", \"expiry\": \"10/2027\"}]",
+   "seconds": 11.88,
+   "tokens_in": 1309,
+   "tokens_out": 180,
+   "size": [
+    1800,
+    252
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"W45058\", \"expiry\": \"08/2028\"}, {\"sr\": \"7\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"279010\", \"expiry\": \"05/2028\"}, {\"sr\": \"8\", \"product\": \"Paracetamol Dispersible Tablets BP 500mg\", \"batch\": \"HPJ405\", \"expiry\": \"08/2027\"}, {\"sr\": \"9\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"C16817\", \"expiry\": \"01/2028\"}]",
+   "seconds": 10.1,
+   "tokens_in": 1309,
+   "tokens_out": 148,
+   "size": [
+    1800,
+    210
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

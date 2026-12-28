@@ -1,0 +1,35 @@
+{
+ "page": "test2_003.jpg",
+ "sha": "8a848befd7ec346b6f647a5041f6de68988aef2126cfa431c7c2bacdbc8068b9",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 21.77,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"ZGU34481\", \"expiry\": \"02/28\"}, {\"sr\": \"2\", \"product\": \"Vildagliptin Tablets 50mg\", \"batch\": \"ZF0058\", \"expiry\": \"01/27\"}, {\"sr\": \"3\", \"product\": \"Sucralfate Suspension 200ml\", \"batch\": \"MBQ28205\", \"expiry\": \"07/29\"}, {\"sr\": \"4\", \"product\": \"Ramipril Tablets 5mg\", \"batch\": \"A23V953\", \"expiry\": \"12/29\"}]",
+   "seconds": 9.92,
+   "tokens_in": 1309,
+   "tokens_out": 146,
+   "size": [
+    1800,
+    185
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Gabapentin Tablets IP 300 mg\", \"batch\": \"TSFD0897\", \"expiry\": \"04/27\"}, {\"sr\": \"6\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"WE-76759\", \"expiry\": \"10/27\"}, {\"sr\": \"7\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"UU4633\", \"expiry\": \"06/28\"}, {\"sr\": \"8\", \"product\": \"Loperamide Hydrochloride Tablets IP 2 mg\", \"batch\": \"LGK25007\", \"expiry\": \"12/28\"}]",
+   "seconds": 10.18,
+   "tokens_in": 1309,
+   "tokens_out": 150,
+   "size": [
+    1800,
+    185
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

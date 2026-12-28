@@ -1,0 +1,25 @@
+{
+ "page": "test2_007.jpg",
+ "sha": "abb78af99ca6a2ec73f4d72ee873d11d45db06bb6eb3d63de1b5f1f4d2448173",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 41.33,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"DRAFT MEDICAL HALL\",\n  \"bill_no\": \"E262/007\",\n  \"bill_date\": \"04/11/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Folic Acid Tablets IP. 0.4 mg\",\n      \"batch\": \"FO1TE033\",\n      \"expiry\": \"09/27\",\n      \"qty\": \"30\",\n      \"rate\": \"163.75\",\n      \"amount\": \"4912.50\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Tranexamic Acid Tablets 500mg\",\n      \"batch\": \"747893\",\n      \"expiry\": \"02/29\",\n      \"qty\": \"5\",\n      \"rate\": \"373.70\",\n      \"amount\": \"1868.50\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Dexamethasone Injection 2ml\",\n      \"batch\": \"AN4887\",\n      \"expiry\": \"06/27\",\n      \"qty\": \"30\",\n      \"rate\": \"289.40\",\n      \"amount\": \"8682.00\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Panlopazole Gastro-Resistant Tablets IP 40mg\",\n      \"batch\": \"WT25337\",\n      \"expiry\": \"06/27\",\n      \"qty\": \"12\",\n      \"rate\": \"296.75\",\n      \"amount\": \"3561.00\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Lactulose Syrup 100ml\",\n      \"batch\": \"RJ3081\",\n      \"expiry\": \"07/28\",\n      \"qty\": \"10\",\n      \"rate\": \"348.83\",\n      \"amount\": \"3488.30\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Tramadol Injection 2ml\",\n      \"batch\": \"208867\",\n      \"expiry\": \"09/27\",\n      \"qty\": \"5\",\n      \"rate\": \"353.86\",\n      \"amount\": \"1769.30\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Povidone Iodine Solution 100ml\",\n      \"batch\": \"S48334\",\n      \"expiry\": \"02/28\",\n      \"qty\": \"50\",\n      \"rate\": \"36.97\",\n      \"amount\": \"1848.50\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Levocetirizine Tablets 5mg\",\n      \"batch\": \"ER7625\",\n      \"expiry\": \"09/29\",\n      \"qty\": \"10\",\n      \"rate\": \"363.78\",\n      \"amount\": \"3637.80\"\n    }\n  ],\n  \"total\": \"31256.30\"\n}\n```",
+   "seconds": 41.33,
+   "tokens_in": 1793,
+   "tokens_out": 637,
+   "size": [
+    1080,
+    653
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

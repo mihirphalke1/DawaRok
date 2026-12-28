@@ -1,0 +1,25 @@
+{
+ "page": "test2_016.jpg",
+ "sha": "a6497f2abf5702a4bdba2a518bc10d9f7fd229ba9bc984d171fbd087995a48f9",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 36.26,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"Sample Hospital Store\", \"bill_no\": \"E904/016\", \"bill_date\": \"24/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Diclofenac Sodium Tablets IP 50 mg\", \"batch\": \"B2G2/06\", \"expiry\": \"May-27\", \"qty\": \"5\", \"rate\": \"173.90\", \"amount\": \"782.56\"}, {\"sr\": \"2\", \"product\": \"Carvedilol Tablets 0.25mg\", \"batch\": \"Z07/1624\", \"expiry\": \"Oct-26\", \"qty\": \"50\", \"rate\": \"109.49\", \"amount\": \"5474.50\"}, {\"sr\": \"3\", \"product\": \"Budesonide Inhaler 200mcg\", \"batch\": \"W9P02/18\", \"expiry\": \"Aug-26\", \"qty\": \"10\", \"rate\": \"40.52\", \"amount\": \"405.20\"}, {\"sr\": \"4\", \"product\": \"Aciclovir Tablets 400mg\", \"batch\": \"T45/291\", \"expiry\": \"Feb-26\", \"qty\": \"5\", \"rate\": \"88.28\", \"amount\": \"2066.40\"}, {\"sr\": \"5\", \"product\": \"Pregabalin Capsules 75mg\", \"batch\": \"AE-00452\", \"expiry\": \"Nov-26\", \"qty\": \"25\", \"rate\": \"143.16\", \"amount\": \"3400.76\"}, {\"sr\": \"6\", \"product\": \"Levocetirizine Tablets 5mg\", \"batch\": \"KX05/061\", \"expiry\": \"May-27\", \"qty\": \"5\", \"rate\": \"42.90\", \"amount\": \"2144.50\"}, {\"sr\": \"7\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"64034\", \"expiry\": \"Jul-26\", \"qty\": \"5\", \"rate\": \"366.33\", \"amount\": \"1781.65\"}, {\"sr\": \"8\", \"product\": \"Single use Hypodermic Needle\", \"batch\": \"455/291\", \"expiry\": \"Oct-30\", \"qty\": \"5\", \"rate\": \"241.63\", \"amount\": \"1208.15\"}, {\"sr\": \"9\", \"product\": \"Albendazole Tablets 400mg\", \"batch\": \"571719\", \"expiry\": \"Jul-29\", \"qty\": \"10\", \"rate\": \"100.04\", \"amount\": \"1000.40\"}], \"total\": \"18293.17\"}",
+   "seconds": 36.26,
+   "tokens_in": 1363,
+   "tokens_out": 592,
+   "size": [
+    1000,
+    592
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

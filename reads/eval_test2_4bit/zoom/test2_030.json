@@ -1,0 +1,35 @@
+{
+ "page": "test2_030.jpg",
+ "sha": "7e709e600dc4f3096c246035d0b37814edad6c420b74b785b8d29cd28c8f1a4a",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 24.53,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Dexamethasone Injection 2ml\", \"batch\": \"W19W014\", \"expiry\": \"Mar-27\"}, {\"sr\": \"2\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"TQ-56903\", \"expiry\": \"Dec-28\"}, {\"sr\": \"3\", \"product\": \"Sitagliptin Tablets 100mg\", \"batch\": \"O10W239\", \"expiry\": \"Apr-27\"}, {\"sr\": \"4\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"201576\", \"expiry\": \"Jun-27\"}, {\"sr\": \"5\", \"product\": \"Sucralfate Suspension 200ml\", \"batch\": \"OC-08850\", \"expiry\": \"Aug-29\"}]",
+   "seconds": 12.08,
+   "tokens_in": 1309,
+   "tokens_out": 184,
+   "size": [
+    1800,
+    240
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Sodium Chloride Injection I.P. (0.9% w/v). (NS)\", \"batch\": \"01BF2354\", \"expiry\": \"Feb-27\"}, {\"sr\": \"7\", \"product\": \"Pregabalin Capsules 75mg\", \"batch\": \"KSN57B06\", \"expiry\": \"Mar-27\"}, {\"sr\": \"8\", \"product\": \"Albendazole Tablets 400mg\", \"batch\": \"Y68430\", \"expiry\": \"Dec-27\"}, {\"sr\": \"9\", \"product\": \"Warfarin Tablets 5mg\", \"batch\": \"UYR83Z80\", \"expiry\": \"May-29\"}]",
+   "seconds": 10.64,
+   "tokens_in": 1309,
+   "tokens_out": 158,
+   "size": [
+    1800,
+    200
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

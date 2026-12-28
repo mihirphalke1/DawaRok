@@ -1,0 +1,25 @@
+{
+ "page": "test2_036.jpg",
+ "sha": "d7ddd9dc4933a897f4d2bff6bc734e7c9bbd31273d66062becd5166947897f81",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 36.25,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"OUTLINE HEALTH SUPPLIES\", \"bill_no\": \"E624/036\", \"bill_date\": \"09/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"V80128\", \"expiry\": \"Nov-28\", \"qty\": \"20\", \"rate\": \"308.20\", \"amount\": \"6164.00\"}, {\"sr\": \"2\", \"product\": \"Sitagliptin Tablets 100mg\", \"batch\": \"DL7529\", \"expiry\": \"Jan-27\", \"qty\": \"25+2\", \"rate\": \"305.90\", \"amount\": \"7647.50\"}, {\"sr\": \"3\", \"product\": \"Gabapentin Capsules 300mg\", \"batch\": \"DA0256\", \"expiry\": \"Jul-28\", \"qty\": \"12\", \"rate\": \"189.76\", \"amount\": \"2277.12\"}, {\"sr\": \"4\", \"product\": \"Albendazole Tablets IP 400 mg\", \"batch\": \"MT250995\", \"expiry\": \"Sep-27\", \"qty\": \"20\", \"rate\": \"233.75\", \"amount\": \"4675.00\"}, {\"sr\": \"5\", \"product\": \"Bromhexine Hydrochloride Syrup\", \"batch\": \"XL87G25\", \"expiry\": \"Jun-27\", \"qty\": \"5\", \"rate\": \"80.74\", \"amount\": \"403.70\"}, {\"sr\": \"6\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"VNQ87429\", \"expiry\": \"Mar-27\", \"qty\": \"20\", \"rate\": \"209.33\", \"amount\": \"4186.60\"}, {\"sr\": \"7\", \"product\": \"Vildagliptin Tablets 50mg\", \"batch\": \"E08U213\", \"expiry\": \"Apr-28\", \"qty\": \"5+2\", \"rate\": \"524.42\", \"amount\": \"1622.10\"}, {\"sr\": \"8\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"JFM68V93\", \"expiry\": \"Jun-27\", \"qty\": \"0+2\", \"rate\": \"180.42\", \"amount\": \"1804.20\"}, {\"sr\": \"9\", \"product\": \"Sitagliptin Tablets 100mg\", \"batch\": \"DM-56311\", \"expiry\": \"Nov-28\", \"qty\": \"100\", \"rate\": \"369.92\", \"amount\": \"36992.00\"}], \"total\": \"65772.22\"}",
+   "seconds": 36.25,
+   "tokens_in": 1363,
+   "tokens_out": 593,
+   "size": [
+    1000,
+    638
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

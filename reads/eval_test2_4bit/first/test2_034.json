@@ -1,0 +1,25 @@
+{
+ "page": "test2_034.jpg",
+ "sha": "6509a5b2b3ae6219f5e015f7c08825d7b1f4607641ab6cc656803bb26ebc271d",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 30.37,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"SKETCH PHARMA TRADERS\", \"bill_no\": \"E130034\", \"bill_date\": \"23/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Montelukast and Levocetirizine Tablet (Domestil)\", \"batch\": \"FYN0 GML062\", \"expiry\": \"Nov-27\", \"qty\": \"5\", \"rate\": \"15.88\", \"amount\": \"79.40\"}, {\"sr\": \"2\", \"product\": \"Lamotrigine Dispersible Tablets 25 mg\", \"batch\": \"DNPL CH0004\", \"expiry\": \"Jul-27\", \"qty\": \"20\", \"rate\": \"71.30\", \"amount\": \"1426.00\"}, {\"sr\": \"3\", \"product\": \"Lactulose Syrup 100ml\", \"batch\": \"KYRA V200483\", \"expiry\": \"Feb-28\", \"qty\": \"5\", \"rate\": \"365.99\", \"amount\": \"1846.96\"}, {\"sr\": \"4\", \"product\": \"Amoxicillin Capsules 500mg\", \"batch\": \"EVPRM 2203W\", \"expiry\": \"May-28\", \"qty\": \"10\", \"rate\": \"334.26\", \"amount\": \"3342.60\"}, {\"sr\": \"5\", \"product\": \"Fexofenadine Tablets 120mg\", \"batch\": \"DNPL 9501G\", \"expiry\": \"Dec-28\", \"qty\": \"12\", \"rate\": \"12.38\", \"amount\": \"133.49\"}, {\"sr\": \"6\", \"product\": \"Bisoprolol Tablets 5mg\", \"batch\": \"FYN0 7513B\", \"expiry\": \"Aug-29\", \"qty\": \"25\", \"rate\": \"258.59\", \"amount\": \"6464.75\"}, {\"sr\": \"7\", \"product\": \"Warfarin Tablets 5mg\", \"batch\": \"DNPL 8642N\", \"expiry\": \"Sep-28\", \"qty\": \"20\", \"rate\": \"59.15\", \"amount\": \"1183.00\"}], \"total\": \"14276.20\"}",
+   "seconds": 30.37,
+   "tokens_in": 1363,
+   "tokens_out": 497,
+   "size": [
+    1000,
+    550
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

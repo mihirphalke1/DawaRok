@@ -1,0 +1,35 @@
+{
+ "page": "test2_002.jpg",
+ "sha": "9c7f30f4dda71031288844c579d04a8661c63a84a4a003a4a22762da9e1d2f9c",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 28.88,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Tramadol Injection 2ml\", \"batch\": \"OSE42L78\", \"expiry\": \"07/2029\"}, {\"sr\": \"2\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"WEV05480\", \"expiry\": \"12/2027\"}, {\"sr\": \"3\", \"product\": \"Tranexamic Acid Tablets 500mg\", \"batch\": \"G63202\", \"expiry\": \"07/2029\"}, {\"sr\": \"4\", \"product\": \"Paracetamol Tablets 650mg\", \"batch\": \"566334\", \"expiry\": \"01/2027\"}, {\"sr\": \"5\", \"product\": \"Deflazacort Tablets\", \"batch\": \"TGT25092\", \"expiry\": \"03/2027\"}, {\"sr\": \"6\", \"product\": \"Carvedilol Tablets 6.25mg\", \"batch\": \"KPF65206\", \"expiry\": \"06/2027\"}]",
+   "seconds": 14.32,
+   "tokens_in": 1309,
+   "tokens_out": 223,
+   "size": [
+    1800,
+    315
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"7\", \"product\": \"Fluconazole Tablets 150mg\", \"batch\": \"638700\", \"expiry\": \"12/2028\"}, {\"sr\": \"8\", \"product\": \"Carvedilol Tablets 6.25mg\", \"batch\": \"JCY24977\", \"expiry\": \"01/2029\"}, {\"sr\": \"9\", \"product\": \"Fexofenadine Tablets 120mg\", \"batch\": \"CYZ61610\", \"expiry\": \"11/2027\"}, {\"sr\": \"10\", \"product\": \"Amlodipine & Atenolol Tablets I.P.\", \"batch\": \"18261454A\", \"expiry\": \"09/2029\"}, {\"sr\": \"11\", \"product\": \"Meropenem Injection 1g\", \"batch\": \"3578P\", \"expiry\": \"01/2027\"}]",
+   "seconds": 12.63,
+   "tokens_in": 1309,
+   "tokens_out": 193,
+   "size": [
+    1800,
+    270
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}
