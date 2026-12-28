@@ -1,0 +1,35 @@
+{
+ "page": "practice_005.jpg",
+ "sha": "6efe13e271b6115edec490f5c3ac2c33c414517974a85e970dab9b59b483f449",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 36.34,
+ "parts": [
+  {
+   "raw": "```json\n[\n  {\n    \"sr\": \"1\",\n    \"product\": \"Losartan Tablets 50mg\",\n    \"batch\": \"G373836\",\n    \"expiry\": \"09/27\"\n  },\n  {\n    \"sr\": \"2\",\n    \"product\": \"Losartan Tablets 50mg\",\n    \"batch\": \"MW-95049\",\n    \"expiry\": \"05/28\"\n  },\n  {\n    \"sr\": \"3\",\n    \"product\": \"Doxycycline Capsules 100mg\",\n    \"batch\": \"BGL07376\",\n    \"expiry\": \"05/27\"\n  },\n  {\n    \"sr\": \"4\",\n    \"product\": \"Nurokind-LC Tab\",\n    \"batch\": \"Q11B230\",\n    \"expiry\": \"08/27\"\n  },\n  {\n    \"sr\": \"5\",\n    \"product\": \"Betadine Ointment 20g\",\n    \"batch\": \"AER38287\",\n    \"expiry\": \"03/28\"\n  }\n]\n```",
+   "seconds": 17.22,
+   "tokens_in": 1309,
+   "tokens_out": 225,
+   "size": [
+    1800,
+    270
+   ]
+  },
+  {
+   "raw": "```json\n[\n  {\n    \"sr\": \"6\",\n    \"product\": \"Losartan Tablets 50mg\",\n    \"batch\": \"9801R\",\n    \"expiry\": \"05/27\"\n  },\n  {\n    \"sr\": \"7\",\n    \"product\": \"Betadine Ointment 20g\",\n    \"batch\": \"KD-36006\",\n    \"expiry\": \"09/29\"\n  },\n  {\n    \"sr\": \"8\",\n    \"product\": \"Dettol Antiseptic 250ml\",\n    \"batch\": \"U34410\",\n    \"expiry\": \"06/27\"\n  },\n  {\n    \"sr\": \"9\",\n    \"product\": \"Glycerin IP\",\n    \"batch\": \"3FRG240054\",\n    \"expiry\": \"10/29\"\n  },\n  {\n    \"sr\": \"10\",\n    \"product\": \"Pantoprazole Gastro-Resistant Tablets IP\",\n    \"batch\": \"DT2601014C\",\n    \"expiry\": \"12/27\"\n  }\n]\n```",
+   "seconds": 17.46,
+   "tokens_in": 1309,
+   "tokens_out": 228,
+   "size": [
+    1800,
+    270
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_042.jpg",
+ "sha": "6918a74b515e404d304d33266638698b9054d531eef63689c5ab5f754ce8c94a",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 8.6,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Chicken HCC, 1Pcs\",\n      \"count\": 1,\n      \"price\": \"15.000\"\n    }\n  ],\n  \"total\": \"16,500\"\n}\n```",
+   "seconds": 8.48,
+   "tokens_in": 2929,
+   "tokens_out": 57,
+   "size": [
+    1012,
+    1800
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

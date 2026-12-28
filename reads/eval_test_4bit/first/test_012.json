@@ -1,0 +1,25 @@
+{
+ "page": "test_012.jpg",
+ "sha": "462508157f652c98ec1d34f6b98eac342b30c09d8dc877ad892b7626a342044f",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 27.06,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"EXAMPLE PHARMA AGENCIES\", \"bill_no\": \"E388/012\", \"bill_date\": \"08/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"YC-92018\", \"expiry\": \"12/28\", \"qty\": \"12\", \"rate\": \"59.40\", \"amount\": \"712.80\"}, {\"sr\": \"2\", \"product\": \"Becosules Capsules\", \"batch\": \"L505938\", \"expiry\": \"11/27\", \"qty\": \"100\", \"rate\": \"54.65\", \"amount\": \"5465.80\"}, {\"sr\": \"3\", \"product\": \"Enoxaparin Injection 40mg\", \"batch\": \"DU-49646\", \"expiry\": \"07/28\", \"qty\": \"5\", \"rate\": \"276.56\", \"amount\": \"1382.80\"}, {\"sr\": \"4\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"T92J535\", \"expiry\": \"03/28\", \"qty\": \"25\", \"rate\": \"164.25\", \"amount\": \"4106.25\"}, {\"sr\": \"5\", \"product\": \"Loperamide Hydrochloride Tablets IP 2 mg\", \"batch\": \"34L26013\", \"expiry\": \"02/29\", \"qty\": \"25\", \"rate\": \"344.46\", \"amount\": \"8611.50\"}, {\"sr\": \"6\", \"product\": \"Iron with Folic Acid Syrup IP\", \"batch\": \"IF1526025\", \"expiry\": \"04/27\", \"qty\": \"5\", \"rate\": \"337.91\", \"amount\": \"1689.55\"}, {\"sr\": \"7\", \"product\": \"Diclofenac Injection 3ml\", \"batch\": \"KUX39159\", \"expiry\": \"02/29\", \"qty\": \"25\", \"rate\": \"175.78\", \"amount\": \"4394.50\"}], \"total\": \"26362.40\"}",
+   "seconds": 27.05,
+   "tokens_in": 1363,
+   "tokens_out": 468,
+   "size": [
+    1080,
+    603
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

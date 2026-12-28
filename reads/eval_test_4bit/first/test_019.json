@@ -1,0 +1,25 @@
+{
+ "page": "test_019.jpg",
+ "sha": "9a4866aa4356a8a233468874b9ca73cd87e1ea9ece8826d0bbb17c383559b732",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 42.56,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"FICTION MEDICARE DISTRIBUTORS\", \"bill_no\": \"E650/019\", \"bill_date\": \"20/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"CD7367\", \"expiry\": \"11/27\", \"qty\": \"5\", \"rate\": \"141.03\", \"amount\": \"705.15\"}, {\"sr\": \"2\", \"product\": \"Thyronorm 50mcg\", \"batch\": \"3941R\", \"expiry\": \"05/27\", \"qty\": \"50\", \"rate\": \"362.68\", \"amount\": \"18134.00\"}, {\"sr\": \"3\", \"product\": \"Rosuvastatin Tablets 10mg\", \"batch\": \"TQL97K07\", \"expiry\": \"12/27\", \"qty\": \"30\", \"rate\": \"90.45\", \"amount\": \"2713.50\"}, {\"sr\": \"4\", \"product\": \"Furosemide Tablets 40mg\", \"batch\": \"U20O102\", \"expiry\": \"08/28\", \"qty\": \"100\", \"rate\": \"312.69\", \"amount\": \"31269.00\"}, {\"sr\": \"5\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"NIQ92318\", \"expiry\": \"05/27\", \"qty\": \"5\", \"rate\": \"135.94\", \"amount\": \"679.70\"}, {\"sr\": \"6\", \"product\": \"Glycomet GP 1 Tab\", \"batch\": \"U54298\", \"expiry\": \"01/28\", \"qty\": \"50\", \"rate\": \"257.73\", \"amount\": \"12886.50\"}, {\"sr\": \"7\", \"product\": \"Vildagliptin Tablets IP 50mg\", \"batch\": \"VL25028\", \"expiry\": \"05/27\", \"qty\": \"100\", \"rate\": \"201.79\", \"amount\": \"20179.00\"}, {\"sr\": \"8\", \"product\": \"Buprenorphine and Naloxone Sublingual Tablets I.P\", \"batch\": \"P577506\", \"expiry\": \"07/28\", \"qty\": \"30\", \"rate\": \"76.54\", \"amount\": \"2296.20\"}, {\"sr\": \"9\", \"product\": \"Aceclofenac, Paracetamol & Serratiopeptidase Tablets\", \"batch\": \"MDT4458\", \"expiry\": \"08/27\", \"qty\": \"5\", \"rate\": \"327.86\", \"amount\": \"1639.30\"}, {\"sr\": \"10\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"W74019\", \"expiry\": \"12/28\", \"qty\": \"30\", \"rate\": \"212.28\", \"amount\": \"6368.40\"}], \"total\": \"101714.29\"}",
+   "seconds": 42.56,
+   "tokens_in": 2123,
+   "tokens_out": 662,
+   "size": [
+    1240,
+    789
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_002.jpg",
+ "sha": "571ac6af26e75de8c06747a8c536c778f19a4562879090813571eddc74603d34",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 7.32,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"JASMINE MT (L)\", \"count\": \"1\", \"price\": \"24.000\"}, {\"name\": \"COCONUT JELLY (L)\", \"count\": null, \"price\": \"4.000\"}], \"total\": \"28.000\"}",
+   "seconds": 7.32,
+   "tokens_in": 2074,
+   "tokens_out": 64,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

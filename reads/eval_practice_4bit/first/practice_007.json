@@ -1,0 +1,25 @@
+{
+ "page": "practice_007.jpg",
+ "sha": "d04ab13d92d421ed8a97265f6c1dcbd0d70ae08578e90096042df7008bc01ab0",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 38.02,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"TRIAL DRUG HOUSE\", \"bill_no\": \"P231/007\", \"bill_date\": \"14/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Ondansetron Injection 2ml\", \"batch\": \"LM-26813\", \"expiry\": \"05/29\", \"qty\": \"25\", \"rate\": \"375.33\", \"amount\": \"9383.25\"}, {\"sr\": \"2\", \"product\": \"Nurokind-LC Tab\", \"batch\": \"E55A357\", \"expiry\": \"01/28\", \"qty\": \"30\", \"rate\": \"44.39\", \"amount\": \"1331.70\"}, {\"sr\": \"3\", \"product\": \"Metformin Tablets 500mg\", \"batch\": \"JHS79594\", \"expiry\": \"05/27\", \"qty\": \"50\", \"rate\": \"339.29\", \"amount\": \"16964.50\"}, {\"sr\": \"4\", \"product\": \"Ramipril Tablets IP 5mg\", \"batch\": \"R25183701K\", \"expiry\": \"10/27\", \"qty\": \"20\", \"rate\": \"311.16\", \"amount\": \"6223.20\"}, {\"sr\": \"5\", \"product\": \"Shelcal 500 Tab\", \"batch\": \"QH-93502\", \"expiry\": \"03/28\", \"qty\": \"12\", \"rate\": \"253.33\", \"amount\": \"3039.96\"}, {\"sr\": \"6\", \"product\": \"Ondansetron Injection 2ml\", \"batch\": \"C57H914\", \"expiry\": \"01/27\", \"qty\": \"100\", \"rate\": \"145.72\", \"amount\": \"14572.00\"}, {\"sr\": \"7\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"GYT40070\", \"expiry\": \"09/29\", \"qty\": \"10\", \"rate\": \"339.33\", \"amount\": \"3393.30\"}, {\"sr\": \"8\", \"product\": \"Clopidogrel Tablets 75mg\", \"batch\": \"QVH74G97\", \"expiry\": \"04/29\", \"qty\": \"100\", \"rate\": \"217.62\", \"amount\": \"21762.00\"}, {\"sr\": \"9\", \"product\": \"Shelcal 500 Tab\", \"batch\": \"N45T936\", \"expiry\": \"07/27\", \"qty\": \"10\", \"rate\": \"122.20\", \"amount\": \"1222.00\"}], \"total\": \"77891.91\"}",
+   "seconds": 38.02,
+   "tokens_in": 2123,
+   "tokens_out": 586,
+   "size": [
+    1240,
+    788
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

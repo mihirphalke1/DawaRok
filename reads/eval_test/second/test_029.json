@@ -1,0 +1,25 @@
+{
+ "page": "test_029.jpg",
+ "sha": "5924ee296f193ae6f88a17dd5ccbd0aaf3c87bf78cae892641e12ba07b94470d",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 42.08,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"SPECIMEN MEDICAL STORES\",\n  \"bill_no\": \"E347/029\",\n  \"bill_date\": \"09/11/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Telmisartan Tablets 40mg\",\n      \"batch\": \"SES17396\",\n      \"expiry\": \"Feb-29\",\n      \"qty\": \"20\",\n      \"rate\": \"37.48\",\n      \"amount\": \"743.60\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Rabeprazole Tablets 20mg\",\n      \"batch\": \"143513\",\n      \"expiry\": \"Sep-28\",\n      \"qty\": \"12\",\n      \"rate\": \"347.84\",\n      \"amount\": \"4174.08\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Liv 52 Tab\",\n      \"batch\": \"RY-70623\",\n      \"expiry\": \"Nov-27\",\n      \"qty\": \"5\",\n      \"rate\": \"380.43\",\n      \"amount\": \"1902.15\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Furosemide Tablets 40mg\",\n      \"batch\": \"1217E\",\n      \"expiry\": \"Sep-29\",\n      \"qty\": \"50\",\n      \"rate\": \"270.61\",\n      \"amount\": \"13525.50\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Nitrazepam Tablets 1.P. 10 mg. (Nitrazepam-10)\",\n      \"batch\": \"AXI28003P\",\n      \"expiry\": \"Feb-28\",\n      \"qty\": \"25+1\",\n      \"rate\": \"257.28\",\n      \"amount\": \"6432.00\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Amlodipine Tablets 5mg\",\n      \"batch\": \"Q74P141\",\n      \"expiry\": \"Jan-27\",\n      \"qty\": \"30\",\n      \"rate\": \"78.17\",\n      \"amount\": \"2345.10\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Levetiracetam Tablets IP 500 mg\",\n      \"batch\": \"ABT6731\",\n      \"expiry\": \"Jun-28\",\n      \"qty\": \"12\",\n      \"rate\": \"289.44\",\n      \"amount\": \"3473.68\"\n    }\n  ],\n  \"total\": \"32595.71\"\n}\n```",
+   "seconds": 42.06,
+   "tokens_in": 1363,
+   "tokens_out": 569,
+   "size": [
+    1080,
+    628
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

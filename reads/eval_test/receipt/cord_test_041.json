@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_041.jpg",
+ "sha": "994b983a7f51670ca67b35bbaf9a11c8852abf1711651448d4ce39f8f8119d6f",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 20.11,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"Chicken Maryland\", \"count\": null, \"price\": \"47619.00\"}, {\"name\": \"Cappucino (Hot/Iced)\", \"count\": null, \"price\": \"30303.00\"}, {\"name\": \"Naga Lychee Juice\", \"count\": null, \"price\": \"34632.00\"}, {\"name\": \"Cafe Latte\", \"count\": null, \"price\": \"30303.00\"}, {\"name\": \"Hot Chocolate Marshmallow\", \"count\": null, \"price\": \"30303.00\"}, {\"name\": \"Chicken Caesar Salad\", \"count\": null, \"price\": \"43290.00\"}, {\"name\": \"Mineral Water\", \"count\": null, \"price\": \"12987.00\"}, {\"name\": \"Mineral Water\", \"count\": null, \"price\": \"12987.00\"}, {\"name\": \"Lychee/Peach/Lemon/Mango\", \"count\": null, \"price\": \"25974.00\"}, {\"name\": \"Chicken Maryland\", \"count\": null, \"price\": \"47619.00\"}], \"total\": \"365000.00\"}",
+   "seconds": 20.11,
+   "tokens_in": 1734,
+   "tokens_out": 248,
+   "size": [
+    648,
+    1152
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

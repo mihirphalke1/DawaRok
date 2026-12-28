@@ -1,0 +1,12 @@
+.env
+__pycache__/
+my_photos/
+reads/my_photos/
+
+.venv/
+node_modules/
+web/dist/
+storage/
+.DS_Store
+.claude/
+.pytest_cache/

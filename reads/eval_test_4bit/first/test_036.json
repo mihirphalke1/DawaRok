@@ -1,0 +1,25 @@
+{
+ "page": "test_036.jpg",
+ "sha": "1fa297c1c58cccfcb732c7c4de9a3cf18adf1a7c738d9873b3bad1e9ebf56354",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 31.25,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"Sample Hospital Store\", \"bill_no\": \"E882/036\", \"bill_date\": \"26/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Glycomet GP 1 Tab\", \"batch\": \"5D254K25\", \"expiry\": \"02/27\", \"qty\": \"10\", \"rate\": \"365.42\", \"amount\": \"3654.20\"}, {\"sr\": \"2\", \"product\": \"Levosulbutamol, Amlodipine Hcl & Guaifenesin Syrup\", \"batch\": \"L25111\", \"expiry\": \"02/28\", \"qty\": \"100\", \"rate\": \"157.40\", \"amount\": \"15740.00\"}, {\"sr\": \"3\", \"product\": \"Rosuvastatin Tablets 10mg\", \"batch\": \"01-66327\", \"expiry\": \"02/27\", \"qty\": \"18\", \"rate\": \"156.92\", \"amount\": \"1509.20\"}, {\"sr\": \"4\", \"product\": \"Glimepiride Tablets 2mg\", \"batch\": \"10/87\", \"expiry\": \"05/29\", \"qty\": \"25\", \"rate\": \"263.60\", \"amount\": \"6590.00\"}, {\"sr\": \"5\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"EN6951\", \"expiry\": \"10/29\", \"qty\": \"5\", \"rate\": \"100.53\", \"amount\": \"502.65\"}, {\"sr\": \"6\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"WVK26122\", \"expiry\": \"05/28\", \"qty\": \"20\", \"rate\": \"65.45\", \"amount\": \"1308.00\"}, {\"sr\": \"7\", \"product\": \"Albendazole Tablets IP 400mg\", \"batch\": \"LMT240817\", \"expiry\": \"01/27\", \"qty\": \"100\", \"rate\": \"92.79\", \"amount\": \"9279.00\"}, {\"sr\": \"8\", \"product\": \"Amoxicillin & Pneumococcal Clavulanate Tablets IP\", \"batch\": \"JMT251014C\", \"expiry\": \"03/27\", \"qty\": \"5\", \"rate\": \"158.97\", \"amount\": \"794.60\"}], \"total\": \"43437.65\"}",
+   "seconds": 31.25,
+   "tokens_in": 1363,
+   "tokens_out": 543,
+   "size": [
+    1000,
+    579
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

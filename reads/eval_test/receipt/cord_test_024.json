@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_024.jpg",
+ "sha": "57989ab2c73a37b1c80d1774a07ed3e8adfbc1145566d3f7efb683c1bfe48824",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 10.07,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"5001-Corn Flakes Cookies\",\n      \"count\": \"x1\",\n      \"price\": \"Rp.56.000\"\n    },\n    {\n      \"name\": \"5003-Chokoreto Cookies\",\n      \"count\": \"x1\",\n      \"price\": \"Rp.62.000\"\n    },\n    {\n      \"name\": \"4002-Plastic Bag Medium\",\n      \"count\": \"x1\",\n      \"price\": \"Rp.0\"\n    }\n  ],\n  \"total\": \"Rp.118.000\"\n}\n```",
+   "seconds": 10.07,
+   "tokens_in": 1098,
+   "tokens_out": 131,
+   "size": [
+    576,
+    864
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

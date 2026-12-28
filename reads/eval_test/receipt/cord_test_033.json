@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_033.jpg",
+ "sha": "c0561fcfa9cd1aea727ae12b63aaadf6e9d721e1bc9510686b53f8622e42a1d5",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 9.26,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"GRILLED BABY POTATO (R\",\n      \"count\": \"1\",\n      \"price\": \"50,500\"\n    },\n    {\n      \"name\": \"HOT TUNA\",\n      \"count\": \"1\",\n      \"price\": \"67,000\"\n    },\n    {\n      \"name\": \"HOT TUNA\",\n      \"count\": \"1\",\n      \"price\": \"67,000\"\n    }\n  ],\n  \"total\": \"148,127\"\n}\n```",
+   "seconds": 9.25,
+   "tokens_in": 1098,
+   "tokens_out": 119,
+   "size": [
+    576,
+    864
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "practice_005.jpg",
+ "sha": "6efe13e271b6115edec490f5c3ac2c33c414517974a85e970dab9b59b483f449",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 24.47,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Losartan Tablets 50mg\", \"batch\": \"G373836\", \"expiry\": \"09/27\"}, {\"sr\": \"2\", \"product\": \"Losartan Tablets 50mg\", \"batch\": \"MW-95049\", \"expiry\": \"05/28\"}, {\"sr\": \"3\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"BGL07376\", \"expiry\": \"05/27\"}, {\"sr\": \"4\", \"product\": \"Nurokind-LC Tab\", \"batch\": \"Q11B230\", \"expiry\": \"08/27\"}, {\"sr\": \"5\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"AER38287\", \"expiry\": \"03/28\"}]",
+   "seconds": 11.29,
+   "tokens_in": 1309,
+   "tokens_out": 181,
+   "size": [
+    1800,
+    270
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Losartan Tablets 50mg\", \"batch\": \"9801R\", \"expiry\": \"05/27\"}, {\"sr\": \"7\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"KD-36006\", \"expiry\": \"09/29\"}, {\"sr\": \"8\", \"product\": \"Dettol Antiseptic 250ml\", \"batch\": \"U34410\", \"expiry\": \"06/27\"}, {\"sr\": \"9\", \"product\": \"Glycerin IP\", \"batch\": \"3FRG240054\", \"expiry\": \"10/29\"}, {\"sr\": \"10\", \"product\": \"Pantoprazole Gastro-Resistant Tablets IP\", \"batch\": \"DT2601014C\", \"expiry\": \"12/27\"}]",
+   "seconds": 11.43,
+   "tokens_in": 1309,
+   "tokens_out": 184,
+   "size": [
+    1800,
+    270
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

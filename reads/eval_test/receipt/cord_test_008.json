@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_008.jpg",
+ "sha": "58716693a6c0733358e66e64d7064a5a845424280bb55f9b5fa137b1af8c92fe",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 11.28,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"1 [REG] BLACK SAKURA\",\n      \"count\": \"1\",\n      \"price\": \"45,455\"\n    },\n    {\n      \"name\": \"1 COOKIE DOH SAUCES\",\n      \"count\": \"1\",\n      \"price\": \"0\"\n    },\n    {\n      \"name\": \"1 NATA DE COCO\",\n      \"count\": \"1\",\n      \"price\": \"0\"\n    }\n  ],\n  \"total\": \"50,000\"\n}\n```",
+   "seconds": 11.28,
+   "tokens_in": 2074,
+   "tokens_out": 118,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "practice_004.jpg",
+ "sha": "c3c9c02d5b5478ae2548ab74d28f65ea380305fccc3677a02bb74269d7ca3671",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 36.31,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"SAMPLE MEDICOS\",\n  \"bill_no\": \"P924/004\",\n  \"bill_date\": \"14/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Shelcal 500 Tab\",\n      \"batch\": \"1862K\",\n      \"expiry\": \"08/2026\",\n      \"qty\": \"20\",\n      \"rate\": \"130.86\",\n      \"amount\": \"2617.20\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Doxycycline Capsules 100mg\",\n      \"batch\": \"100J772\",\n      \"expiry\": \"06/2028\",\n      \"qty\": \"10\",\n      \"rate\": \"64.04\",\n      \"amount\": \"640.40\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Diclofenac Sodium Tablets IP 50mg\",\n      \"batch\": \"SP250934\",\n      \"expiry\": \"08/2027\",\n      \"qty\": \"100\",\n      \"rate\": \"100.40\",\n      \"amount\": \"10040.00\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Calpol 650 Tab\",\n      \"batch\": \"DHF23101\",\n      \"expiry\": \"08/2027\",\n      \"qty\": \"20\",\n      \"rate\": \"120.99\",\n      \"amount\": \"2419.80\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Cetirizine Tablets 10mg\",\n      \"batch\": \"VZ-22276\",\n      \"expiry\": \"10/2027\",\n      \"qty\": \"25\",\n      \"rate\": \"39.02\",\n      \"amount\": \"2177.82\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Folic Acid Tablets 5mg\",\n      \"batch\": \"LT7877\",\n      \"expiry\": \"11/2029\",\n      \"qty\": \"25\",\n      \"rate\": \"98.38\",\n      \"amount\": \"2459.50\"\n    }\n  ],\n  \"total\": \"18861.65\"\n}\n```",
+   "seconds": 36.31,
+   "tokens_in": 1363,
+   "tokens_out": 489,
+   "size": [
+    1080,
+    587
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

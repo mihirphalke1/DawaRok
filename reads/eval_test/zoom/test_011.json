@@ -1,0 +1,35 @@
+{
+ "page": "test_011.jpg",
+ "sha": "56ca7b07fcaa6a2a906d7811b1e596809db65c7b9b5a7531fa20a765fcd16bf2",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 29.9,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"BK3666\", \"expiry\": \"Mar-27\"}, {\"sr\": \"2\", \"product\": \"Electral Powder 21.8g\", \"batch\": \"UKA78073\", \"expiry\": \"Feb-29\"}, {\"sr\": \"3\", \"product\": \"Enoxaparin Injection 40mg\", \"batch\": \"X66800\", \"expiry\": \"Apr-29\"}, {\"sr\": \"4\", \"product\": \"Hydroxyzine Tablets 25mg\", \"batch\": \"YQE11010\", \"expiry\": \"Jan-27\"}, {\"sr\": \"5\", \"product\": \"Glycomet GP 1 Tab\", \"batch\": \"UF3018\", \"expiry\": \"Jan-27\"}]",
+   "seconds": 13.9,
+   "tokens_in": 1309,
+   "tokens_out": 178,
+   "size": [
+    1800,
+    246
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Rabeprazole Tablets 20mg\", \"batch\": \"BKT39A83\", \"expiry\": \"Nov-29\"}, {\"sr\": \"7\", \"product\": \"Glimepiride Tablets IP\", \"batch\": \"5NG001\", \"expiry\": \"Dec-27\"}, {\"sr\": \"8\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"QW-49542\", \"expiry\": \"Jul-28\"}, {\"sr\": \"9\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"BU-76266\", \"expiry\": \"Sep-27\"}, {\"sr\": \"10\", \"product\": \"Pantoprazole for Injection IP\", \"batch\": \"D25JR138A\", \"expiry\": \"Nov-27\"}]",
+   "seconds": 14.28,
+   "tokens_in": 1309,
+   "tokens_out": 184,
+   "size": [
+    1800,
+    246
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

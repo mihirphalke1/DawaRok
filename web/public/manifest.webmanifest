@@ -1,0 +1,22 @@
+{
+  "name": "Dawa Rok stock register",
+  "short_name": "Dawa Rok",
+  "description": "A stock register that fills itself from purchase bills and checks every batch against the CDSCO failed list.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f4ee",
+  "theme_color": "#0c3a2d",
+  "lang": "en-IN",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Add a bill", "url": "/#/bills" },
+    { "name": "Scan a pack", "url": "/#/scan" },
+    { "name": "Issue stock", "url": "/#/issue" }
+  ]
+}

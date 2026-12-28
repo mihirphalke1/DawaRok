@@ -1,0 +1,25 @@
+{
+ "page": "test_005.jpg",
+ "sha": "1a111582c6fadcffb99bab7c2119b64de6b2dce5065e90aabe55ef3575204827",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 14.34,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"B41574\", \"expiry\": \"Nov-29\"}, {\"sr\": \"2\", \"product\": \"Insulin Glargine 100IU\", \"batch\": \"VJ6712\", \"expiry\": \"Oct-27\"}, {\"sr\": \"3\", \"product\": \"Becosules Capsules\", \"batch\": \"WQ-57355\", \"expiry\": \"Jan-28\"}, {\"sr\": \"4\", \"product\": \"Combiflam Tab\", \"batch\": \"TK2681\", \"expiry\": \"Jul-28\"}, {\"sr\": \"5\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"G46044\", \"expiry\": \"Jan-29\"}, {\"sr\": \"6\", \"product\": \"Sorbitol 70% IP (Non Crystallizing)\", \"batch\": \"HMSB011\", \"expiry\": \"Aug-30\"}]",
+   "seconds": 12.98,
+   "tokens_in": 1309,
+   "tokens_out": 213,
+   "size": [
+    1800,
+    287
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

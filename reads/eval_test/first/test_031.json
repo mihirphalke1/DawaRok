@@ -1,0 +1,25 @@
+{
+ "page": "test_031.jpg",
+ "sha": "d3923f473fde2d928137b6df37b78d1a14daaaf82f73eaa844cd1d6997114122",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 41.62,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"FICTION MEDICARE DISTRIBUTORS\",\n  \"bill_no\": \"E287/051\",\n  \"bill_date\": \"13/12/2025\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"DXS20172\",\n      \"expiry\": \"04/28\",\n      \"qty\": \"10\",\n      \"rate\": \"264.96\",\n      \"amount\": \"2661.60\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Cefixime Tablets 250mg\",\n      \"batch\": \"DXS20173\",\n      \"expiry\": \"04/29\",\n      \"qty\": \"30\",\n      \"rate\": \"73.00\",\n      \"amount\": \"2190.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Diclofenac Injection 3ml\",\n      \"batch\": \"DXS20174\",\n      \"expiry\": \"03/28\",\n      \"qty\": \"12\",\n      \"rate\": \"364.60\",\n      \"amount\": \"3656.20\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Telmisartan Tablets 40mg\",\n      \"batch\": \"DXS20175\",\n      \"expiry\": \"12/27\",\n      \"qty\": \"30\",\n      \"rate\": \"321.67\",\n      \"amount\": \"9650.10\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Thyroxine 50mcg\",\n      \"batch\": \"72860\",\n      \"expiry\": \"09/28\",\n      \"qty\": \"30\",\n      \"rate\": \"10.52\",\n      \"amount\": \"315.60\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Telmisartan Tablets 80/40 MG\",\n      \"batch\": \"DXS20176\",\n      \"expiry\": \"06/27\",\n      \"qty\": \"12\",\n      \"rate\": \"367.00\",\n      \"amount\": \"4404.00\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Glycomet GP 1 Tab\",\n      \"batch\": \"DXS20177\",\n      \"expiry\": \"02/29\",\n      \"qty\": \"5\",\n      \"rate\": \"328.02\",\n      \"amount\": \"1640.10\"\n    }\n  ],\n  \"total\": \"60344.55\"\n}\n```",
+   "seconds": 41.62,
+   "tokens_in": 1363,
+   "tokens_out": 563,
+   "size": [
+    1000,
+    570
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

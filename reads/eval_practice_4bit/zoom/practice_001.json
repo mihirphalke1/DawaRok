@@ -1,0 +1,35 @@
+{
+ "page": "practice_001.jpg",
+ "sha": "4ac9626962f4d378ddb77c27aa244d481d698acb9c9e51593d1f0aecf0c9a427",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 24.9,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"QVH22Y35\", \"expiry\": \"05/29\"}, {\"sr\": \"2\", \"product\": \"Salbutamol Inhaler 100mcg\", \"batch\": \"DS-00456\", \"expiry\": \"06/28\"}, {\"sr\": \"3\", \"product\": \"Bromhexine Hydrochloride Syrup-4mg/5ml\", \"batch\": \"BHS24002\", \"expiry\": \"02/27\"}, {\"sr\": \"4\", \"product\": \"Salbutamol Inhaler 100mcg\", \"batch\": \"751743\", \"expiry\": \"11/27\"}, {\"sr\": \"5\", \"product\": \"Levothyroxine Tablets 50mcg\", \"batch\": \"CX-71532\", \"expiry\": \"05/27\"}]",
+   "seconds": 12.12,
+   "tokens_in": 1309,
+   "tokens_out": 198,
+   "size": [
+    1800,
+    261
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Dettol Antiseptic 250ml\", \"batch\": \"T19785\", \"expiry\": \"09/28\"}, {\"sr\": \"7\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"KI-24923\", \"expiry\": \"12/28\"}, {\"sr\": \"8\", \"product\": \"Domperidone Tablets 10mg\", \"batch\": \"801594\", \"expiry\": \"04/27\"}, {\"sr\": \"9\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"Q69981\", \"expiry\": \"10/27\"}, {\"sr\": \"10\", \"product\": \"Shelcal 500 Tab\", \"batch\": \"VH2285\", \"expiry\": \"08/29\"}]",
+   "seconds": 11.15,
+   "tokens_in": 1309,
+   "tokens_out": 180,
+   "size": [
+    1800,
+    260
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

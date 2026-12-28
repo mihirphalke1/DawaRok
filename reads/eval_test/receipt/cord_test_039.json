@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_039.jpg",
+ "sha": "50fb8ed728fa474bfb50292d6754b4e9bbe7c73fe0b07fe071c540a672f625fc",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 12.14,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"HPL754DR LUNCH BOX 3P SET W/RED BAG & SPOON\", \"count\": \"8 PCS\", \"price\": \"1,944,000\"}, {\"name\": \"HPL500 RICE CASE 7L W/CUP\", \"count\": \"5 PCS\", \"price\": \"975,000\"}, {\"name\": \"HPL754DB LUNCH BOX 3P SET W/BLACK BAG & SPOON\", \"count\": \"4 PCS\", \"price\": \"972,000\"}], \"total\": \"3,112,000\"}",
+   "seconds": 12.13,
+   "tokens_in": 2074,
+   "tokens_out": 129,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

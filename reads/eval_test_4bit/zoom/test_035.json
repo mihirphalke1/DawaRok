@@ -1,0 +1,35 @@
+{
+ "page": "test_035.jpg",
+ "sha": "e2c607c5e17b3f1b0a2fb6db915a3475c0d1a84e68bee901b7f9ad7983a1a180",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 20.02,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Sucralate & Oxetacaine suspension\", \"batch\": \"BCL260620\", \"expiry\": \"May-28\"}, {\"sr\": \"2\", \"product\": \"Hydroxyzine Tablets 25mg\", \"batch\": \"1152E\", \"expiry\": \"Sep-29\"}, {\"sr\": \"3\", \"product\": \"Dolo 650 Tab\", \"batch\": \"G82A466\", \"expiry\": \"Feb-28\"}, {\"sr\": \"4\", \"product\": \"Metronidazole Tablets 400mg\", \"batch\": \"AI-40154\", \"expiry\": \"Jul-28\"}]",
+   "seconds": 9.2,
+   "tokens_in": 1309,
+   "tokens_out": 144,
+   "size": [
+    1800,
+    215
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Becosules Capsules\", \"batch\": \"ZB0484\", \"expiry\": \"Apr-20\"}, {\"sr\": \"6\", \"product\": \"Ceftriaxone Injection 1g\", \"batch\": \"3559R\", \"expiry\": \"Mar-27\"}, {\"sr\": \"7\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"DNL31217\", \"expiry\": \"Nov-26\"}, {\"sr\": \"8\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"TH4020\", \"expiry\": \"Mar-28\"}]",
+   "seconds": 9.27,
+   "tokens_in": 1309,
+   "tokens_out": 146,
+   "size": [
+    1800,
+    215
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

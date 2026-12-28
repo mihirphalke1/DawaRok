@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "@fontsource-variable/anek-latin/standard.css";
+@import "@fontsource/jetbrains-mono/latin-400.css";
+@import "@fontsource/jetbrains-mono/latin-600.css";
+@theme {
+  --color-paper: #f5f4ee; --color-card: #fffefb; --color-ink: #14181a; --color-soft: #545a5c; --color-line: #dcd8cc; --color-rule: #ebe8de;
+  --color-green: #0f4c3a; --color-rail: #0c3a2d; --color-wash: #e6eee7; --color-stop: #a8201a; --color-stopwash: #fbecea;
+  --font-sans: "Anek Latin Variable", system-ui, -apple-system, "Segoe UI", sans-serif; --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --text-sm: 0.9375rem; --text-sm--line-height: 1.35; --text-base: 1.0625rem; --text-base--line-height: 1.45; --text-lg: 1.1875rem; --text-xl: 1.375rem; --text-2xl: 1.75rem; --text-2xl--line-height: 1.15; --text-3xl: 2.25rem; --text-3xl--line-height: 1.05;
+}
+@layer base {
+  html { scrollbar-gutter: stable; }
+  body { @apply bg-paper text-ink font-sans antialiased; font-variant-numeric: tabular-nums; }
+  h1, h2, h3 { text-wrap: balance; }
+  :focus-visible { outline: 3px solid var(--color-green); outline-offset: 2px; }
+  .on-rail :focus-visible { outline-color: #fff; }
+  button:not(:disabled), a, label[data-button], summary { cursor: pointer; }
+  input[type="search"]::-webkit-search-cancel-button { display: none; }
+}
+@utility btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-ink/20 bg-card px-4 text-base font-medium whitespace-nowrap transition-colors hover:border-ink/60 disabled:cursor-not-allowed disabled:opacity-45; }
+@utility btn-main { @apply border-green bg-green text-white hover:border-rail hover:bg-rail; }
+@utility field { @apply min-h-12 w-full rounded-lg border border-ink/35 bg-card px-3 text-base; }
+@utility link { @apply font-medium text-green underline decoration-green/35 underline-offset-4 hover:decoration-green; }
+@utility note { @apply rounded-lg border border-ink/70 bg-card px-4 py-3 text-base; }
+@utility sheet { @apply rounded-xl border border-line bg-card; }
+@utility batch { @apply font-mono text-[0.94em] tracking-[0.02em]; }
+
+/* The bands of a trail are drawn from the distributor towards the wards, once. */
+@keyframes flow { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes sweep { from { transform: translateX(-100%); } to { transform: translateX(400%); } }
+.flow { animation: flow 520ms cubic-bezier(0.3, 0, 0.2, 1) both; }
+.sweep { animation: sweep 1.5s linear infinite; }
+@page { size: A4; margin: 12mm; }
+@media print { html { scrollbar-gutter: auto; font-size: 12px; } body { background: #fff; } }
+@media (prefers-reduced-motion: reduce) { .flow, .sweep { animation: none; } }

@@ -1,0 +1,25 @@
+{
+ "page": "test_035.jpg",
+ "sha": "e2c607c5e17b3f1b0a2fb6db915a3475c0d1a84e68bee901b7f9ad7983a1a180",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 36.38,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"MOCK HEALTHCARE TRADERS\",\n  \"bill_no\": \"E784/035\",\n  \"bill_date\": \"07/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Sucralate & Oxetacaine suspension\",\n      \"batch\": \"BOL260620\",\n      \"expiry\": \"May-28\",\n      \"qty\": \"5+1\",\n      \"rate\": \"357.97\",\n      \"amount\": \"1789.85\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Hydroxyline Tablets 25mg\",\n      \"batch\": \"1132E\",\n      \"expiry\": \"Sep-29\",\n      \"qty\": \"20\",\n      \"rate\": \"382.37\",\n      \"amount\": \"7641.40\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Dolo 650 Tab\",\n      \"batch\": \"G82A466\",\n      \"expiry\": \"Feb-28\",\n      \"qty\": \"12\",\n      \"rate\": \"326.34\",\n      \"amount\": \"3916.08\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Metronidazole Tablets 400mg\",\n      \"batch\": \"AF-40154\",\n      \"expiry\": \"Jul-28\",\n      \"qty\": \"30\",\n      \"rate\": \"160.15\",\n      \"amount\": \"3074.50\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Becosules Capsules\",\n      \"batch\": \"Z80A84\",\n      \"expiry\": \"Apr-29\",\n      \"qty\": \"12+1\",\n      \"rate\": \"170.82\",\n      \"amount\": \"2049.84\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Ceftriaxone Injection 1g\",\n      \"batch\": \"3559R\",\n      \"expiry\": \"Mar-27\",\n      \"qty\": \"30\",\n      \"rate\": \"216.40\",\n      \"amount\": \"6493.80\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Montelukast Tablets 10mg\",\n      \"batch\": \"DNL31217\",\n      \"expiry\": \"Nov-26\",\n      \"qty\": \"100+2\",\n      \"rate\": \"245.75\",\n      \"amount\": \"24575.00\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Pantoprazole Tablets 40mg\",\n      \"batch\": \"TH4029\",\n      \"expiry\": \"Mar-28\",\n      \"qty\": \"3\",\n      \"rate\": \"188.79\",\n      \"amount\": \"943.95\"\n    }\n  ],\n  \"total\": \"52494.42\"\n}\n```",
+   "seconds": 36.38,
+   "tokens_in": 1363,
+   "tokens_out": 633,
+   "size": [
+    1000,
+    605
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

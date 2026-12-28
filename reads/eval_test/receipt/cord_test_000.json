@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_000.jpg",
+ "sha": "8612d04b70f430f3aef07fbbd5200e382dcc4152b344cc2eff9f735f05a257c8",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 3.7,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"TICKET CP\", \"count\": \"2\", \"price\": \"60.000\"}], \"total\": \"60.000\"}",
+   "seconds": 3.69,
+   "tokens_in": 1098,
+   "tokens_out": 36,
+   "size": [
+    432,
+    648
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

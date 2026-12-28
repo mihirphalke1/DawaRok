@@ -1,0 +1,25 @@
+{
+ "page": "test_028.jpg",
+ "sha": "029fa314f15bd0351bb034fc17ddc81fc739553266fabbd553bf3448a155fd17",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 43.61,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"EXAMPLE PHARMA AGENCIES\",\n  \"bill_no\": \"E775/028\",\n  \"bill_date\": \"08/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Oral Rehydration Salts IP\",\n      \"batch\": \"P750228\",\n      \"expiry\": \"04/27\",\n      \"qty\": \"5\",\n      \"rate\": \"226.51\",\n      \"amount\": \"1075.92\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"GZN25693\",\n      \"expiry\": \"12/27\",\n      \"qty\": \"5\",\n      \"rate\": \"212.64\",\n      \"amount\": \"1063.20\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Thyronorm 50mcg\",\n      \"batch\": \"5346W\",\n      \"expiry\": \"01/28\",\n      \"qty\": \"30\",\n      \"rate\": \"363.30\",\n      \"amount\": \"10354.05\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Combiflam Tab\",\n      \"batch\": \"QY-58940\",\n      \"expiry\": \"02/27\",\n      \"qty\": \"30\",\n      \"rate\": \"187.63\",\n      \"amount\": \"5628.90\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Hydroxyzine Tablets 25mg\",\n      \"batch\": \"TP-31074\",\n      \"expiry\": \"02/28\",\n      \"qty\": \"5\",\n      \"rate\": \"214.78\",\n      \"amount\": \"1020.21\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Hydroxyzine HCl IP /BP\",\n      \"batch\": \"225004015\",\n      \"expiry\": \"08/27\",\n      \"qty\": \"12\",\n      \"rate\": \"221.71\",\n      \"amount\": \"2394.47\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"ATI72466\",\n      \"expiry\": \"06/28\",\n      \"qty\": \"100\",\n      \"rate\": \"38.86\",\n      \"amount\": \"3886.00\"\n    }\n  ],\n  \"total\": \"26693.89\"\n}\n```",
+   "seconds": 43.59,
+   "tokens_in": 1793,
+   "tokens_out": 558,
+   "size": [
+    1080,
+    694
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

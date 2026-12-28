@@ -1,0 +1,35 @@
+{
+ "page": "practice_006.jpg",
+ "sha": "4d786cbb6427f612df76b9c685a3a97225ce9f721ee66a85cf5118c08b2a4f2f",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 33.32,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Ibuprofen Tablets 400mg\", \"batch\": \"S73421\", \"expiry\": \"11/2027\"}, {\"sr\": \"2\", \"product\": \"Nurokind-LC Tab\", \"batch\": \"234678\", \"expiry\": \"07/2029\"}, {\"sr\": \"3\", \"product\": \"Shelcal 500 Tab\", \"batch\": \"DMP68961\", \"expiry\": \"05/2027\"}, {\"sr\": \"4\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"LV7361\", \"expiry\": \"06/2028\"}, {\"sr\": \"5\", \"product\": \"Aceclofenac and Paracetamol\", \"batch\": \"7251109\", \"expiry\": \"10/2027\"}]",
+   "seconds": 14.2,
+   "tokens_in": 1309,
+   "tokens_out": 182,
+   "size": [
+    1800,
+    228
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Lamotrigine Dispersible Tablets 25 mg\", \"batch\": \"216008\", \"expiry\": \"07/2027\"}, {\"sr\": \"7\", \"product\": \"Metformin Tablets 500mg\", \"batch\": \"G04Y158\", \"expiry\": \"05/2027\"}, {\"sr\": \"8\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"P62M362\", \"expiry\": \"02/2027\"}, {\"sr\": \"9\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"HA2915\", \"expiry\": \"07/2028\"}, {\"sr\": \"10\", \"product\": \"Nurokind-LC Tab\", \"batch\": \"BD-05747\", \"expiry\": \"08/2027\"}]",
+   "seconds": 14.57,
+   "tokens_in": 1309,
+   "tokens_out": 188,
+   "size": [
+    1800,
+    228
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

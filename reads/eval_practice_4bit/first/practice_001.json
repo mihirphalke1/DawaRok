@@ -1,0 +1,25 @@
+{
+ "page": "practice_001.jpg",
+ "sha": "4ac9626962f4d378ddb77c27aa244d481d698acb9c9e51593d1f0aecf0c9a427",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 42.93,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"TRIAL DRUG HOUSE\", \"bill_no\": \"P360/001\", \"bill_date\": \"01/12/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"QVH22Y35\", \"expiry\": \"05/29\", \"qty\": \"12\", \"rate\": \"160.42\", \"amount\": \"1925.04\"}, {\"sr\": \"2\", \"product\": \"Salbutamol Inhaler 100mcg\", \"batch\": \"DS-00456\", \"expiry\": \"06/28\", \"qty\": \"30\", \"rate\": \"229.78\", \"amount\": \"6893.40\"}, {\"sr\": \"3\", \"product\": \"Bromhexine Hydrochloride Syrup-4mg/5ml\", \"batch\": \"BHS24002\", \"expiry\": \"02/27\", \"qty\": \"25\", \"rate\": \"244.59\", \"amount\": \"6114.75\"}, {\"sr\": \"4\", \"product\": \"Salbutamol Inhaler 100mcg\", \"batch\": \"751743\", \"expiry\": \"11/27\", \"qty\": \"20\", \"rate\": \"37.08\", \"amount\": \"741.60\"}, {\"sr\": \"5\", \"product\": \"Levothyroxine Tablets 50mcg\", \"batch\": \"CX-71532\", \"expiry\": \"05/27\", \"qty\": \"12\", \"rate\": \"22.33\", \"amount\": \"267.96\"}, {\"sr\": \"6\", \"product\": \"Dettol Antiseptic 250ml\", \"batch\": \"T19785\", \"expiry\": \"09/28\", \"qty\": \"10\", \"rate\": \"368.12\", \"amount\": \"3681.20\"}, {\"sr\": \"7\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"KI-24923\", \"expiry\": \"12/28\", \"qty\": \"10\", \"rate\": \"108.66\", \"amount\": \"1086.60\"}, {\"sr\": \"8\", \"product\": \"Domperidone Tablets 10mg\", \"batch\": \"801594\", \"expiry\": \"04/27\", \"qty\": \"5\", \"rate\": \"81.52\", \"amount\": \"407.60\"}, {\"sr\": \"9\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"Q69981\", \"expiry\": \"10/27\", \"qty\": \"30\", \"rate\": \"324.55\", \"amount\": \"9736.50\"}, {\"sr\": \"10\", \"product\": \"Shelcal 500 Tab\", \"batch\": \"VH2285\", \"expiry\": \"08/29\", \"qty\": \"10\", \"rate\": \"127.79\", \"amount\": \"1277.90\"}], \"total\": \"32132.55\"}",
+   "seconds": 42.93,
+   "tokens_in": 2123,
+   "tokens_out": 654,
+   "size": [
+    1240,
+    818
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_034.jpg",
+ "sha": "09ad2a1a4d2275e69ba57b605ca2139679523303595f313f28a86566931a0b8b",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 6.28,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Ash Chick Sambal Matah\",\n      \"count\": 5,\n      \"price\": \"75.000\"\n    },\n    {\n      \"name\": \"Jamur Goreng\",\n      \"count\": 2,\n      \"price\": \"10.000\"\n    }\n  ],\n  \"total\": \"93.500\"\n}\n```",
+   "seconds": 6.27,
+   "tokens_in": 651,
+   "tokens_out": 86,
+   "size": [
+    320,
+    624
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

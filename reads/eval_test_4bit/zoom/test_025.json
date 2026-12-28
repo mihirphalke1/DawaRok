@@ -1,0 +1,35 @@
+{
+ "page": "test_025.jpg",
+ "sha": "8b3d1b9973b4aa433872fbf86ae30164bb4e1b50628705e904dc3d6d386a6a1a",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 18.51,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"SIV89015\", \"expiry\": \"01/28\"}, {\"sr\": \"2\", \"product\": \"Furosemide Tablets 40mg\", \"batch\": \"NVY85031\", \"expiry\": \"09/29\"}, {\"sr\": \"3\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"H660125\", \"expiry\": \"12/27\"}, {\"sr\": \"4\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"M00U584\", \"expiry\": \"10/29\"}]",
+   "seconds": 9.47,
+   "tokens_in": 1309,
+   "tokens_out": 148,
+   "size": [
+    1800,
+    185
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Pantoprazole Mouth Dissolving Tablets 20 mg\", \"batch\": \"18254947A\", \"expiry\": \"11/27\"}, {\"sr\": \"6\", \"product\": \"Armodipine Tablets 5mg\", \"batch\": \"EUS33C64\", \"expiry\": \"11/29\"}, {\"sr\": \"7\", \"product\": \"Dolo 650 Tab\", \"batch\": \"4017T\", \"expiry\": \"08/27\"}]",
+   "seconds": 7.56,
+   "tokens_in": 1309,
+   "tokens_out": 112,
+   "size": [
+    1800,
+    148
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

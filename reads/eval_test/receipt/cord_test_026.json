@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_026.jpg",
+ "sha": "ca18f6b8a3b43f3d5b916d382fe2f8e482e318c023884dca8dca3ecc1ab5d562",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 12.07,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Cap Cay Nasi Cap Cay Porsi B esar\",\n      \"count\": \"1\",\n      \"price\": \"65.000\"\n    },\n    {\n      \"name\": \"Minuman Teh Tawar\",\n      \"count\": \"2\",\n      \"price\": \"4.000\"\n    },\n    {\n      \"name\": \"Lain-lain Fu Yung Hai\",\n      \"count\": \"1\",\n      \"price\": \"65.000\"\n    }\n  ],\n  \"total\": \"Rp 138.000\"\n}\n```",
+   "seconds": 12.07,
+   "tokens_in": 2074,
+   "tokens_out": 128,
+   "size": [
+    720,
+    1280
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

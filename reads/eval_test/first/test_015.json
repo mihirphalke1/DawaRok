@@ -1,0 +1,25 @@
+{
+ "page": "test_015.jpg",
+ "sha": "89086b8cae5a63ccf6902f387b5ba1c70888c386700e764488508902685b451e",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 44.62,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"SPECIMEN MEDICAL STORES\",\n  \"bill_no\": \"E269/015\",\n  \"bill_date\": \"08/11/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Becosules Capsules\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"11/2026\",\n      \"qty\": \"25\",\n      \"rate\": \"26.87\",\n      \"amount\": \"671.75\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Dolo 650 Tab\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"09/2028\",\n      \"qty\": \"30\",\n      \"rate\": \"231.03\",\n      \"amount\": \"6930.90\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Volini Gel 30g\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"01/2029\",\n      \"qty\": \"20\",\n      \"rate\": \"61.92\",\n      \"amount\": \"1230.40\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Metoclopramide Injection BP\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"07/2027\",\n      \"qty\": \"30\",\n      \"rate\": \"279.04\",\n      \"amount\": \"8371.20\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Furosemide Tablets 40mg\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"06/2029\",\n      \"qty\": \"25\",\n      \"rate\": \"43.97\",\n      \"amount\": \"1099.25\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Combiflam Tab\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"04/2029\",\n      \"qty\": \"50\",\n      \"rate\": \"364.96\",\n      \"amount\": \"18248.00\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Azithromycin Tablets 500mg\",\n      \"batch\": \"ABC\",\n      \"expiry\": \"06/2029\",\n      \"qty\": \"30\",\n      \"rate\": \"320.26\",\n      \"amount\": \"9607.80\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Montelukast Tablets 10mg\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"04/2029\",\n      \"qty\": \"25\",\n      \"rate\": \"191.26\",\n      \"amount\": \"4781.50\"\n    }\n  ],\n  \"total\": \"50940.80\"\n}\n```",
+   "seconds": 44.62,
+   "tokens_in": 1363,
+   "tokens_out": 603,
+   "size": [
+    1000,
+    637
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

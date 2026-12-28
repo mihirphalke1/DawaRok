@@ -1,0 +1,25 @@
+{
+ "page": "test_005.jpg",
+ "sha": "1a111582c6fadcffb99bab7c2119b64de6b2dce5065e90aabe55ef3575204827",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 26.81,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"EXAMPLE PHARMA AGENCIES\", \"bill_no\": \"E651/005\", \"bill_date\": \"18/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"B41574\", \"expiry\": \"Nov-29\", \"qty\": \"12\", \"rate\": \"349.24\", \"amount\": \"4190.88\"}, {\"sr\": \"2\", \"product\": \"Insulin Glargine 100IU\", \"batch\": \"VJ6712\", \"expiry\": \"Oct-27\", \"qty\": \"20\", \"rate\": \"41.53\", \"amount\": \"830.60\"}, {\"sr\": \"3\", \"product\": \"Becosules Capsules\", \"batch\": \"WQ-57355\", \"expiry\": \"Jan-28\", \"qty\": \"20+1\", \"rate\": \"163.51\", \"amount\": \"3270.20\"}, {\"sr\": \"4\", \"product\": \"Combiflam Tab\", \"batch\": \"TK2681\", \"expiry\": \"Jul-28\", \"qty\": \"20+1\", \"rate\": \"330.41\", \"amount\": \"6608.20\"}, {\"sr\": \"5\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"G46044\", \"expiry\": \"Jan-29\", \"qty\": \"25\", \"rate\": \"39.65\", \"amount\": \"991.25\"}, {\"sr\": \"6\", \"product\": \"Sorbitol 70% IP (Non Crystallizing)\", \"batch\": \"HMSB011\", \"expiry\": \"Aug-30\", \"qty\": \"100\", \"rate\": \"224.82\", \"amount\": \"22482.00\"}], \"total\": \"38373.13\"}",
+   "seconds": 26.81,
+   "tokens_in": 2123,
+   "tokens_out": 408,
+   "size": [
+    1240,
+    692
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

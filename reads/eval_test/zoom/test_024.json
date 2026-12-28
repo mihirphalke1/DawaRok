@@ -1,0 +1,35 @@
+{
+ "page": "test_024.jpg",
+ "sha": "8fc124e5c5934c665c2c3649969aaec73a956fee80368a26658264b9aef11532",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 23.98,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"R65732\", \"expiry\": \"08/28\"}, {\"sr\": \"2\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"PFS56965\", \"expiry\": \"01/29\"}, {\"sr\": \"3\", \"product\": \"Itraconazole Capsule IP 200 mg\", \"batch\": \"IG25045\", \"expiry\": \"05/27\"}, {\"sr\": \"4\", \"product\": \"Thyronorm 50mcg\", \"batch\": \"F55145\", \"expiry\": \"11/29\"}]",
+   "seconds": 11.57,
+   "tokens_in": 1309,
+   "tokens_out": 145,
+   "size": [
+    1800,
+    180
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Ibuprofen Tablets IP 400 mg\", \"batch\": \"IBPT1002\", \"expiry\": \"06/27\"}, {\"sr\": \"6\", \"product\": \"Liv 52 Tab\", \"batch\": \"WG9868\", \"expiry\": \"07/29\"}, {\"sr\": \"7\", \"product\": \"Rosuvastatin Tablets 10mg\", \"batch\": \"673080\", \"expiry\": \"04/27\"}, {\"sr\": \"8\", \"product\": \"Liv 52 Tab\", \"batch\": \"QB0993\", \"expiry\": \"02/27\"}]",
+   "seconds": 10.9,
+   "tokens_in": 1309,
+   "tokens_out": 136,
+   "size": [
+    1800,
+    180
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

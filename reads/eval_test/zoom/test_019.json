@@ -1,0 +1,35 @@
+{
+ "page": "test_019.jpg",
+ "sha": "9a4866aa4356a8a233468874b9ca73cd87e1ea9ece8826d0bbb17c383559b732",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 36.17,
+ "parts": [
+  {
+   "raw": "```json\n[\n  {\n    \"sr\": \"1\",\n    \"product\": \"Prednisolone Tablets 10mg\",\n    \"batch\": \"CD7367\",\n    \"expiry\": \"11/27\"\n  },\n  {\n    \"sr\": \"2\",\n    \"product\": \"Thyronorm 50mcg\",\n    \"batch\": \"3941R\",\n    \"expiry\": \"05/27\"\n  },\n  {\n    \"sr\": \"3\",\n    \"product\": \"Rosuvastatin Tablets 10mg\",\n    \"batch\": \"TQL97K07\",\n    \"expiry\": \"12/27\"\n  },\n  {\n    \"sr\": \"4\",\n    \"product\": \"Furosemide Tablets 40mg\",\n    \"batch\": \"U20O102\",\n    \"expiry\": \"08/28\"\n  },\n  {\n    \"sr\": \"5\",\n    \"product\": \"Pantoprazole Tablets 40mg\",\n    \"batch\": \"NIQ92318\",\n    \"expiry\": \"05/27\"\n  }\n]\n```",
+   "seconds": 17.35,
+   "tokens_in": 1309,
+   "tokens_out": 227,
+   "size": [
+    1800,
+    234
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Glycomet GP 1 Tab\", \"batch\": \"U54298\", \"expiry\": \"01/28\"}, {\"sr\": \"7\", \"product\": \"Vildagliptin Tablets IP 50mg\", \"batch\": \"VL25028\", \"expiry\": \"05/27\"}, {\"sr\": \"8\", \"product\": \"Buprenorphine and Naloxone Sublingual Tablets I.P\", \"batch\": \"P577506\", \"expiry\": \"07/28\"}, {\"sr\": \"9\", \"product\": \"Aceclofenac, Paracetamol & Serratiopeptidase Tablets\", \"batch\": \"MDT4458\", \"expiry\": \"08/27\"}, {\"sr\": \"10\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"W74019\", \"expiry\": \"12/28\"}]",
+   "seconds": 15.48,
+   "tokens_in": 1309,
+   "tokens_out": 200,
+   "size": [
+    1800,
+    234
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

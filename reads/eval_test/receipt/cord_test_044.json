@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_044.jpg",
+ "sha": "a5063e010cce24d1b1b91592706533c9741f44391c016b7f4c06f8552328f437",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 5.13,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"Combo 1\", \"count\": \"1\", \"price\": \"30.000\"}], \"total\": \"30.000\"}",
+   "seconds": 5.11,
+   "tokens_in": 2074,
+   "tokens_out": 35,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

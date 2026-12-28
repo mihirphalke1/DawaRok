@@ -1,0 +1,35 @@
+{
+ "page": "test_031.jpg",
+ "sha": "d3923f473fde2d928137b6df37b78d1a14daaaf82f73eaa844cd1d6997114122",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 25.05,
+ "parts": [
+  {
+   "raw": "```json\n[\n  {\n    \"sr\": \"1\",\n    \"product\": \"Omeprazole Capsules 20mg\",\n    \"batch\": \"105/2012\",\n    \"expiry\": \"10/26\"\n  },\n  {\n    \"sr\": \"2\",\n    \"product\": \"Cefixime Tablets 200mg\",\n    \"batch\": \"105/2013\",\n    \"expiry\": \"04/29\"\n  },\n  {\n    \"sr\": \"3\",\n    \"product\": \"Diclofenac Injection 3ml\",\n    \"batch\": \"105/2014\",\n    \"expiry\": \"03/28\"\n  },\n  {\n    \"sr\": \"4\",\n    \"product\": \"Telmisartan Tablets 40mg\",\n    \"batch\": \"105/2015\",\n    \"expiry\": \"12/27\"\n  }\n]\n```",
+   "seconds": 14.38,
+   "tokens_in": 1309,
+   "tokens_out": 185,
+   "size": [
+    1800,
+    180
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Thyroxine 50mcg\", \"batch\": \"T2580\", \"expiry\": \"06/28\"}, {\"sr\": \"7\", \"product\": \"Telmisartan 40mg\", \"batch\": \"A8071F001\", \"expiry\": \"06/27\"}, {\"sr\": \"8\", \"product\": \"Cyclosporin 1 Tab\", \"batch\": \"P02713\", \"expiry\": \"06/29\"}]",
+   "seconds": 9.18,
+   "tokens_in": 1309,
+   "tokens_out": 111,
+   "size": [
+    1800,
+    144
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

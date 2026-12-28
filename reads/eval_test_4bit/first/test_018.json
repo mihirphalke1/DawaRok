@@ -1,0 +1,25 @@
+{
+ "page": "test_018.jpg",
+ "sha": "a71418ac81aac5b40882eda85e05e93ad3c7d49fb434604f500e1b0b9c67ebed",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 33.77,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"DUMMY SURGICAL AND PHARMA\", \"bill_no\": \"E763/018\", \"bill_date\": \"06/12/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"WMB15\", \"expiry\": \"07/27\", \"qty\": \"25\", \"rate\": \"215.19\", \"amount\": \"5379.75\"}, {\"sr\": \"2\", \"product\": \"Insulin Glargine 100U\", \"batch\": \"OK-61887\", \"expiry\": \"01/29\", \"qty\": \"20\", \"rate\": \"152.81\", \"amount\": \"3056.20\"}, {\"sr\": \"3\", \"product\": \"Metronidazole Tablets 400mg\", \"batch\": \"694375\", \"expiry\": \"06/27\", \"qty\": \"30\", \"rate\": \"350.32\", \"amount\": \"10509.60\"}, {\"sr\": \"4\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"V22A317\", \"expiry\": \"12/29\", \"qty\": \"12\", \"rate\": \"296.79\", \"amount\": \"3561.48\"}, {\"sr\": \"5\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"W01R035\", \"expiry\": \"05/27\", \"qty\": \"12\", \"rate\": \"106.49\", \"amount\": \"1277.88\"}, {\"sr\": \"6\", \"product\": \"Rosuvastatin Tablets 10mg\", \"batch\": \"PYH73M12\", \"expiry\": \"06/29\", \"qty\": \"100\", \"rate\": \"138.23\", \"amount\": \"13823.00\"}, {\"sr\": \"7\", \"product\": \"Paracetamol Tablets IP 500 mg\", \"batch\": \"PAK783\", \"expiry\": \"09/27\", \"qty\": \"5\", \"rate\": \"377.27\", \"amount\": \"1888.85\"}, {\"sr\": \"8\", \"product\": \"Paracetamol Tablets IP 650 mg\", \"batch\": \"CAAL75019\", \"expiry\": \"03/28\", \"qty\": \"50\", \"rate\": \"212.13\", \"amount\": \"10606.50\"}, {\"sr\": \"9\", \"product\": \"Electrol Powder 21.8g\", \"batch\": \"STP95241\", \"expiry\": \"05/28\", \"qty\": \"20\", \"rate\": \"368.98\", \"amount\": \"7379.60\"}], \"total\": \"57882.86\"}",
+   "seconds": 33.77,
+   "tokens_in": 1363,
+   "tokens_out": 586,
+   "size": [
+    1000,
+    600
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "test_022.jpg",
+ "sha": "0709d7bb223c911896fe5d66b6c2d5633de1228ea0cf639235255a6aa993ba68",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 21.94,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Hydroxyzine HCl IP /BP\", \"batch\": \"225084009\", \"expiry\": \"07/27\"}, {\"sr\": \"2\", \"product\": \"Aceclofenac Tablets IP 100 mg\", \"batch\": \"GAC55\", \"expiry\": \"12/27\"}, {\"sr\": \"3\", \"product\": \"Zincovit Tab\", \"batch\": \"XB-89732\", \"expiry\": \"02/28\"}, {\"sr\": \"4\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"895245\", \"expiry\": \"12/29\"}]",
+   "seconds": 11.36,
+   "tokens_in": 1309,
+   "tokens_out": 142,
+   "size": [
+    1800,
+    195
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Cefixime Tablets 200mg\", \"batch\": \"H30F152\", \"expiry\": \"03/27\"}, {\"sr\": \"6\", \"product\": \"Metronidazole Tablets 400mg\", \"batch\": \"DS-56164\", \"expiry\": \"05/29\"}, {\"sr\": \"7\", \"product\": \"Thyronorm 50mcg\", \"batch\": \"881076\", \"expiry\": \"03/27\"}]",
+   "seconds": 9.03,
+   "tokens_in": 1309,
+   "tokens_out": 109,
+   "size": [
+    1800,
+    156
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_045.jpg",
+ "sha": "67503d672ef23dc9805f78218172feece7f6138716651bf2a5cb3100cec5fe54",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 13.43,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Lemon Tea (L).\",\n      \"count\": \"1\",\n      \"price\": \"25.000\"\n    },\n    {\n      \"name\": \"Mike & Ike Original\",\n      \"count\": \"1\",\n      \"price\": \"28.000\"\n    },\n    {\n      \"name\": \"Mike & Berry\",\n      \"count\": \"1\",\n      \"price\": \"28.000\"\n    },\n    {\n      \"name\": \"Roti Keju Manis.\",\n      \"count\": \"1\",\n      \"price\": \"7.000\"\n    }\n  ],\n  \"total\": \"88.000\"\n}\n```",
+   "seconds": 13.43,
+   "tokens_in": 2074,
+   "tokens_out": 146,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

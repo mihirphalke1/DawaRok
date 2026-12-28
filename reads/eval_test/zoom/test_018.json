@@ -1,0 +1,35 @@
+{
+ "page": "test_018.jpg",
+ "sha": "a71418ac81aac5b40882eda85e05e93ad3c7d49fb434604f500e1b0b9c67ebed",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 27.17,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"WMB151\", \"expiry\": \"07/27\"}, {\"sr\": \"2\", \"product\": \"Insulin Glargine 180IU\", \"batch\": \"OK-61887\", \"expiry\": \"01/29\"}, {\"sr\": \"3\", \"product\": \"Metronidazole Tablets 400mg\", \"batch\": \"694375\", \"expiry\": \"06/27\"}, {\"sr\": \"4\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"V22A317\", \"expiry\": \"12/29\"}, {\"sr\": \"5\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"W01R035\", \"expiry\": \"05/27\"}]",
+   "seconds": 13.78,
+   "tokens_in": 1309,
+   "tokens_out": 177,
+   "size": [
+    1800,
+    222
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Rosuvastatin Tablets 10mg\", \"batch\": \"PYH73M12\", \"expiry\": \"06/29\"}, {\"sr\": \"7\", \"product\": \"Paracetamol Tablets IP 500 mg\", \"batch\": \"PAK783\", \"expiry\": \"09/27\"}, {\"sr\": \"8\", \"product\": \"Paracetamol Tablets IP 650 mg\", \"batch\": \"CAAL75019\", \"expiry\": \"03/28\"}, {\"sr\": \"9\", \"product\": \"Electral Powder 21.8g\", \"batch\": \"STP95241\", \"expiry\": \"05/28\"}]",
+   "seconds": 11.81,
+   "tokens_in": 1309,
+   "tokens_out": 149,
+   "size": [
+    1800,
+    185
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

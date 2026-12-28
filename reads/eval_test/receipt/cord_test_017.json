@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_017.jpg",
+ "sha": "4322ab5ec4f0b1365e08af0c31288e65e8cbd2c8eb5241adfb329244acbbb30b",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 19.4,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Goblin's Mace\",\n      \"count\": \"1\",\n      \"price\": \"25,000\"\n    },\n    {\n      \"name\": \"Mozarella Hot Dog\",\n      \"count\": \"2\",\n      \"price\": \"38,000\"\n    },\n    {\n      \"name\": \"Chili Pepper Croquette\",\n      \"count\": \"1\",\n      \"price\": \"14,000\"\n    },\n    {\n      \"name\": \"Cheese Croquette\",\n      \"count\": \"1\",\n      \"price\": \"14,000\"\n    },\n    {\n      \"name\": \"Plastik Amook\",\n      \"count\": \"1\",\n      \"price\": \"0\"\n    },\n    {\n      \"name\": \"Plastik Putih\",\n      \"count\": \"1\",\n      \"price\": \"0\"\n    }\n  ],\n  \"total\": \"Rp. 91,000\"\n}\n```",
+   "seconds": 19.4,
+   "tokens_in": 2542,
+   "tokens_out": 207,
+   "size": [
+    960,
+    1280
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

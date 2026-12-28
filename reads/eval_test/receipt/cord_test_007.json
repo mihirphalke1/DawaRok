@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_007.jpg",
+ "sha": "810d3545f4105b19757c4b8b35934a477cde8cd1875302d9092315d2f960ef93",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 4.95,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"Kupon 15\", \"count\": null, \"price\": \"100,000\"}, {\"name\": \"ADD CHICKEN BOX\", \"count\": null, \"price\": \"909\"}], \"total\": \"111,000\"}",
+   "seconds": 4.94,
+   "tokens_in": 1098,
+   "tokens_out": 56,
+   "size": [
+    576,
+    864
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

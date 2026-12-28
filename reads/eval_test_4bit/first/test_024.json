@@ -1,0 +1,25 @@
+{
+ "page": "test_024.jpg",
+ "sha": "8fc124e5c5934c665c2c3649969aaec73a956fee80368a26658264b9aef11532",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 33.68,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"EXAMPLE PHARMA AGENCIES\", \"bill_no\": \"E875/024\", \"bill_date\": \"21/12/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"R65732\", \"expiry\": \"08/28\", \"qty\": \"30\", \"rate\": \"126.73\", \"amount\": \"3801.90\"}, {\"sr\": \"2\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"PFS56965\", \"expiry\": \"01/29\", \"qty\": \"30\", \"rate\": \"376.96\", \"amount\": \"11308.80\"}, {\"sr\": \"3\", \"product\": \"Itraconazole Capsule IP 200 mg\", \"batch\": \"IG25045\", \"expiry\": \"05/27\", \"qty\": \"12\", \"rate\": \"109.67\", \"amount\": \"1316.04\"}, {\"sr\": \"4\", \"product\": \"Thyronorm 50mcg\", \"batch\": \"F55145\", \"expiry\": \"11/29\", \"qty\": \"30\", \"rate\": \"116.38\", \"amount\": \"3491.40\"}, {\"sr\": \"5\", \"product\": \"Ibuprofen Tablets IP 400 mg\", \"batch\": \"IBPT1002\", \"expiry\": \"06/27\", \"qty\": \"25\", \"rate\": \"189.79\", \"amount\": \"4744.75\"}, {\"sr\": \"6\", \"product\": \"Liv 52 Tab\", \"batch\": \"WG9868\", \"expiry\": \"07/29\", \"qty\": \"100\", \"rate\": \"292.09\", \"amount\": \"29209.00\"}, {\"sr\": \"7\", \"product\": \"Rosuvastatin Tablets 10mg\", \"batch\": \"673080\", \"expiry\": \"04/27\", \"qty\": \"10\", \"rate\": \"132.01\", \"amount\": \"1320.10\"}, {\"sr\": \"8\", \"product\": \"Liv 52 Tab\", \"batch\": \"QB0993\", \"expiry\": \"02/27\", \"qty\": \"25\", \"rate\": \"146.55\", \"amount\": \"3663.75\"}], \"total\": \"58855.74\"}",
+   "seconds": 33.68,
+   "tokens_in": 2123,
+   "tokens_out": 517,
+   "size": [
+    1240,
+    718
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "test_010.jpg",
+ "sha": "430f88be56ba153ef58ec3bfed742931182f700fdf7c127d4b0a117b5c03f812",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 22.34,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Tamoxifen Citrate Tablets IP 20mg\", \"batch\": \"ST26210\", \"expiry\": \"04/28\"}, {\"sr\": \"2\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"A69019\", \"expiry\": \"03/28\"}, {\"sr\": \"3\", \"product\": \"Volini Gel 30g\", \"batch\": \"G70812\", \"expiry\": \"06/28\"}, {\"sr\": \"4\", \"product\": \"Methyl Prednisolone Tablets IP 4mg\", \"batch\": \"B2508249B\", \"expiry\": \"07/27\"}, {\"sr\": \"5\", \"product\": \"Glimepiride Tablets 2mg\", \"batch\": \"BU3221\", \"expiry\": \"10/27\"}]",
+   "seconds": 11.4,
+   "tokens_in": 1309,
+   "tokens_out": 183,
+   "size": [
+    1800,
+    246
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Atorvastatin Tablets 10mg\", \"batch\": \"CO6260\", \"expiry\": \"04/27\"}, {\"sr\": \"7\", \"product\": \"Volini Gel 30g\", \"batch\": \"K15846\", \"expiry\": \"08/28\"}, {\"sr\": \"8\", \"product\": \"Metronidazole Tablets 400mg\", \"batch\": \"755984\", \"expiry\": \"04/27\"}, {\"sr\": \"9\", \"product\": \"Atorvastatin Tablets 10mg\", \"batch\": \"216269\", \"expiry\": \"01/28\"}]",
+   "seconds": 9.1,
+   "tokens_in": 1309,
+   "tokens_out": 141,
+   "size": [
+    1800,
+    205
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

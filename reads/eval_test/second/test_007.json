@@ -1,0 +1,25 @@
+{
+ "page": "test_007.jpg",
+ "sha": "c2cf8cba58caaa457c8e2f4ca051e0d7af4c16416ff19d1a310a36442e27f4a3",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 59.5,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"FICTION MEDICARE DISTRIBUTORS\",\n  \"bill_no\": \"E947/007\",\n  \"bill_date\": \"02/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Montelukast Tablets 10mg\",\n      \"batch\": \"UDF59248\",\n      \"expiry\": \"10/29\",\n      \"qty\": \"50\",\n      \"rate\": \"23.57\",\n      \"amount\": \"1178.50\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"R-Zara DSR Capsules\",\n      \"batch\": \"SC88856\",\n      \"expiry\": \"12/27\",\n      \"qty\": \"10\",\n      \"rate\": \"180.94\",\n      \"amount\": \"1809.40\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Sodium Valproate IP Powder\",\n      \"batch\": \"SV020125\",\n      \"expiry\": \"12/29\",\n      \"qty\": \"12\",\n      \"rate\": \"23.50\",\n      \"amount\": \"282.00\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Electral Powder 21.8g\",\n      \"batch\": \"HK3175\",\n      \"expiry\": \"07/27\",\n      \"qty\": \"30\",\n      \"rate\": \"272.56\",\n      \"amount\": \"8176.80\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Rabeprazole Tablets 20mg\",\n      \"batch\": \"RY-07714\",\n      \"expiry\": \"09/28\",\n      \"qty\": \"30\",\n      \"rate\": \"99.37\",\n      \"amount\": \"2981.10\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Diclofenac Injection 3ml\",\n      \"batch\": \"R530154\",\n      \"expiry\": \"12/27\",\n      \"qty\": \"10\",\n      \"rate\": \"38.56\",\n      \"amount\": \"385.60\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Amlodipine Tablets 5mg\",\n      \"batch\": \"193081\",\n      \"expiry\": \"06/28\",\n      \"qty\": \"20\",\n      \"rate\": \"188.28\",\n      \"amount\": \"3765.60\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Pantoprazole Tablets 40mg\",\n      \"batch\": \"DX5139\",\n      \"expiry\": \"03/28\",\n      \"qty\": \"50\",\n      \"rate\": \"257.65\",\n      \"amount\": \"12882.50\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Telmisartan & Amlodipine Tablets I.P.\",\n      \"batch\": \"DLT260356\",\n      \"expiry\": \"04/28\",\n      \"qty\": \"25\",\n      \"rate\": \"34.18\",\n      \"amount\": \"854.50\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Telmisartan Tablets 40mg\",\n      \"batch\": \"PC-68365\",\n      \"expiry\": \"01/29\",\n      \"qty\": \"5\",\n      \"rate\": \"47.84\",\n      \"amount\": \"239.20\"\n    }\n  ],\n  \"total\": \"34182.96\"\n}\n```",
+   "seconds": 59.48,
+   "tokens_in": 1793,
+   "tokens_out": 766,
+   "size": [
+    1080,
+    687
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

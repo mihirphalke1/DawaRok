@@ -1,0 +1,25 @@
+{
+ "page": "test_019.jpg",
+ "sha": "9a4866aa4356a8a233468874b9ca73cd87e1ea9ece8826d0bbb17c383559b732",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 63.24,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"FICTION MEDICARE DISTRIBUTORS\",\n  \"bill_no\": \"E650/019\",\n  \"bill_date\": \"20/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Prednisolone Tablets 10mg\",\n      \"batch\": \"CD7367\",\n      \"expiry\": \"11/27\",\n      \"qty\": \"5\",\n      \"rate\": \"141.03\",\n      \"amount\": \"705.15\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Thyronorm 50mcg\",\n      \"batch\": \"3941R\",\n      \"expiry\": \"05/27\",\n      \"qty\": \"50\",\n      \"rate\": \"362.68\",\n      \"amount\": \"18134.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Rosuvastatin Tablets 10mg\",\n      \"batch\": \"TQL97K07\",\n      \"expiry\": \"12/27\",\n      \"qty\": \"30\",\n      \"rate\": \"90.45\",\n      \"amount\": \"2713.50\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Furosemide Tablets 40mg\",\n      \"batch\": \"U20O102\",\n      \"expiry\": \"08/28\",\n      \"qty\": \"100\",\n      \"rate\": \"312.69\",\n      \"amount\": \"31269.00\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Pantoprazole Tablets 40mg\",\n      \"batch\": \"NIQ92318\",\n      \"expiry\": \"05/27\",\n      \"qty\": \"5\",\n      \"rate\": \"135.94\",\n      \"amount\": \"679.70\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Glycomet GP 1 Tab\",\n      \"batch\": \"U54298\",\n      \"expiry\": \"01/28\",\n      \"qty\": \"50\",\n      \"rate\": \"257.73\",\n      \"amount\": \"12886.50\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Vildagliptin Tablets IP 50mg\",\n      \"batch\": \"VL25028\",\n      \"expiry\": \"05/27\",\n      \"qty\": \"100\",\n      \"rate\": \"201.79\",\n      \"amount\": \"20179.00\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Buprenorphine and Naloxone Sublingual Tablets I.P\",\n      \"batch\": \"P577506\",\n      \"expiry\": \"07/28\",\n      \"qty\": \"30\",\n      \"rate\": \"76.54\",\n      \"amount\": \"2296.20\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Aceclofenac, Paracetamol & Serratiopeptidase Tablets\",\n      \"batch\": \"MDT4458\",\n      \"expiry\": \"08/27\",\n      \"qty\": \"5\",\n      \"rate\": \"327.86\",\n      \"amount\": \"1639.30\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Ciprofloxacin Tablets 500mg\",\n      \"batch\": \"W74019\",\n      \"expiry\": \"12/28\",\n      \"qty\": \"30\",\n      \"rate\": \"212.28\",\n      \"amount\": \"6368.40\"\n    }\n  ],\n  \"total\": \"101714.29\"\n}\n```",
+   "seconds": 63.24,
+   "tokens_in": 2123,
+   "tokens_out": 786,
+   "size": [
+    1240,
+    789
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

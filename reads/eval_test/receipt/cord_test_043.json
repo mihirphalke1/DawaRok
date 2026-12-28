@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_043.jpg",
+ "sha": "8866ed24092f986e451e7a1bc7caac6c3deff6014376a08d445b25597311bb9c",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 8.44,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Cheese Tart\",\n      \"count\": \"6\",\n      \"price\": \"165000.00\"\n    }\n  ],\n  \"total\": \"Rp165000.00\"\n}\n```",
+   "seconds": 8.29,
+   "tokens_in": 2929,
+   "tokens_out": 55,
+   "size": [
+    1012,
+    1800
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

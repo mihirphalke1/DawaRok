@@ -1,0 +1,25 @@
+{
+ "page": "cord_validation_000.jpg",
+ "sha": "2423ea6be07e0d8a8c0d041c70f6880e68b424f5efb02b0568a517074af04db7",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 8.79,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"REAL GANACHE\", \"count\": \"1\", \"price\": \"16,500\"}, {\"name\": \"EGG TART\", \"count\": \"1\", \"price\": \"13,000\"}, {\"name\": \"PIZZA TOAST\", \"count\": \"1\", \"price\": \"16,000\"}], \"total\": \"45,500\"}",
+   "seconds": 8.79,
+   "tokens_in": 2074,
+   "tokens_out": 83,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "practice_008.jpg",
+ "sha": "eaa069118061c16be34705b8ab552d7384bdbb0bcf58fcf181f59e7c2dae1273",
+ "prompt": "9702d8121e3e31b9",
+ "pass": "zoom",
+ "seconds": 27.63,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"batch\": \"GT50135\", \"expiry\": \"04/2028\"}, {\"sr\": \"2\", \"batch\": \"NBT251046\", \"expiry\": \"09/2027\"}, {\"sr\": \"3\", \"batch\": \"225004009\", \"expiry\": \"07/2027\"}, {\"sr\": \"4\", \"batch\": \"C641071\", \"expiry\": \"06/2027\"}, {\"sr\": \"5\", \"batch\": \"HA-80576\", \"expiry\": \"08/2029\"}, {\"sr\": \"6\", \"batch\": \"RD7357\", \"expiry\": \"09/2029\"}]",
+   "seconds": 12.93,
+   "tokens_in": 1946,
+   "tokens_out": 143,
+   "size": [
+    1800,
+    612
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"3\", \"batch\": \"225004009\", \"expiry\": \"07/2027\"}, {\"sr\": \"4\", \"batch\": \"C641071\", \"expiry\": \"06/2027\"}, {\"sr\": \"5\", \"batch\": \"HA-80576\", \"expiry\": \"08/2029\"}, {\"sr\": \"6\", \"batch\": \"RD7357\", \"expiry\": \"09/2029\"}, {\"sr\": \"7\", \"batch\": \"808723\", \"expiry\": \"06/2027\"}, {\"sr\": \"8\", \"batch\": \"TDM35967\", \"expiry\": \"10/2027\"}, {\"sr\": \"9\", \"batch\": \"M96X339\", \"expiry\": \"01/2029\"}]",
+   "seconds": 14.66,
+   "tokens_in": 1946,
+   "tokens_out": 166,
+   "size": [
+    1800,
+    634
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

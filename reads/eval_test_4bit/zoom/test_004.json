@@ -1,0 +1,35 @@
+{
+ "page": "test_004.jpg",
+ "sha": "4ad2b0b25840ca7a37dc70d12168efb4d338b1e17e1d9d4526ab2f757c49ad73",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 22.39,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Cefixime & Lactic Acid Bacillus Tablets\", \"batch\": \"DF3021\", \"expiry\": \"02/28\"}, {\"sr\": \"2\", \"product\": \"Ceftriaxone Injection 1g\", \"batch\": \"J69934\", \"expiry\": \"08/29\"}, {\"sr\": \"3\", \"product\": \"Volini Gel 30g\", \"batch\": \"DC-05641\", \"expiry\": \"04/28\"}, {\"sr\": \"4\", \"product\": \"Ondansetron Tablets IP\", \"batch\": \"ONST1006\", \"expiry\": \"06/27\"}, {\"sr\": \"5\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"HUM77401\", \"expiry\": \"09/29\"}]",
+   "seconds": 11.42,
+   "tokens_in": 1309,
+   "tokens_out": 184,
+   "size": [
+    1800,
+    240
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"J03399\", \"expiry\": \"01/28\"}, {\"sr\": \"7\", \"product\": \"Zincovit Tab\", \"batch\": \"ESE03R73\", \"expiry\": \"03/29\"}, {\"sr\": \"8\", \"product\": \"Cefixime Tablets 200mg\", \"batch\": \"3282Q\", \"expiry\": \"01/27\"}, {\"sr\": \"9\", \"product\": \"Rabeprazole Tablets 20mg\", \"batch\": \"M470602\", \"expiry\": \"04/27\"}]",
+   "seconds": 9.15,
+   "tokens_in": 1309,
+   "tokens_out": 142,
+   "size": [
+    1800,
+    200
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

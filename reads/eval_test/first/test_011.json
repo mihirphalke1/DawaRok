@@ -1,0 +1,25 @@
+{
+ "page": "test_011.jpg",
+ "sha": "56ca7b07fcaa6a2a906d7811b1e596809db65c7b9b5a7531fa20a765fcd16bf2",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 59.66,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"PLACEHOLDER DRUG LINES\",\n  \"bill_no\": \"E741/011\",\n  \"bill_date\": \"26/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Augmentin 625 Duo\",\n      \"batch\": \"BK3666\",\n      \"expiry\": \"Mar-27\",\n      \"qty\": \"20\",\n      \"rate\": \"42.40\",\n      \"amount\": \"848.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Electral Powder 21.8g\",\n      \"batch\": \"UKA78073\",\n      \"expiry\": \"Feb-29\",\n      \"qty\": \"20\",\n      \"rate\": \"22.55\",\n      \"amount\": \"451.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Enoxaparin Injection 40mg\",\n      \"batch\": \"X66800\",\n      \"expiry\": \"Apr-29\",\n      \"qty\": \"12\",\n      \"rate\": \"253.40\",\n      \"amount\": \"3040.80\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Hydroxyazine Tablets 25mg\",\n      \"batch\": \"YQE11010\",\n      \"expiry\": \"Jan-27\",\n      \"qty\": \"50+1\",\n      \"rate\": \"266.23\",\n      \"amount\": \"13311.50\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Glycomet GP 1 Tab\",\n      \"batch\": \"UF3018\",\n      \"expiry\": \"Jan-27\",\n      \"qty\": \"50\",\n      \"rate\": \"74.81\",\n      \"amount\": \"3740.50\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Rabeprazole Tablets 20mg\",\n      \"batch\": \"BKT39AB3\",\n      \"expiry\": \"Nov-29\",\n      \"qty\": \"12\",\n      \"rate\": \"288.68\",\n      \"amount\": \"3464.16\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Glimepiride Tablets IP\",\n      \"batch\": \"5NG001\",\n      \"expiry\": \"Dec-27\",\n      \"qty\": \"25+1\",\n      \"rate\": \"188.34\",\n      \"amount\": \"4708.50\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Prednisolone Tablets 10mg\",\n      \"batch\": \"QW-49542\",\n      \"expiry\": \"Jul-28\",\n      \"qty\": \"20\",\n      \"rate\": \"106.13\",\n      \"amount\": \"2122.60\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"BU-76266\",\n      \"expiry\": \"Sep-27\",\n      \"qty\": \"50\",\n      \"rate\": \"48.67\",\n      \"amount\": \"2433.50\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Pantoprazole for Injection IP\",\n      \"batch\": \"D25JR138A\",\n      \"expiry\": \"Nov-27\",\n      \"qty\": \"12\",\n      \"rate\": \"181.54\",\n      \"amount\": \"2178.48\"\n    }\n  ],\n  \"total\": \"36299.04\"\n}\n```",
+   "seconds": 59.66,
+   "tokens_in": 1793,
+   "tokens_out": 768,
+   "size": [
+    1080,
+    704
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

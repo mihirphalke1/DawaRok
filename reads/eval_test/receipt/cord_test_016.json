@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_016.jpg",
+ "sha": "eef326565b3945217a69afd84c893afdffd03a2f487943661c2423e6d6ec0d7d",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 11.77,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"BLACK SAKURA\", \"count\": 1, \"price\": 59091}, {\"name\": \"LONGAN\", \"count\": 1, \"price\": 0}, {\"name\": \"ROASTED ALMOND\", \"count\": 1, \"price\": 0}, {\"name\": \"MANGGO\", \"count\": 1, \"price\": 0}, {\"name\": \"MINERAL WATER (bundling) 5k\", \"count\": 1, \"price\": 4545}], \"total\": 70000}",
+   "seconds": 11.76,
+   "tokens_in": 2074,
+   "tokens_out": 124,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

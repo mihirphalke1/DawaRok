@@ -1,0 +1,25 @@
+{
+ "page": "test_004.jpg",
+ "sha": "4ad2b0b25840ca7a37dc70d12168efb4d338b1e17e1d9d4526ab2f757c49ad73",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 56.02,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"EXAMPLE PHARMA AGENCIES\",\n  \"bill_no\": \"E658/004\",\n  \"bill_date\": \"04/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Cefixime & Lactic Acid Bacillus Tablets\",\n      \"batch\": \"DF3021\",\n      \"expiry\": \"02/28\",\n      \"qty\": \"30\",\n      \"rate\": \"164.46\",\n      \"amount\": \"4933.80\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Ceftriaxone Injection 1g\",\n      \"batch\": \"J69934\",\n      \"expiry\": \"08/29\",\n      \"qty\": \"10\",\n      \"rate\": \"36.74\",\n      \"amount\": \"367.40\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Volini Gel 30g\",\n      \"batch\": \"DC-05641\",\n      \"expiry\": \"04/28\",\n      \"qty\": \"20\",\n      \"rate\": \"306.29\",\n      \"amount\": \"6125.80\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Ondansetron Tablets IP\",\n      \"batch\": \"ONST1006\",\n      \"expiry\": \"06/27\",\n      \"qty\": \"25\",\n      \"rate\": \"317.35\",\n      \"amount\": \"7933.75\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Ciprofloxacin Tablets 500mg\",\n      \"batch\": \"HUM77401\",\n      \"expiry\": \"09/29\",\n      \"qty\": \"50\",\n      \"rate\": \"214.98\",\n      \"amount\": \"10749.00\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Azithromycin Tablets 500mg\",\n      \"batch\": \"J03399\",\n      \"expiry\": \"01/28\",\n      \"qty\": \"25\",\n      \"rate\": \"366.99\",\n      \"amount\": \"9174.75\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Zincovit Tab\",\n      \"batch\": \"ESE03R73\",\n      \"expiry\": \"03/29\",\n      \"qty\": \"10\",\n      \"rate\": \"60.23\",\n      \"amount\": \"542.07\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Cefixime Tablets 200mg\",\n      \"batch\": \"3282Q\",\n      \"expiry\": \"01/27\",\n      \"qty\": \"50\",\n      \"rate\": \"252.87\",\n      \"amount\": \"12643.50\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Rabeprazole Tablets 20mg\",\n      \"batch\": \"M470602\",\n      \"expiry\": \"04/27\",\n      \"qty\": \"12\",\n      \"rate\": \"167.64\",\n      \"amount\": \"2011.68\"\n    }\n  ],\n  \"total\": \"57205.84\"\n}\n```",
+   "seconds": 56.02,
+   "tokens_in": 2123,
+   "tokens_out": 696,
+   "size": [
+    1240,
+    854
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

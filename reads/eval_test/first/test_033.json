@@ -1,0 +1,25 @@
+{
+ "page": "test_033.jpg",
+ "sha": "ab95a7ffd6e99b293660b7850eed4cfc70f7544b782ed4179edce6aa4cbbb8a9",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 47.34,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"MOCK HEALTHCARE TRADERS\",\n  \"bill_no\": \"E429/033\",\n  \"bill_date\": \"25/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Bethanechol Chloride Tablets USP 25mg\",\n      \"batch\": \"T251976\",\n      \"expiry\": \"09/2027\",\n      \"qty\": \"100\",\n      \"rate\": \"265.05\",\n      \"amount\": \"26505.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"TELMISARTAN TAB LP. 40 MG.\",\n      \"batch\": \"GT2502\",\n      \"expiry\": \"02/2027\",\n      \"qty\": \"5\",\n      \"rate\": \"142.52\",\n      \"amount\": \"712.60\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Rosuvastatin Tablets 10mg\",\n      \"batch\": \"KI-13291\",\n      \"expiry\": \"05/2029\",\n      \"qty\": \"5\",\n      \"rate\": \"219.67\",\n      \"amount\": \"1098.35\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Sodium Bicarbonate Enteric Coated Tablets 500 mg\",\n      \"batch\": \"NPT6309A\",\n      \"expiry\": \"02/2028\",\n      \"qty\": \"25\",\n      \"rate\": \"121.90\",\n      \"amount\": \"3047.50\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Dolo 650 Tab\",\n      \"batch\": \"S117T\",\n      \"expiry\": \"10/2028\",\n      \"qty\": \"100\",\n      \"rate\": \"325.67\",\n      \"amount\": \"32567.00\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Ascoril LS Syrup\",\n      \"batch\": \"11961\",\n      \"expiry\": \"10/2029\",\n      \"qty\": \"10\",\n      \"rate\": \"366.06\",\n      \"amount\": \"3660.60\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Hydroxyzine Tablets 25mg\",\n      \"batch\": \"2211K\",\n      \"expiry\": \"01/2027\",\n      \"qty\": \"20\",\n      \"rate\": \"319.14\",\n      \"amount\": \"6382.80\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Insulin Glargine 100IU\",\n      \"batch\": \"X42M183\",\n      \"expiry\": \"02/2029\",\n      \"qty\": \"20\",\n      \"rate\": \"38.81\",\n      \"amount\": \"776.20\"\n    }\n  ],\n  \"total\": \"74750.05\"\n}\n```",
+   "seconds": 47.34,
+   "tokens_in": 1363,
+   "tokens_out": 641,
+   "size": [
+    1000,
+    637
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

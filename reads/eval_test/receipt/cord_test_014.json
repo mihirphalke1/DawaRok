@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_014.jpg",
+ "sha": "9dcf1f9f86c909b762767cb07d1cc0db30773d556154ce42e0210f65270ee39d",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 20.47,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"RedVelvet Cheese S1c\",\n      \"count\": \"1\",\n      \"price\": \"38,000\"\n    },\n    {\n      \"name\": \"Chicken Baked Rice\",\n      \"count\": \"1\",\n      \"price\": \"55,000\"\n    },\n    {\n      \"name\": \"Fish n Chips\",\n      \"count\": \"1\",\n      \"price\": \"65,000\"\n    },\n    {\n      \"name\": \"Mushroom Soup\",\n      \"count\": \"1\",\n      \"price\": \"35,000\"\n    },\n    {\n      \"name\": \"Chamomile\",\n      \"count\": \"1\",\n      \"price\": \"25,000\"\n    },\n    {\n      \"name\": \"Iced Tea\",\n      \"count\": \"1\",\n      \"price\": \"20,000\"\n    }\n  ],\n  \"total\": \"281,435\"\n}\n```",
+   "seconds": 20.37,
+   "tokens_in": 2929,
+   "tokens_out": 204,
+   "size": [
+    1012,
+    1800
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

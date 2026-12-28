@@ -1,0 +1,25 @@
+{
+ "page": "test_013.jpg",
+ "sha": "c09adfee8475cc59a7d2d9ba50d06d8726bb59bfc8001bc48d3d15a853e5b4b7",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 56.25,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"FICTION MEDICARE DISTRIBUTORS\",\n  \"bill_no\": \"E481/013\",\n  \"bill_date\": \"23/11/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Cefixime Dispersible Tablets IP\",\n      \"batch\": \"PYITL003\",\n      \"expiry\": \"04/27\",\n      \"qty\": \"50\",\n      \"rate\": \"186.08\",\n      \"amount\": \"9304.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Promethazine Injection IP\",\n      \"batch\": \"HL5111G\",\n      \"expiry\": \"06/27\",\n      \"qty\": \"100\",\n      \"rate\": \"301.33\",\n      \"amount\": \"30133.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Amlodipine Tablets 5mg\",\n      \"batch\": \"256874\",\n      \"expiry\": \"05/29\",\n      \"qty\": \"50\",\n      \"rate\": \"295.24\",\n      \"amount\": \"14762.00\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Nifedipine Sustained Release Tablets IP 10 mg\",\n      \"batch\": \"T258809\",\n      \"expiry\": \"07/27\",\n      \"qty\": \"25\",\n      \"rate\": \"268.96\",\n      \"amount\": \"6724.00\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"Q1-69577\",\n      \"expiry\": \"01/27\",\n      \"qty\": \"12\",\n      \"rate\": \"220.55\",\n      \"amount\": \"2646.60\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Atorvastatin Tablets 10mg\",\n      \"batch\": \"706643\",\n      \"expiry\": \"03/27\",\n      \"qty\": \"30\",\n      \"rate\": \"18.60\",\n      \"amount\": \"558.00\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Furosemide Tablets 40mg\",\n      \"batch\": \"3662V\",\n      \"expiry\": \"05/29\",\n      \"qty\": \"30\",\n      \"rate\": \"222.34\",\n      \"amount\": \"4974.30\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Diclofenac Injection 3ml\",\n      \"batch\": \"058621\",\n      \"expiry\": \"12/29\",\n      \"qty\": \"100\",\n      \"rate\": \"364.83\",\n      \"amount\": \"36483.00\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Glycomet GP 1 Tab\",\n      \"batch\": \"30045020\",\n      \"expiry\": \"05/28\",\n      \"qty\": \"100\",\n      \"rate\": \"189.44\",\n      \"amount\": \"18944.00\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": null,\n      \"batch\": \"51588\",\n      \"expiry\": \"02/28\",\n      \"qty\": \"25\",\n      \"rate\": \"136.68\",\n      \"amount\": \"3417.00\"\n    }\n  ],\n  \"total\": \"134343.20\"\n}\n```",
+   "seconds": 56.23,
+   "tokens_in": 1363,
+   "tokens_out": 759,
+   "size": [
+    1000,
+    636
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

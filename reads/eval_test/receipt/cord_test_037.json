@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_037.jpg",
+ "sha": "885a3bc80bdaff2a5a8440ab61679c65a4249e89cf5c6b0ec714b62c512983bb",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 4.86,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Popcorn Salt (S)\",\n      \"count\": \"1\",\n      \"price\": \"20.000\"\n    }\n  ],\n  \"total\": \"20.000\"\n}\n```",
+   "seconds": 4.85,
+   "tokens_in": 1098,
+   "tokens_out": 54,
+   "size": [
+    576,
+    864
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

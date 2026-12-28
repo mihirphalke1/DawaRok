@@ -1,0 +1,25 @@
+{
+ "page": "test_003.jpg",
+ "sha": "a69f1c0216f0b43cb72421c27244978a25cb9a645fd85bec7a87e365ad288a61",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 38.64,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"MOCK HEALTHCARE TRADERS\",\n  \"bill_no\": \"E809/003\",\n  \"bill_date\": \"14/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Combiflam Tab\",\n      \"batch\": \"ABC\",\n      \"expiry\": \"07/2029\",\n      \"qty\": \"10\",\n      \"rate\": \"304.50\",\n      \"amount\": \"3045.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Prednisolone Tablets 10mg\",\n      \"batch\": \"ABC\",\n      \"expiry\": \"03/2028\",\n      \"qty\": \"20\",\n      \"rate\": \"136.25\",\n      \"amount\": \"2725.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Calcium & Vitamin D3 Tablets IP\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"03/2027\",\n      \"qty\": \"25\",\n      \"rate\": \"215.18\",\n      \"amount\": \"5379.50\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Rabeprazole Tablets 20mg\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"05/2027\",\n      \"qty\": \"100\",\n      \"rate\": \"229.29\",\n      \"amount\": \"22929.00\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Zincovit Tab\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"12/2027\",\n      \"qty\": \"20\",\n      \"rate\": \"194.11\",\n      \"amount\": \"3882.20\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Diclofenac Injection 3ml\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"06/2028\",\n      \"qty\": \"5\",\n      \"rate\": \"69.70\",\n      \"amount\": \"348.50\"\n    }\n  ],\n  \"total\": \"38309.20\"\n}\n```",
+   "seconds": 38.62,
+   "tokens_in": 2123,
+   "tokens_out": 474,
+   "size": [
+    1240,
+    723
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "test_026.jpg",
+ "sha": "d0fc38c107053f919bcdd9770a6903276ad265e038e7fb259b8ecc4fa05a0e49",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 24.64,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Aceclofenac & Paracetamol Tablets\", \"batch\": \"T2601006A\", \"expiry\": \"Dec-28\"}, {\"sr\": \"2\", \"product\": \"Ondansetron Injection IP-2mg/ml\", \"batch\": \"TON102\", \"expiry\": \"Oct-27\"}, {\"sr\": \"3\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"QFD35979\", \"expiry\": \"Oct-27\"}, {\"sr\": \"4\", \"product\": \"Glycomet GP 1 Tab\", \"batch\": \"QOA12229\", \"expiry\": \"Mar-29\"}, {\"sr\": \"5\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"LNO86D07\", \"expiry\": \"Jan-29\"}]",
+   "seconds": 11.65,
+   "tokens_in": 1309,
+   "tokens_out": 189,
+   "size": [
+    1800,
+    228
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Thyronorm 50mcg\", \"batch\": \"WCM10N12\", \"expiry\": \"Nov-28\"}, {\"sr\": \"7\", \"product\": \"Ascoril LS Syrup\", \"batch\": \"414078\", \"expiry\": \"Sep-28\"}, {\"sr\": \"8\", \"product\": \"Diclofenac Injection 3ml\", \"batch\": \"F59B598\", \"expiry\": \"Apr-28\"}, {\"sr\": \"9\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"UQR92G10\", \"expiry\": \"Aug-28\"}, {\"sr\": \"10\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"WF-38160\", \"expiry\": \"Feb-29\"}]",
+   "seconds": 11.24,
+   "tokens_in": 1309,
+   "tokens_out": 181,
+   "size": [
+    1800,
+    228
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

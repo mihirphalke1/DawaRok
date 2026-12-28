@@ -1,0 +1,35 @@
+{
+ "page": "test_033.jpg",
+ "sha": "ab95a7ffd6e99b293660b7850eed4cfc70f7544b782ed4179edce6aa4cbbb8a9",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 22.28,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Bethanechol Chloride Tablets USP 25mg\", \"batch\": \"T251976\", \"expiry\": \"09/2027\"}, {\"sr\": \"2\", \"product\": \"TELMISARTAN TAB L.P. 40 MG.\", \"batch\": \"GT2502\", \"expiry\": \"02/2027\"}, {\"sr\": \"3\", \"product\": \"Rosuvastatin Tablets 10mg\", \"batch\": \"KI-13291\", \"expiry\": \"05/2029\"}, {\"sr\": \"4\", \"product\": \"Sodium Bicarbonate Enteric Coated Tablets 500 mg\", \"batch\": \"NPT6309A\", \"expiry\": \"02/2028\"}]",
+   "seconds": 10.22,
+   "tokens_in": 1309,
+   "tokens_out": 163,
+   "size": [
+    1800,
+    250
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Dolo 650 Tab\", \"batch\": \"ABC\", \"expiry\": \"10/2028\"}, {\"sr\": \"6\", \"product\": \"Ascoril LS Syrup\", \"batch\": \"XYZ\", \"expiry\": \"10/2029\"}, {\"sr\": \"7\", \"product\": \"Hydroxyzine Tablets 25mg\", \"batch\": \"ABC\", \"expiry\": \"01/2027\"}, {\"sr\": \"8\", \"product\": \"Insulin Glargine 100IU\", \"batch\": \"SMP\", \"expiry\": \"02/2029\"}]",
+   "seconds": 8.85,
+   "tokens_in": 1309,
+   "tokens_out": 135,
+   "size": [
+    1800,
+    250
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

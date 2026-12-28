@@ -1,0 +1,25 @@
+{
+ "page": "test_008.jpg",
+ "sha": "60c0c80bfcefb2a828dc2ee7df6b0e3fc26f44832d4bc2993857933de657563d",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 66.41,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"EXAMPLE PHARMA AGENCIES\",\n  \"bill_no\": \"E349/008\",\n  \"bill_date\": \"06/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Rabeprazole Tablets 20mg\",\n      \"batch\": \"HH2473\",\n      \"expiry\": \"Aug-29\",\n      \"qty\": \"5\",\n      \"rate\": \"130.93\",\n      \"amount\": \"654.65\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Combiflam Tab\",\n      \"batch\": \"BNS04K18\",\n      \"expiry\": \"Aug-29\",\n      \"qty\": \"30+1\",\n      \"rate\": \"367.97\",\n      \"amount\": \"11039.10\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Glycomet GP 1 Tab\",\n      \"batch\": \"DBL54031\",\n      \"expiry\": \"Oct-28\",\n      \"qty\": \"30+1\",\n      \"rate\": \"167.10\",\n      \"amount\": \"5013.00\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Thyronorm 50mcg\",\n      \"batch\": \"V85Q194\",\n      \"expiry\": \"Aug-27\",\n      \"qty\": \"10\",\n      \"rate\": \"111.46\",\n      \"amount\": \"1114.60\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Dolo 650 Tab\",\n      \"batch\": \"PC2699\",\n      \"expiry\": \"Jun-29\",\n      \"qty\": \"12+1\",\n      \"rate\": \"255.40\",\n      \"amount\": \"3064.80\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Ceftriaxone Injection 1g\",\n      \"batch\": \"2186U\",\n      \"expiry\": \"Dec-27\",\n      \"qty\": \"10\",\n      \"rate\": \"65.60\",\n      \"amount\": \"656.00\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Paracetamol Dispersible Tablets BP 500mg\",\n      \"batch\": \"HPJ405\",\n      \"expiry\": \"Aug-27\",\n      \"qty\": \"30\",\n      \"rate\": \"28.16\",\n      \"amount\": \"844.80\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Piperacillin & Tazobactam Inj 1.P -4.3gm\",\n      \"batch\": \"338609\",\n      \"expiry\": \"Feb-28\",\n      \"qty\": \"100+2\",\n      \"rate\": \"373.37\",\n      \"amount\": \"37337.00\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Electral Powder 21.8g\",\n      \"batch\": \"Y70559\",\n      \"expiry\": \"Nov-29\",\n      \"qty\": \"50\",\n      \"rate\": \"92.10\",\n      \"amount\": \"4605.00\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Atorvastatin Tablets 10mg\",\n      \"batch\": \"GX-87325\",\n      \"expiry\": \"May-29\",\n      \"qty\": \"10+2\",\n      \"rate\": \"376.45\",\n      \"amount\": \"3764.50\"\n    },\n    {\n      \"sr\": \"11\",\n      \"product\": \"Electral Powder 21.8g\",\n      \"batch\": \"CW-24621\",\n      \"expiry\": \"Oct-28\",\n      \"qty\": \"20\",\n      \"rate\": \"20.76\",\n      \"amount\": \"415.20\"\n    }\n  ],\n  \"total\": \"68508.65\"\n}\n```",
+   "seconds": 66.4,
+   "tokens_in": 1793,
+   "tokens_out": 854,
+   "size": [
+    1080,
+    743
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

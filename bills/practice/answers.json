@@ -1,0 +1,292 @@
+{
+ "bill001_clean.png": [
+  {
+   "sr": 1,
+   "product": "Amlodipine Tablets 5mg",
+   "batch": "WXK2159",
+   "expiry": "02/2029",
+   "qty": 50,
+   "rate": "151.71",
+   "amount": "7585.50",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 2,
+   "product": "ORS Powder 21g",
+   "batch": "W6740",
+   "expiry": "04/2028",
+   "qty": 50,
+   "rate": "59.18",
+   "amount": "2959.00",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 3,
+   "product": "Ranitidine Tablets 150mg",
+   "batch": "D8034",
+   "expiry": "04/2027",
+   "qty": 50,
+   "rate": "141.99",
+   "amount": "7099.50",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 4,
+   "product": "Doxycycline Capsules 100mg",
+   "batch": "X1582",
+   "expiry": "02/2027",
+   "qty": 20,
+   "rate": "106.24",
+   "amount": "2124.80",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 5,
+   "product": "Pyrimef DS Suspension",
+   "batch": "APDS25002",
+   "expiry": "02/2027",
+   "qty": 100,
+   "rate": "23.44",
+   "amount": "2344.00",
+   "failed": true,
+   "kind": "failed"
+  },
+  {
+   "sr": 6,
+   "product": "Atorvastatin Tablets 10mg",
+   "batch": "WKH771970",
+   "expiry": "09/2028",
+   "qty": 100,
+   "rate": "163.06",
+   "amount": "16306.00",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 7,
+   "product": "Folic Acid Tablets 5mg",
+   "batch": "SN1792",
+   "expiry": "09/2029",
+   "qty": 10,
+   "rate": "141.95",
+   "amount": "1419.50",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 8,
+   "product": "Doxycycline Capsules 100mg",
+   "batch": "MNR18321",
+   "expiry": "12/2029",
+   "qty": 10,
+   "rate": "76.97",
+   "amount": "769.70",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 9,
+   "product": "Pantoprazole Tablets 40mg",
+   "batch": "AC4306",
+   "expiry": "09/2027",
+   "qty": 10,
+   "rate": "12.62",
+   "amount": "126.20",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 10,
+   "product": "Ranitidine Tablets 150mg",
+   "batch": "ULS5060",
+   "expiry": "09/2028",
+   "qty": 30,
+   "rate": "181.96",
+   "amount": "5458.80",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 11,
+   "product": "Azithromycin Tablets 500mg",
+   "batch": "CF820919",
+   "expiry": "10/2027",
+   "qty": 20,
+   "rate": "10.16",
+   "amount": "203.20",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 12,
+   "product": "Absorbent Cotton Wool IP",
+   "batch": "3289",
+   "expiry": "02/2028",
+   "qty": 20,
+   "rate": "151.16",
+   "amount": "3023.20",
+   "failed": false,
+   "kind": "decoy"
+  },
+  {
+   "sr": 13,
+   "product": "Omeprazole Capsules 20mg",
+   "batch": "ATF51056",
+   "expiry": "07/2027",
+   "qty": 50,
+   "rate": "33.94",
+   "amount": "1697.00",
+   "failed": false,
+   "kind": "ok"
+  }
+ ],
+ "bill001_dirty.png": [
+  {
+   "sr": 1,
+   "product": "Amlodipine Tablets 5mg",
+   "batch": "WXK2159",
+   "expiry": "02/2029",
+   "qty": 50,
+   "rate": "151.71",
+   "amount": "7585.50",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 2,
+   "product": "ORS Powder 21g",
+   "batch": "W6740",
+   "expiry": "04/2028",
+   "qty": 50,
+   "rate": "59.18",
+   "amount": "2959.00",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 3,
+   "product": "Ranitidine Tablets 150mg",
+   "batch": "D8034",
+   "expiry": "04/2027",
+   "qty": 50,
+   "rate": "141.99",
+   "amount": "7099.50",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 4,
+   "product": "Doxycycline Capsules 100mg",
+   "batch": "X1582",
+   "expiry": "02/2027",
+   "qty": 20,
+   "rate": "106.24",
+   "amount": "2124.80",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 5,
+   "product": "Pyrimef DS Suspension",
+   "batch": "APDS25002",
+   "expiry": "02/2027",
+   "qty": 100,
+   "rate": "23.44",
+   "amount": "2344.00",
+   "failed": true,
+   "kind": "failed"
+  },
+  {
+   "sr": 6,
+   "product": "Atorvastatin Tablets 10mg",
+   "batch": "WKH771970",
+   "expiry": "09/2028",
+   "qty": 100,
+   "rate": "163.06",
+   "amount": "16306.00",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 7,
+   "product": "Folic Acid Tablets 5mg",
+   "batch": "SN1792",
+   "expiry": "09/2029",
+   "qty": 10,
+   "rate": "141.95",
+   "amount": "1419.50",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 8,
+   "product": "Doxycycline Capsules 100mg",
+   "batch": "MNR18321",
+   "expiry": "12/2029",
+   "qty": 10,
+   "rate": "76.97",
+   "amount": "769.70",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 9,
+   "product": "Pantoprazole Tablets 40mg",
+   "batch": "AC4306",
+   "expiry": "09/2027",
+   "qty": 10,
+   "rate": "12.62",
+   "amount": "126.20",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 10,
+   "product": "Ranitidine Tablets 150mg",
+   "batch": "ULS5060",
+   "expiry": "09/2028",
+   "qty": 30,
+   "rate": "181.96",
+   "amount": "5458.80",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 11,
+   "product": "Azithromycin Tablets 500mg",
+   "batch": "CF820919",
+   "expiry": "10/2027",
+   "qty": 20,
+   "rate": "10.16",
+   "amount": "203.20",
+   "failed": false,
+   "kind": "ok"
+  },
+  {
+   "sr": 12,
+   "product": "Absorbent Cotton Wool IP",
+   "batch": "3289",
+   "expiry": "02/2028",
+   "qty": 20,
+   "rate": "151.16",
+   "amount": "3023.20",
+   "failed": false,
+   "kind": "decoy"
+  },
+  {
+   "sr": 13,
+   "product": "Omeprazole Capsules 20mg",
+   "batch": "ATF51056",
+   "expiry": "07/2027",
+   "qty": 50,
+   "rate": "33.94",
+   "amount": "1697.00",
+   "failed": false,
+   "kind": "ok"
+  }
+ ]
+}

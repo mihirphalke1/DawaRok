@@ -1,0 +1,35 @@
+{
+ "page": "test_017.jpg",
+ "sha": "c0b9e7c455f89832c938ce87b61e4073d5ea7a5d45d46f677a9a642373460626",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 29.44,
+ "parts": [
+  {
+   "raw": "```json\n[\n  {\n    \"sr\": \"1\",\n    \"product\": \"Furosemide Tablets 40mg\",\n    \"batch\": \"F43280\",\n    \"expiry\": \"Jun-29\"\n  },\n  {\n    \"sr\": \"2\",\n    \"product\": \"Insulin Glargine 100IU\",\n    \"batch\": \"7739E\",\n    \"expiry\": \"Oct-27\"\n  },\n  {\n    \"sr\": \"3\",\n    \"product\": \"Azithromycin Tablets 500mg\",\n    \"batch\": \"PME50E15\",\n    \"expiry\": \"Jan-28\"\n  },\n  {\n    \"sr\": \"4\",\n    \"product\": \"Ascoril LS Syrup\",\n    \"batch\": \"CFL49M82\",\n    \"expiry\": \"May-28\"\n  }\n]\n```",
+   "seconds": 14.08,
+   "tokens_in": 1309,
+   "tokens_out": 181,
+   "size": [
+    1800,
+    215
+   ]
+  },
+  {
+   "raw": "```json\n[\n  {\n    \"sr\": \"5\",\n    \"product\": \"Rabeprazole Tablets 20mg\",\n    \"batch\": \"845440\",\n    \"expiry\": \"Feb-27\"\n  },\n  {\n    \"sr\": \"6\",\n    \"product\": \"Dolo 650 Tab\",\n    \"batch\": \"1207R\",\n    \"expiry\": \"Nov-29\"\n  },\n  {\n    \"sr\": \"7\",\n    \"product\": \"3% Sodium Chloride Injection USP\",\n    \"batch\": \"G25B016\",\n    \"expiry\": \"Jan-27\"\n  },\n  {\n    \"sr\": \"8\",\n    \"product\": \"Augmentin 625 Duo\",\n    \"batch\": \"VSX50D14\",\n    \"expiry\": \"Nov-29\"\n  }\n]\n```",
+   "seconds": 13.7,
+   "tokens_in": 1309,
+   "tokens_out": 176,
+   "size": [
+    1800,
+    215
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

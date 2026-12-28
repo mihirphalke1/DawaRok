@@ -1,0 +1,25 @@
+{
+ "page": "test_030.jpg",
+ "sha": "e0b45bceab50b36567ed792c316e59e27058d22ee724ddff978d2ab13b1ea5a8",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 26.75,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"PLACEHOLDER DRUG LINES\", \"bill_no\": \"E952/038\", \"bill_date\": \"08/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"JQ2793\", \"expiry\": \"03/28\", \"qty\": \"12\", \"rate\": \"77.37\", \"amount\": \"741.36\"}, {\"sr\": \"2\", \"product\": \"Metoprolol Succinate Prolonged-release Tablets IP\", \"batch\": \"MER2135D\", \"expiry\": \"06/27\", \"qty\": \"10\", \"rate\": \"32.40\", \"amount\": \"218.60\"}, {\"sr\": \"3\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"07945\", \"expiry\": \"11/27\", \"qty\": \"12\", \"rate\": \"450.87\", \"amount\": \"3616.68\"}, {\"sr\": \"4\", \"product\": \"Hydroxyzine Tablets 25mg\", \"batch\": \"V68U858\", \"expiry\": \"04/27\", \"qty\": \"12\", \"rate\": \"46.84\", \"amount\": \"371.04\"}, {\"sr\": \"5\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"VVL66V46\", \"expiry\": \"11/28\", \"qty\": \"10\", \"rate\": \"103.01\", \"amount\": \"776.50\"}, {\"sr\": \"6\", \"product\": \"Dolo 650 Tab\", \"batch\": \"166452\", \"expiry\": \"09/29\", \"qty\": \"50\", \"rate\": \"375.37\", \"amount\": \"13330.50\"}, {\"sr\": \"7\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"XTW02V45\", \"expiry\": \"05/28\", \"qty\": \"5\", \"rate\": \"260.31\", \"amount\": \"879.20\"}], \"total\": \"19933.88\"}",
+   "seconds": 26.75,
+   "tokens_in": 1363,
+   "tokens_out": 462,
+   "size": [
+    1080,
+    603
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "test_002.jpg",
+ "sha": "f52fbc23a7df3a32a6cae589c2f4af7ca60c6e1401e4bbe06df314929e9627cb",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 24.1,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"IBUT Plus\", \"batch\": \"T5863\", \"expiry\": \"Jan-27\"}, {\"sr\": \"2\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"ZX023729\", \"expiry\": \"Oct-28\"}, {\"sr\": \"3\", \"product\": \"Atorvastatin Tablets IP 10mg\", \"batch\": \"RT258560\", \"expiry\": \"Apr-27\"}, {\"sr\": \"4\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"LXZ19032\", \"expiry\": \"May-29\"}, {\"sr\": \"5\", \"product\": \"Ondansetron Injection IP\", \"batch\": \"LA24174B\", \"expiry\": \"Jan-27\"}]",
+   "seconds": 11.09,
+   "tokens_in": 1309,
+   "tokens_out": 178,
+   "size": [
+    1800,
+    234
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Liv 52 Tab\", \"batch\": \"VO1970\", \"expiry\": \"Oct-27\"}, {\"sr\": \"7\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"VX-27014\", \"expiry\": \"Mar-28\"}, {\"sr\": \"8\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"ZZ-95744\", \"expiry\": \"Jul-28\"}, {\"sr\": \"9\", \"product\": \"Glycomet GP 1 Tab\", \"batch\": \"FL-38765\", \"expiry\": \"Aug-29\"}, {\"sr\": \"10\", \"product\": \"Insulin Glargine 100IU\", \"batch\": \"QPQ90M87\", \"expiry\": \"May-28\"}]",
+   "seconds": 11.34,
+   "tokens_in": 1309,
+   "tokens_out": 182,
+   "size": [
+    1800,
+    234
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

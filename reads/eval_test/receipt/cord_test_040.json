@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_040.jpg",
+ "sha": "58a6ddce5023e3ce90f9b2fd094ff9db3c31a89f9524bd57374f86610227a7f5",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 8.35,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Snack Lestari All\",\n      \"count\": \"2\",\n      \"price\": \"27,000\"\n    },\n    {\n      \"name\": \"Bakery Aneka Sisir banana,Pizza,yoko,Harmer,Daging,abon,keju,cokelat,dl\",\n      \"count\": \"2\",\n      \"price\": \"7,000\"\n    }\n  ],\n  \"total\": \"68,000\"\n}\n```",
+   "seconds": 8.35,
+   "tokens_in": 858,
+   "tokens_out": 112,
+   "size": [
+    450,
+    640
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

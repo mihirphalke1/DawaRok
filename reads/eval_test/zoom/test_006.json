@@ -1,0 +1,35 @@
+{
+ "page": "test_006.jpg",
+ "sha": "0ebcde09e76c94614c0bc3f7760de5c39120a3859f43d92dcd0820cf894fc3fe",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 32.17,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"RSJ63T28\", \"expiry\": \"08/29\"}, {\"sr\": \"2\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"WEK48X72\", \"expiry\": \"09/29\"}, {\"sr\": \"3\", \"product\": \"Ibuprofen & Paracetamol Suspension\", \"batch\": \"OML25170A\", \"expiry\": \"11/27\"}, {\"sr\": \"4\", \"product\": \"Pantoprazole Tablets IP\", \"batch\": \"PEP6001\", \"expiry\": \"01/27\"}, {\"sr\": \"5\", \"product\": \"Dolo 650 Tab\", \"batch\": \"NIZ75591\", \"expiry\": \"07/27\"}, {\"sr\": \"6\", \"product\": \"Diclohelp SP Tablets\", \"batch\": \"MT25392\", \"expiry\": \"09/27\"}]",
+   "seconds": 16.57,
+   "tokens_in": 1309,
+   "tokens_out": 215,
+   "size": [
+    1800,
+    252
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"7\", \"product\": \"Insulin Glargine 100IU\", \"batch\": \"OUU36V82\", \"expiry\": \"04/28\"}, {\"sr\": \"8\", \"product\": \"Rabeprazole Tablets 20mg\", \"batch\": \"6167W\", \"expiry\": \"05/27\"}, {\"sr\": \"9\", \"product\": \"Rabeprazole Tablets 20mg\", \"batch\": \"UCI177314\", \"expiry\": \"07/29\"}, {\"sr\": \"10\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"K50G193\", \"expiry\": \"10/27\"}, {\"sr\": \"11\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"208532\", \"expiry\": \"10/28\"}]",
+   "seconds": 13.88,
+   "tokens_in": 1309,
+   "tokens_out": 178,
+   "size": [
+    1800,
+    216
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

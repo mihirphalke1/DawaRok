@@ -1,0 +1,25 @@
+{
+ "page": "test_029.jpg",
+ "sha": "5924ee296f193ae6f88a17dd5ccbd0aaf3c87bf78cae892641e12ba07b94470d",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 27.6,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"SPECIMEN MEDICAL STORES\", \"bill_no\": \"E347/029\", \"bill_date\": \"09/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Telmisartan Tablets 40mg\", \"batch\": \"SES17396\", \"expiry\": \"Feb-29\", \"qty\": \"20\", \"rate\": \"37.18\", \"amount\": \"743.60\"}, {\"sr\": \"2\", \"product\": \"Rabeprazole Tablets 20mg\", \"batch\": \"143513\", \"expiry\": \"Sep-28\", \"qty\": \"12\", \"rate\": \"347.84\", \"amount\": \"4174.08\"}, {\"sr\": \"3\", \"product\": \"Liv 52 Tab\", \"batch\": \"RY-70623\", \"expiry\": \"Nov-27\", \"qty\": \"5\", \"rate\": \"380.43\", \"amount\": \"1902.15\"}, {\"sr\": \"4\", \"product\": \"Furosemide Tablets 40mg\", \"batch\": \"1217E\", \"expiry\": \"Sep-29\", \"qty\": \"50\", \"rate\": \"270.51\", \"amount\": \"13525.50\"}, {\"sr\": \"5\", \"product\": \"Nitrazepam Tablets I.P. 40 mg. (Nitravel-10)\", \"batch\": \"AXI28003P\", \"expiry\": \"Feb-28\", \"qty\": \"25+1\", \"rate\": \"257.28\", \"amount\": \"6432.00\"}, {\"sr\": \"6\", \"product\": \"Amlodipine Tablets 5mg\", \"batch\": \"Q74P141\", \"expiry\": \"Jan-27\", \"qty\": \"30\", \"rate\": \"78.17\", \"amount\": \"2345.10\"}, {\"sr\": \"7\", \"product\": \"Levetiracetam Tablets IP 500 mg\", \"batch\": \"ABT6731\", \"expiry\": \"Jun-28\", \"qty\": \"12\", \"rate\": \"289.44\", \"amount\": \"3473.28\"}], \"total\": \"32595.71\"}",
+   "seconds": 27.59,
+   "tokens_in": 1363,
+   "tokens_out": 477,
+   "size": [
+    1080,
+    628
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

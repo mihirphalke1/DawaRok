@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_022.jpg",
+ "sha": "707ccec39b2fc656f51ecc7294078228e727c10a9b6fbf417be86e7c58d70bb2",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 9.82,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"2 [MD] SOFT STEAMED CHEESEC\",\n      \"count\": 2,\n      \"price\": \"20,000\"\n    },\n    {\n      \"name\": \"2 [MD] SOFT STEAMED CHOCOCA\",\n      \"count\": 2,\n      \"price\": \"20,000\"\n    }\n  ],\n  \"total\": \"40,000\"\n}\n```",
+   "seconds": 9.81,
+   "tokens_in": 2074,
+   "tokens_out": 98,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

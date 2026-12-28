@@ -1,0 +1,35 @@
+{
+ "page": "test_030.jpg",
+ "sha": "e0b45bceab50b36567ed792c316e59e27058d22ee724ddff978d2ab13b1ea5a8",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 22.21,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"JQ2793\", \"expiry\": \"03/28\"}, {\"sr\": \"2\", \"product\": \"Metoprolol Succinate Prolonged-release Tablets IP\", \"batch\": \"MER21350\", \"expiry\": \"06/27\"}, {\"sr\": \"3\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"67945\", \"expiry\": \"11/27\"}, {\"sr\": \"4\", \"product\": \"Hydroxyzine Tablets 25mg\", \"batch\": \"V68U858\", \"expiry\": \"04/27\"}]",
+   "seconds": 11.89,
+   "tokens_in": 1309,
+   "tokens_out": 149,
+   "size": [
+    1800,
+    175
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"VVL66V46\", \"expiry\": \"11/28\"}, {\"sr\": \"6\", \"product\": \"Dolo 650 Tab\", \"batch\": \"166452\", \"expiry\": \"09/29\"}, {\"sr\": \"7\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"XTW02V45\", \"expiry\": \"05/28\"}]",
+   "seconds": 8.81,
+   "tokens_in": 1309,
+   "tokens_out": 106,
+   "size": [
+    1800,
+    140
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

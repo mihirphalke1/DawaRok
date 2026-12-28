@@ -1,0 +1,25 @@
+{
+ "page": "practice_003.jpg",
+ "sha": "dd0206ca20b4573a059c3231dc4f8227fde6ef2005ab712febf7a7a4468de488",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 23.9,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"SAMPLE MEDICOS\", \"bill_no\": \"P419/003\", \"bill_date\": \"06/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"VK-02363\", \"expiry\": \"02/28\", \"qty\": \"5\", \"rate\": \"27.42\", \"amount\": \"137.10\"}, {\"sr\": \"2\", \"product\": \"Ondansetron Injection 2ml\", \"batch\": \"IGP61C57\", \"expiry\": \"05/29\", \"qty\": \"50\", \"rate\": \"158.17\", \"amount\": \"7908.50\"}, {\"sr\": \"3\", \"product\": \"Sildenafil citrate oral jelly 5 gm (King of jelly)\", \"batch\": \"25005\", \"expiry\": \"01/28\", \"qty\": \"25\", \"rate\": \"239.80\", \"amount\": \"5995.00\"}, {\"sr\": \"4\", \"product\": \"Nurokind-LC Tab\", \"batch\": \"YZR83B11\", \"expiry\": \"08/29\", \"qty\": \"12\", \"rate\": \"260.25\", \"amount\": \"3123.00\"}, {\"sr\": \"5\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"2783F\", \"expiry\": \"12/27\", \"qty\": \"25\", \"rate\": \"316.10\", \"amount\": \"7902.50\"}, {\"sr\": \"6\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"HYY72385\", \"expiry\": \"11/29\", \"qty\": \"5\", \"rate\": \"345.63\", \"amount\": \"1728.15\"}], \"total\": \"26794.25\"}",
+   "seconds": 23.9,
+   "tokens_in": 1363,
+   "tokens_out": 413,
+   "size": [
+    1080,
+    608
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

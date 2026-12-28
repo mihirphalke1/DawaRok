@@ -1,0 +1,25 @@
+{
+ "page": "test_021.jpg",
+ "sha": "005d31f9c9ce26955a3752ef2bc7ead6f55c4b65a89693e1ade82cc8b13b1273",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 54.71,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"SPECIMEN MEDICAL STORES\",\n  \"bill_no\": \"E811/021\",\n  \"bill_date\": \"13/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Rosuvastatin Tablets 10mg\",\n      \"batch\": \"ABC\",\n      \"expiry\": \"12/2027\",\n      \"qty\": \"5\",\n      \"rate\": \"137.05\",\n      \"amount\": \"685.25\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Liv 52 Tab\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"09/2027\",\n      \"qty\": \"30\",\n      \"rate\": \"377.76\",\n      \"amount\": \"11332.80\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Glycomet GP 1 Tab\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"07/2027\",\n      \"qty\": \"5\",\n      \"rate\": \"165.14\",\n      \"amount\": \"825.70\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Amlodipine Tablets 5mg\",\n      \"batch\": \"ABC\",\n      \"expiry\": \"12/2028\",\n      \"qty\": \"20\",\n      \"rate\": \"128.69\",\n      \"amount\": \"2573.80\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Glipiride Tablets I.P. 2 MG.\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"02/2027\",\n      \"qty\": \"50\",\n      \"rate\": \"186.33\",\n      \"amount\": \"9316.50\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Zincovit Tab\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"03/2029\",\n      \"qty\": \"10\",\n      \"rate\": \"47.38\",\n      \"amount\": \"473.80\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Glycomet GP 1 Tab\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"07/2029\",\n      \"qty\": \"25\",\n      \"rate\": \"35.63\",\n      \"amount\": \"890.75\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Dolo 650 Tab\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"03/2029\",\n      \"qty\": \"30\",\n      \"rate\": \"313.45\",\n      \"amount\": \"9403.50\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Ceftriaxone Injection 1g\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"06/2028\",\n      \"qty\": \"25\",\n      \"rate\": \"104.04\",\n      \"amount\": \"2601.00\"\n    }\n  ],\n  \"total\": \"38103.10\"\n}\n```",
+   "seconds": 54.68,
+   "tokens_in": 2123,
+   "tokens_out": 679,
+   "size": [
+    1240,
+    823
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

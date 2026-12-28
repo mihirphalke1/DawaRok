@@ -1,0 +1,25 @@
+{
+ "page": "test_016.jpg",
+ "sha": "4bfc1fb7779304f4393923a5a9014768d70291d9c86d21860d9b2c19dc146d78",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 64.73,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"DUMMY SURGICAL AND PHARMA\",\n  \"bill_no\": \"E517/016\",\n  \"bill_date\": \"17/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Insulin Glargine 100IU\",\n      \"batch\": \"172768\",\n      \"expiry\": \"02/29\",\n      \"qty\": \"30\",\n      \"rate\": \"218.68\",\n      \"amount\": \"5205.30\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Combiflam Tab\",\n      \"batch\": \"A66T727\",\n      \"expiry\": \"12/27\",\n      \"qty\": \"10\",\n      \"rate\": \"142.48\",\n      \"amount\": \"980.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Telmisartan Tablets 40mg\",\n      \"batch\": \"T98195\",\n      \"expiry\": \"03/27\",\n      \"qty\": \"12\",\n      \"rate\": \"256.49\",\n      \"amount\": \"3084.83\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Montelukast Tablets 10mg\",\n      \"batch\": \"V42U875\",\n      \"expiry\": \"01/27\",\n      \"qty\": \"30\",\n      \"rate\": \"494.26\",\n      \"amount\": \"10842.90\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Azithromycin Tablets 500mg\",\n      \"batch\": \"M701361\",\n      \"expiry\": \"07/29\",\n      \"qty\": \"20\",\n      \"rate\": \"213.35\",\n      \"amount\": \"4266.70\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Ecosprin 75 Tab\",\n      \"batch\": \"HU-72791\",\n      \"expiry\": \"01/28\",\n      \"qty\": \"12\",\n      \"rate\": \"159.58\",\n      \"amount\": \"1907.06\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Levocetirizine Tablets IP\",\n      \"batch\": \"PGT252392G\",\n      \"expiry\": \"08/27\",\n      \"qty\": \"30\",\n      \"rate\": \"358.16\",\n      \"amount\": \"10749.60\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Combiflam Tab\",\n      \"batch\": \"KH-47410\",\n      \"expiry\": \"07/28\",\n      \"qty\": \"50\",\n      \"rate\": \"425.35\",\n      \"amount\": \"21267.50\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Azithromycin Tablets 500mg\",\n      \"batch\": \"HHD57X69\",\n      \"expiry\": \"08/27\",\n      \"qty\": \"50\",\n      \"rate\": \"283.46\",\n      \"amount\": \"14173.68\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Etoricoxib Tablets IP\",\n      \"batch\": \"CPT250212\",\n      \"expiry\": \"01/27\",\n      \"qty\": \"20\",\n      \"rate\": \"376.49\",\n      \"amount\": \"7509.80\"\n    },\n    {\n      \"sr\": \"11\",\n      \"product\": \"Phenytoin Sodium Tablets IP 100 mg\",\n      \"batch\": \"T01268980\",\n      \"expiry\": \"12/27\",\n      \"qty\": \"12\",\n      \"rate\": \"422.94\",\n      \"amount\": \"5069.28\"\n    }\n  ],\n  \"total\": \"66525.36\"\n}\n```",
+   "seconds": 64.73,
+   "tokens_in": 1793,
+   "tokens_out": 833,
+   "size": [
+    1000,
+    734
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

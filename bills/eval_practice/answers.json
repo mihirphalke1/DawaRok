@@ -1,0 +1,841 @@
+{
+ "practice_001.jpg": {
+  "layout": 0,
+  "level": "fair",
+  "distributor": "TRIAL DRUG HOUSE",
+  "bill_no": "P360/001",
+  "bill_date": "01/12/2026",
+  "total": "32132.55",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Doxycycline Capsules 100mg",
+    "batch": "QVH22Y35",
+    "expiry": "05/29",
+    "qty": "12",
+    "rate": "160.42",
+    "amount": "1925.04",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Salbutamol Inhaler 100mcg",
+    "batch": "DS-00456",
+    "expiry": "06/28",
+    "qty": "30",
+    "rate": "229.78",
+    "amount": "6893.40",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Bromhexine Hydrochloride Syrup-4mg/5ml",
+    "batch": "BHS24002",
+    "expiry": "02/27",
+    "qty": "25",
+    "rate": "244.59",
+    "amount": "6114.75",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Salbutamol Inhaler 100mcg",
+    "batch": "751743",
+    "expiry": "11/27",
+    "qty": "20",
+    "rate": "37.08",
+    "amount": "741.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Levothyroxine Tablets 50mcg",
+    "batch": "CX-71532",
+    "expiry": "05/27",
+    "qty": "12",
+    "rate": "22.33",
+    "amount": "267.96",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Dettol Antiseptic 250ml",
+    "batch": "T19785",
+    "expiry": "09/28",
+    "qty": "10",
+    "rate": "368.12",
+    "amount": "3681.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Cetirizine Tablets 10mg",
+    "batch": "KI-24923",
+    "expiry": "12/28",
+    "qty": "10",
+    "rate": "108.66",
+    "amount": "1086.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Domperidone Tablets 10mg",
+    "batch": "801594",
+    "expiry": "04/27",
+    "qty": "5",
+    "rate": "81.52",
+    "amount": "407.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Betadine Ointment 20g",
+    "batch": "Q69981",
+    "expiry": "10/27",
+    "qty": "30",
+    "rate": "324.55",
+    "amount": "9736.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Shelcal 500 Tab",
+    "batch": "VH2285",
+    "expiry": "08/29",
+    "qty": "10",
+    "rate": "127.79",
+    "amount": "1277.90",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "practice_002.jpg": {
+  "layout": 1,
+  "level": "fair",
+  "distributor": "SAMPLE MEDICOS",
+  "bill_no": "P869/002",
+  "bill_date": "05/10/2026",
+  "total": "48476.13",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Doxycycline Capsules 100mg",
+    "batch": "SN7236",
+    "expiry": "01/2029",
+    "qty": "20",
+    "rate": "242.34",
+    "amount": "4362.12",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Dettol Antiseptic 250ml",
+    "batch": "ZBE25837",
+    "expiry": "09/2027",
+    "qty": "30",
+    "rate": "18.82",
+    "amount": "564.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Sodium Valporate IP Powder",
+    "batch": "SV020125",
+    "expiry": "12/2029",
+    "qty": "50",
+    "rate": "158.46",
+    "amount": "7923.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Omeprazole Capsules IP",
+    "batch": "B251266",
+    "expiry": "07/2027",
+    "qty": "30",
+    "rate": "219.07",
+    "amount": "5914.89",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 5,
+    "product": "Clopidogrel Tablets 75mg",
+    "batch": "YIQ69M41",
+    "expiry": "01/2028",
+    "qty": "50",
+    "rate": "362.99",
+    "amount": "18149.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Ibuprofen Tablets 400mg",
+    "batch": "9739K",
+    "expiry": "01/2028",
+    "qty": "30",
+    "rate": "35.90",
+    "amount": "1077.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Metformin Tablets 500mg",
+    "batch": "CIS77G99",
+    "expiry": "04/2028",
+    "qty": "25",
+    "rate": "222.38",
+    "amount": "5559.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Doxycycline Capsules 100mg",
+    "batch": "5099F",
+    "expiry": "01/2028",
+    "qty": "12",
+    "rate": "22.64",
+    "amount": "271.68",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Calpol 650 Tab",
+    "batch": "K09546",
+    "expiry": "03/2028",
+    "qty": "12",
+    "rate": "387.82",
+    "amount": "4653.84",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "practice_003.jpg": {
+  "layout": 0,
+  "level": "poor",
+  "distributor": "SAMPLE MEDICOS",
+  "bill_no": "P419/003",
+  "bill_date": "06/10/2026",
+  "total": "26794.25",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Betadine Ointment 20g",
+    "batch": "VK-02363",
+    "expiry": "02/28",
+    "qty": "5",
+    "rate": "27.42",
+    "amount": "137.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Ondansetron Injection 2ml",
+    "batch": "IGP61C57",
+    "expiry": "05/29",
+    "qty": "50",
+    "rate": "158.17",
+    "amount": "7908.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Sildenafil citrate oral jelly 5 gm (King of jelly)",
+    "batch": "25005",
+    "expiry": "01/28",
+    "qty": "25",
+    "rate": "239.80",
+    "amount": "5995.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Nurokind-LC Tab",
+    "batch": "YZR83B11",
+    "expiry": "08/29",
+    "qty": "12",
+    "rate": "260.25",
+    "amount": "3123.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Cetirizine Tablets 10mg",
+    "batch": "2783F",
+    "expiry": "12/27",
+    "qty": "25",
+    "rate": "316.10",
+    "amount": "7902.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Betadine Ointment 20g",
+    "batch": "HYY72385",
+    "expiry": "11/29",
+    "qty": "5",
+    "rate": "345.63",
+    "amount": "1728.15",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "practice_004.jpg": {
+  "layout": 1,
+  "level": "poor",
+  "distributor": "SAMPLE MEDICOS",
+  "bill_no": "P924/004",
+  "bill_date": "14/12/2026",
+  "total": "18861.65",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Shelcal 500 Tab",
+    "batch": "1862K",
+    "expiry": "08/2028",
+    "qty": "20",
+    "rate": "130.86",
+    "amount": "2617.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Doxycycline Capsules 100mg",
+    "batch": "I00J772",
+    "expiry": "06/2028",
+    "qty": "10",
+    "rate": "64.04",
+    "amount": "640.40",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Diclofenac Sodium Tablets IP 50mg",
+    "batch": "SP250934",
+    "expiry": "08/2027",
+    "qty": "100",
+    "rate": "100.40",
+    "amount": "10040.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Calpol 650 Tab",
+    "batch": "DHF23101",
+    "expiry": "08/2027",
+    "qty": "20",
+    "rate": "120.99",
+    "amount": "2177.82",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Cetirizine Tablets 10mg",
+    "batch": "VZ-22276",
+    "expiry": "10/2027",
+    "qty": "25",
+    "rate": "39.02",
+    "amount": "926.73",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Folic Acid Tablets 5mg",
+    "batch": "LT7877",
+    "expiry": "11/2029",
+    "qty": "25",
+    "rate": "98.38",
+    "amount": "2459.50",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "practice_005.jpg": {
+  "layout": 0,
+  "level": "bad",
+  "distributor": "TRIAL DRUG HOUSE",
+  "bill_no": "P412/005",
+  "bill_date": "26/12/2026",
+  "total": "71435.79",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Losartan Tablets 50mg",
+    "batch": "G37J836",
+    "expiry": "09/27",
+    "qty": "100",
+    "rate": "294.52",
+    "amount": "29452.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Losartan Tablets 50mg",
+    "batch": "MW-95049",
+    "expiry": "05/28",
+    "qty": "10",
+    "rate": "271.11",
+    "amount": "2711.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Doxycycline Capsules 100mg",
+    "batch": "BGL07376",
+    "expiry": "05/27",
+    "qty": "10",
+    "rate": "305.06",
+    "amount": "3050.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Nurokind-LC Tab",
+    "batch": "Q11B230",
+    "expiry": "08/27",
+    "qty": "25",
+    "rate": "372.98",
+    "amount": "9324.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Betadine Ointment 20g",
+    "batch": "AER38Z87",
+    "expiry": "03/28",
+    "qty": "12",
+    "rate": "26.91",
+    "amount": "322.92",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Losartan Tablets 50mg",
+    "batch": "9801R",
+    "expiry": "05/27",
+    "qty": "25",
+    "rate": "148.37",
+    "amount": "3709.25",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Betadine Ointment 20g",
+    "batch": "KD-36006",
+    "expiry": "09/29",
+    "qty": "50",
+    "rate": "346.11",
+    "amount": "17305.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Dettol Antiseptic 250ml",
+    "batch": "U34410",
+    "expiry": "06/27",
+    "qty": "12",
+    "rate": "162.66",
+    "amount": "1951.92",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Glycerin IP",
+    "batch": "3FRG240054",
+    "expiry": "10/29",
+    "qty": "50",
+    "rate": "61.40",
+    "amount": "3070.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 10,
+    "product": "Pantoprazole Gastro-Resistant Tablets IP",
+    "batch": "DT2601014C",
+    "expiry": "12/27",
+    "qty": "20",
+    "rate": "26.90",
+    "amount": "538.00",
+    "failed": true,
+    "kind": "failed"
+   }
+  ]
+ },
+ "practice_006.jpg": {
+  "layout": 1,
+  "level": "bad",
+  "distributor": "SAMPLE MEDICOS",
+  "bill_no": "P889/006",
+  "bill_date": "18/12/2026",
+  "total": "50948.67",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Ibuprofen Tablets 400mg",
+    "batch": "573421",
+    "expiry": "11/2027",
+    "qty": "25",
+    "rate": "18.96",
+    "amount": "474.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Nurokind-LC Tab",
+    "batch": "234678",
+    "expiry": "07/2029",
+    "qty": "10",
+    "rate": "40.73",
+    "amount": "407.30",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Shelcal 500 Tab",
+    "batch": "DMP68N61",
+    "expiry": "05/2027",
+    "qty": "12",
+    "rate": "378.06",
+    "amount": "4536.72",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Doxycycline Capsules 100mg",
+    "batch": "LV7361",
+    "expiry": "06/2028",
+    "qty": "12",
+    "rate": "20.80",
+    "amount": "249.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Aceclofenac and Paracetamol",
+    "batch": "T251109",
+    "expiry": "10/2027",
+    "qty": "30",
+    "rate": "231.22",
+    "amount": "6936.60",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 6,
+    "product": "Lamotrigine Dispersible Tablets IP 25 mg",
+    "batch": "L160006",
+    "expiry": "07/2027",
+    "qty": "25",
+    "rate": "113.72",
+    "amount": "2700.85",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 7,
+    "product": "Metformin Tablets 500mg",
+    "batch": "G04Y158",
+    "expiry": "05/2027",
+    "qty": "25",
+    "rate": "341.51",
+    "amount": "8537.75",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Cetirizine Tablets 10mg",
+    "batch": "P82M382",
+    "expiry": "02/2027",
+    "qty": "50",
+    "rate": "50.48",
+    "amount": "2271.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Cetirizine Tablets 10mg",
+    "batch": "HA2915",
+    "expiry": "07/2028",
+    "qty": "50",
+    "rate": "324.58",
+    "amount": "15417.55",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Nurokind-LC Tab",
+    "batch": "BO-05747",
+    "expiry": "08/2027",
+    "qty": "50",
+    "rate": "209.26",
+    "amount": "9416.70",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "practice_007.jpg": {
+  "layout": 0,
+  "level": "fair",
+  "distributor": "TRIAL DRUG HOUSE",
+  "bill_no": "P231/007",
+  "bill_date": "14/11/2026",
+  "total": "77891.91",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Ondansetron Injection 2ml",
+    "batch": "LM-26813",
+    "expiry": "05/29",
+    "qty": "25",
+    "rate": "375.33",
+    "amount": "9383.25",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Nurokind-LC Tab",
+    "batch": "E55A357",
+    "expiry": "01/28",
+    "qty": "30",
+    "rate": "44.39",
+    "amount": "1331.70",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Metformin Tablets 500mg",
+    "batch": "JHS79594",
+    "expiry": "05/27",
+    "qty": "50",
+    "rate": "339.29",
+    "amount": "16964.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Ramipril Tablets IP 5mg",
+    "batch": "R25183701K",
+    "expiry": "10/27",
+    "qty": "20",
+    "rate": "311.16",
+    "amount": "6223.20",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 5,
+    "product": "Shelcal 500 Tab",
+    "batch": "QH-93502",
+    "expiry": "03/28",
+    "qty": "12",
+    "rate": "253.33",
+    "amount": "3039.96",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Ondansetron Injection 2ml",
+    "batch": "C57H914",
+    "expiry": "01/27",
+    "qty": "100",
+    "rate": "145.72",
+    "amount": "14572.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Betadine Ointment 20g",
+    "batch": "GYT40070",
+    "expiry": "09/29",
+    "qty": "10",
+    "rate": "339.33",
+    "amount": "3393.30",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Clopidogrel Tablets 75mg",
+    "batch": "QVH74G97",
+    "expiry": "04/29",
+    "qty": "100",
+    "rate": "217.62",
+    "amount": "21762.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Shelcal 500 Tab",
+    "batch": "N45T936",
+    "expiry": "07/27",
+    "qty": "10",
+    "rate": "122.20",
+    "amount": "1222.00",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "practice_008.jpg": {
+  "layout": 1,
+  "level": "fair",
+  "distributor": "TRIAL DRUG HOUSE",
+  "bill_no": "P366/008",
+  "bill_date": "14/10/2026",
+  "total": "21237.95",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Ciprofloxacin Tablets I.P. 500 mg",
+    "batch": "GT50135",
+    "expiry": "04/2028",
+    "qty": "12",
+    "rate": "342.04",
+    "amount": "4104.48",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 2,
+    "product": "Nicoz-5 Nicorandil Tablets IP 5 mg",
+    "batch": "NBT251046",
+    "expiry": "09/2027",
+    "qty": "5",
+    "rate": "236.35",
+    "amount": "1122.66",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 3,
+    "product": "Hydroxyzine HCl IP /BP",
+    "batch": "225004009",
+    "expiry": "07/2027",
+    "qty": "12",
+    "rate": "335.27",
+    "amount": "3822.08",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Levothyroxine Tablets 50mcg",
+    "batch": "C64I071",
+    "expiry": "06/2027",
+    "qty": "12",
+    "rate": "219.28",
+    "amount": "2631.36",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Salbutamol Inhaler 100mcg",
+    "batch": "HA-80576",
+    "expiry": "08/2029",
+    "qty": "25",
+    "rate": "267.53",
+    "amount": "6688.25",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Dettol Antiseptic 250ml",
+    "batch": "RD7357",
+    "expiry": "09/2029",
+    "qty": "12",
+    "rate": "55.08",
+    "amount": "627.91",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Metformin Tablets 500mg",
+    "batch": "808723",
+    "expiry": "06/2027",
+    "qty": "30",
+    "rate": "48.62",
+    "amount": "1458.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Shelcal 500 Tab",
+    "batch": "TDM35967",
+    "expiry": "10/2027",
+    "qty": "12",
+    "rate": "39.34",
+    "amount": "448.48",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Salbutamol Inhaler 100mcg",
+    "batch": "M96X339",
+    "expiry": "01/2029",
+    "qty": "25",
+    "rate": "14.85",
+    "amount": "334.13",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ }
+}

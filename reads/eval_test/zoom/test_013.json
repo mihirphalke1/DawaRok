@@ -1,0 +1,35 @@
+{
+ "page": "test_013.jpg",
+ "sha": "c09adfee8475cc59a7d2d9ba50d06d8726bb59bfc8001bc48d3d15a853e5b4b7",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 32.83,
+ "parts": [
+  {
+   "raw": "```json\n[\n  {\n    \"sr\": \"1\",\n    \"product\": \"Cefoxime Dispersible Tablets IP\",\n    \"batch\": \"PYITL003\",\n    \"expiry\": \"04/27\"\n  },\n  {\n    \"sr\": \"2\",\n    \"product\": \"Promethazine Injection IP\",\n    \"batch\": \"HL1511G\",\n    \"expiry\": \"06/27\"\n  },\n  {\n    \"sr\": \"3\",\n    \"product\": \"Amlodipine Tablets 5mg\",\n    \"batch\": \"256874\",\n    \"expiry\": \"05/29\"\n  },\n  {\n    \"sr\": \"4\",\n    \"product\": \"Nifedipine Sustained Release Tablets IP 10 mg\",\n    \"batch\": \"T258809\",\n    \"expiry\": \"07/27\"\n  },\n  {\n    \"sr\": \"5\",\n    \"product\": \"Omeprazole Capsules 20mg\",\n    \"batch\": \"ODD68M55\",\n    \"expiry\": \"01/27\"\n  }\n]\n```",
+   "seconds": 17.62,
+   "tokens_in": 1309,
+   "tokens_out": 231,
+   "size": [
+    1800,
+    240
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Alorvasatin Tablets 10mg\", \"batch\": \"QT-69577\", \"expiry\": \"03/27\"}, {\"sr\": \"7\", \"product\": \"Furosemide Tablets 40mg\", \"batch\": \"708643\", \"expiry\": \"05/29\"}, {\"sr\": \"8\", \"product\": \"Beconules Capsules\", \"batch\": \"3682V\", \"expiry\": \"12/29\"}, {\"sr\": \"9\", \"product\": \"Diclofenac Injection 3ml\", \"batch\": \"058621\", \"expiry\": \"05/28\"}, {\"sr\": \"10\", \"product\": \"Glycomet GP 1 Tab\", \"batch\": \"5158B\", \"expiry\": \"02/28\"}]",
+   "seconds": 13.57,
+   "tokens_in": 1309,
+   "tokens_out": 174,
+   "size": [
+    1800,
+    240
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

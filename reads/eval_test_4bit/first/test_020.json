@@ -1,0 +1,25 @@
+{
+ "page": "test_020.jpg",
+ "sha": "9a1c51356ce84ba922b53703d333f5c51d8f72fdb6b4bf96c432e3deb274f473",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 31.26,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"FICTION MEDICARE DISTRIBUTORS\", \"bill_no\": \"E397/020\", \"bill_date\": \"18/12/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Hydroxyzine Tablets 25mg\", \"batch\": \"FH-73334\", \"expiry\": \"May-29\", \"qty\": \"30+2\", \"rate\": \"271.32\", \"amount\": \"8139.60\"}, {\"sr\": \"2\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"FTH67122\", \"expiry\": \"Aug-27\", \"qty\": \"50+2\", \"rate\": \"174.88\", \"amount\": \"8744.00\"}, {\"sr\": \"3\", \"product\": \"Telmisartan Tablets 40mg\", \"batch\": \"ZMU16629\", \"expiry\": \"Jul-28\", \"qty\": \"50\", \"rate\": \"258.46\", \"amount\": \"12923.00\"}, {\"sr\": \"4\", \"product\": \"Telmisartan Tablets 40mg\", \"batch\": \"YBE81R85\", \"expiry\": \"Jul-28\", \"qty\": \"20\", \"rate\": \"233.72\", \"amount\": \"4674.40\"}, {\"sr\": \"5\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"9064D\", \"expiry\": \"Sep-28\", \"qty\": \"10+2\", \"rate\": \"113.91\", \"amount\": \"1139.10\"}, {\"sr\": \"6\", \"product\": \"Urja Urbpro Capsule\", \"batch\": \"URJA702\", \"expiry\": \"Apr-29\", \"qty\": \"100+1\", \"rate\": \"151.45\", \"amount\": \"15145.00\"}, {\"sr\": \"7\", \"product\": \"Furosemide Tablets 40mg\", \"batch\": \"5388W\", \"expiry\": \"Apr-28\", \"qty\": \"5\", \"rate\": \"270.86\", \"amount\": \"1354.30\"}], \"total\": \"52119.40\"}",
+   "seconds": 31.26,
+   "tokens_in": 2123,
+   "tokens_out": 478,
+   "size": [
+    1240,
+    747
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

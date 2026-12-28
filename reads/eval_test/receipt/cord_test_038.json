@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_038.jpg",
+ "sha": "b7afc72ae79e1c0b23b46c83ae89031bb08ce5aec5e532e7a6f74b9511dc7fda",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 22.02,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"XLB Org Pork 10x\", \"count\": \"1\", \"price\": \"78,000\"}, {\"name\": \"Sicito Babi\", \"count\": \"1\", \"price\": \"65,000\"}, {\"name\": \"Hotplate Tahu\", \"count\": \"1\", \"price\": \"58,000\"}, {\"name\": \"DF Fish Fillet Garlic\", \"count\": \"1\", \"price\": \"108,000\"}, {\"name\": \"LM Pork Belly\", \"count\": \"1\", \"price\": \"88,000\"}, {\"name\": \"Siew Mai\", \"count\": \"1\", \"price\": \"38,800\"}, {\"name\": \"Kwan Yin Cup\", \"count\": \"5\", \"price\": \"50,000\"}, {\"name\": \"Herbal Jelly\", \"count\": \"1\", \"price\": \"38,000\"}, {\"name\": \"Onde-Onde\", \"count\": \"1\", \"price\": \"38,000\"}], \"total\": \"664,329\"}",
+   "seconds": 21.84,
+   "tokens_in": 2929,
+   "tokens_out": 222,
+   "size": [
+    1012,
+    1800
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

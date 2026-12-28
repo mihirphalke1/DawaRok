@@ -1,0 +1,25 @@
+{
+ "page": "test_010.jpg",
+ "sha": "430f88be56ba153ef58ec3bfed742931182f700fdf7c127d4b0a117b5c03f812",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 54.02,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"EXAMPLE PHARMA AGENCIES\",\n  \"bill_no\": \"E549/010\",\n  \"bill_date\": \"16/11/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Tamoxifen Citrate Tablets IP 20mg\",\n      \"batch\": \"ST26210\",\n      \"expiry\": \"04/28\",\n      \"qty\": \"30\",\n      \"rate\": \"25.49\",\n      \"amount\": \"764.70\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Azithromycin Tablets 500mg\",\n      \"batch\": \"A69019\",\n      \"expiry\": \"03/28\",\n      \"qty\": \"25\",\n      \"rate\": \"272.84\",\n      \"amount\": \"6138.90\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Volini Gel 30g\",\n      \"batch\": \"G70812\",\n      \"expiry\": \"06/28\",\n      \"qty\": \"12\",\n      \"rate\": \"151.33\",\n      \"amount\": \"1634.36\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Methyl Prednisolone Tablets IP 4mg\",\n      \"batch\": \"B2508249B\",\n      \"expiry\": \"07/27\",\n      \"qty\": \"10\",\n      \"rate\": \"176.34\",\n      \"amount\": \"1587.06\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Glimepiride Tablets 2mg\",\n      \"batch\": \"BU3221\",\n      \"expiry\": \"10/27\",\n      \"qty\": \"25\",\n      \"rate\": \"341.19\",\n      \"amount\": \"8103.26\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Atorvastatin Tablets 10mg\",\n      \"batch\": \"CO6260\",\n      \"expiry\": \"04/27\",\n      \"qty\": \"50\",\n      \"rate\": \"216.11\",\n      \"amount\": \"10805.50\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Volini Gel 30g\",\n      \"batch\": \"K15846\",\n      \"expiry\": \"08/28\",\n      \"qty\": \"12\",\n      \"rate\": \"345.98\",\n      \"amount\": \"3736.58\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Metronidazole Tablets 400mg\",\n      \"batch\": \"755984\",\n      \"expiry\": \"04/27\",\n      \"qty\": \"25\",\n      \"rate\": \"254.67\",\n      \"amount\": \"6366.75\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Atorvastatin Tablets 10mg\",\n      \"batch\": \"216269\",\n      \"expiry\": \"01/28\",\n      \"qty\": \"50\",\n      \"rate\": \"172.82\",\n      \"amount\": \"7776.90\"\n    }\n  ],\n  \"total\": \"49259.71\"\n}\n```",
+   "seconds": 54.0,
+   "tokens_in": 1793,
+   "tokens_out": 695,
+   "size": [
+    1080,
+    744
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

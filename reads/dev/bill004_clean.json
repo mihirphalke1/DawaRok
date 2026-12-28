@@ -1,0 +1,133 @@
+{
+ "page": "bill004_clean.png",
+ "sig": "39d333d9535e1c0e",
+ "seconds": 138.01,
+ "complete": true,
+ "rows": [
+  {
+   "sr": 1,
+   "product": "Azithromycin Tablets 500mg",
+   "batch": "XMB62991",
+   "expiry": "Nov-29",
+   "qty": 10,
+   "rate": 89.0,
+   "amount": 890.0
+  },
+  {
+   "sr": 2,
+   "product": "ORS Powder 21g",
+   "batch": "X99394",
+   "expiry": "Aug-29",
+   "qty": 20,
+   "rate": 29.69,
+   "amount": 593.8
+  },
+  {
+   "sr": 3,
+   "product": "Cefpodoxime & Potassium Clavulanate tablets",
+   "batch": "VT260343",
+   "expiry": "Oct-27",
+   "qty": 100,
+   "rate": 82.3,
+   "amount": 8230.0
+  },
+  {
+   "sr": 4,
+   "product": "Ibuprofen Tablets 400mg",
+   "batch": "FES9550",
+   "expiry": "Apr-29",
+   "qty": 30,
+   "rate": 45.6,
+   "amount": 1368.0
+  },
+  {
+   "sr": 5,
+   "product": "Salbutamol Sulphate Tablets IP 4mg",
+   "batch": "SST25006",
+   "expiry": "Aug-27",
+   "qty": 20,
+   "rate": 106.71,
+   "amount": 2134.2
+  },
+  {
+   "sr": 6,
+   "product": "Omeprazole Capsules 20mg",
+   "batch": "NF488134",
+   "expiry": "Apr-27",
+   "qty": 100,
+   "rate": 167.97,
+   "amount": 16797.0
+  },
+  {
+   "sr": 7,
+   "product": "Losartan Tablets 50mg",
+   "batch": "UW1759",
+   "expiry": "Nov-29",
+   "qty": 20,
+   "rate": 21.68,
+   "amount": 433.6
+  },
+  {
+   "sr": 8,
+   "product": "Paracetamol Syrup 60ml",
+   "batch": "UKR317353",
+   "expiry": "Nov-29",
+   "qty": 100,
+   "rate": 97.6,
+   "amount": 9760.0
+  },
+  {
+   "sr": 9,
+   "product": "Domperidone Tablets 10mg",
+   "batch": "HN67771",
+   "expiry": "Oct-28",
+   "qty": 100,
+   "rate": 82.43,
+   "amount": 8243.0
+  },
+  {
+   "sr": 10,
+   "product": "Folic Acid Tablets 5mg",
+   "batch": "XGD615659",
+   "expiry": "Oct-28",
+   "qty": 100,
+   "rate": 185.36,
+   "amount": 18536.0
+  },
+  {
+   "sr": 11,
+   "product": "Folic Acid Tablets 5mg",
+   "batch": "BXE207173",
+   "expiry": "Mar-28",
+   "qty": 10,
+   "rate": 156.39,
+   "amount": 1563.9
+  },
+  {
+   "sr": 12,
+   "product": "Pantoprazole Tablets 40mg",
+   "batch": "G74634",
+   "expiry": "Aug-28",
+   "qty": 20,
+   "rate": 93.01,
+   "amount": 1860.2
+  },
+  {
+   "sr": 13,
+   "product": "Cetirizine Tablets 10mg",
+   "batch": "MS00417",
+   "expiry": "Dec-27",
+   "qty": 10,
+   "rate": 81.15,
+   "amount": 811.5
+  }
+ ],
+ "total": "71221.20",
+ "raw": "```json\n{\n  \"rows\": [\n    {\n      \"sr\": 1,\n      \"product\": \"Azithromycin Tablets 500mg\",\n      \"batch\": \"XMB62991\",\n      \"expiry\": \"Nov-29\",\n      \"qty\": 10,\n      \"rate\": 89.00,\n      \"amount\": 890.00\n    },\n    {\n      \"sr\": 2,\n      \"product\": \"ORS Powder 21g\",\n      \"batch\": \"X99394\",\n      \"expiry\": \"Aug-29\",\n      \"qty\": 20,\n      \"rate\": 29.69,\n      \"amount\": 593.80\n    },\n    {\n      \"sr\": 3,\n      \"product\": \"Cefpodoxime & Potassium Clavulanate tablets\",\n      \"batch\": \"VT260343\",\n      \"expiry\": \"Oct-27\",\n      \"qty\": 100,\n      \"rate\": 82.30,\n      \"amount\": 8230.00\n    },\n    {\n      \"sr\": 4,\n      \"product\": \"Ibuprofen Tablets 400mg\",\n      \"batch\": \"FES9550\",\n      \"expiry\": \"Apr-29\",\n      \"qty\": 30,\n      \"rate\": 45.60,\n      \"amount\": 1368.00\n    },\n    {\n      \"sr\": 5,\n      \"product\": \"Salbutamol Sulphate Tablets IP 4mg\",\n      \"batch\": \"SST25006\",\n      \"expiry\": \"Aug-27\",\n      \"qty\": 20,\n      \"rate\": 106.71,\n      \"amount\": 2134.20\n    },\n    {\n      \"sr\": 6,\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"NF488134\",\n      \"expiry\": \"Apr-27\",\n      \"qty\": 100,\n      \"rate\": 167.97,\n      \"amount\": 16797.00\n    },\n    {\n      \"sr\": 7,\n      \"product\": \"Losartan Tablets 50mg\",\n      \"batch\": \"UW1759\",\n      \"expiry\": \"Nov-29\",\n      \"qty\": 20,\n      \"rate\": 21.68,\n      \"amount\": 433.60\n    },\n    {\n      \"sr\": 8,\n      \"product\": \"Paracetamol Syrup 60ml\",\n      \"batch\": \"UKR317353\",\n      \"expiry\": \"Nov-29\",\n      \"qty\": 100,\n      \"rate\": 97.60,\n      \"amount\": 9760.00\n    },\n    {\n      \"sr\": 9,\n      \"product\": \"Domperidone Tablets 10mg\",\n      \"batch\": \"HN67771\",\n      \"expiry\": \"Oct-28\",\n      \"qty\": 100,\n      \"rate\": 82.43,\n      \"amount\": 8243.00\n    },\n    {\n      \"sr\": 10,\n      \"product\": \"Folic Acid Tablets 5mg\",\n      \"batch\": \"XGD615659\",\n      \"expiry\": \"Oct-28\",\n      \"qty\": 100,\n      \"rate\": 185.36,\n      \"amount\": 18536.00\n    },\n    {\n      \"sr\": 11,\n      \"product\": \"Folic Acid Tablets 5mg\",\n      \"batch\": \"BXE207173\",\n      \"expiry\": \"Mar-28\",\n      \"qty\": 10,\n      \"rate\": 156.39,\n      \"amount\": 1563.90\n    },\n    {\n      \"sr\": 12,\n      \"product\": \"Pantoprazole Tablets 40mg\",\n      \"batch\": \"G74634\",\n      \"expiry\": \"Aug-28\",\n      \"qty\": 20,\n      \"rate\": 93.01,\n      \"amount\": 1860.20\n    },\n    {\n      \"sr\": 13,\n      \"product\": \"Cetirizine Tablets 10mg\",\n      \"batch\": \"MS00417\",\n      \"expiry\": \"Dec-27\",\n      \"qty\": 10,\n      \"rate\": 81.15,\n      \"amount\": 811.50\n    }\n  ],\n  \"total\": \"71221.20\"\n}\n```",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "bf16",
+ "gpu": "Tesla T4, Tesla T4",
+ "tokens_in": 2547,
+ "tokens_out": 931
+}

@@ -1,0 +1,25 @@
+{
+ "page": "practice_002.jpg",
+ "sha": "de389bf1fed90b3aba403a4bfb4d07d4ba70a293052edb05417ec63345f293ce",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 37.57,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"SAMPLE MEDICOS\", \"bill_no\": \"P869/002\", \"bill_date\": \"05/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"SN7236\", \"expiry\": \"01/2029\", \"qty\": \"20\", \"rate\": \"242.34\", \"amount\": \"4362.12\"}, {\"sr\": \"2\", \"product\": \"Dettol Antiseptic 250ml\", \"batch\": \"ZBE25837\", \"expiry\": \"09/2027\", \"qty\": \"30\", \"rate\": \"18.82\", \"amount\": \"564.60\"}, {\"sr\": \"3\", \"product\": \"Sodium Valporate IP Powder\", \"batch\": \"SV020125\", \"expiry\": \"12/2029\", \"qty\": \"50\", \"rate\": \"158.46\", \"amount\": \"7923.00\"}, {\"sr\": \"4\", \"product\": \"Omeprazole Capsules IP\", \"batch\": \"B251266\", \"expiry\": \"07/2027\", \"qty\": \"30\", \"rate\": \"219.07\", \"amount\": \"5914.89\"}, {\"sr\": \"5\", \"product\": \"Clopidogrel Tablets 75mg\", \"batch\": \"YIQ69M41\", \"expiry\": \"01/2028\", \"qty\": \"50\", \"rate\": \"362.99\", \"amount\": \"18149.50\"}, {\"sr\": \"6\", \"product\": \"Ibuprofen Tablets 400mg\", \"batch\": \"9739K\", \"expiry\": \"01/2028\", \"qty\": \"30\", \"rate\": \"35.90\", \"amount\": \"1077.00\"}, {\"sr\": \"7\", \"product\": \"Metformin Tablets 500mg\", \"batch\": \"CIS77G99\", \"expiry\": \"04/2028\", \"qty\": \"25\", \"rate\": \"222.38\", \"amount\": \"5559.50\"}, {\"sr\": \"8\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"5099F\", \"expiry\": \"01/2028\", \"qty\": \"12\", \"rate\": \"22.64\", \"amount\": \"271.68\"}, {\"sr\": \"9\", \"product\": \"Calpol 650 Tab\", \"batch\": \"K09546\", \"expiry\": \"03/2028\", \"qty\": \"12\", \"rate\": \"387.82\", \"amount\": \"4653.84\"}], \"total\": \"48476.13\"}",
+   "seconds": 37.57,
+   "tokens_in": 2123,
+   "tokens_out": 586,
+   "size": [
+    1240,
+    753
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

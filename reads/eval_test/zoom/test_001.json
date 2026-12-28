@@ -1,0 +1,35 @@
+{
+ "page": "test_001.jpg",
+ "sha": "3ab4a487a31835d9581fc469daf0f96a800968332b56cee7b1111ab71ab17283",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 27.61,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Liv 52 Tab\", \"batch\": \"9523T\", \"expiry\": \"11/28\"}, {\"sr\": \"2\", \"product\": \"Glimepiride Tablets 2mg\", \"batch\": \"WA-74054\", \"expiry\": \"03/29\"}, {\"sr\": \"3\", \"product\": \"Levocetirizine & Montelukast Tablets IP\", \"batch\": \"TGT25156\", \"expiry\": \"06/27\"}, {\"sr\": \"4\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"2326R\", \"expiry\": \"11/28\"}, {\"sr\": \"5\", \"product\": \"Vildaqloptin Tablets IP 50mg\", \"batch\": \"VL25028\", \"expiry\": \"05/27\"}]",
+   "seconds": 14.5,
+   "tokens_in": 1309,
+   "tokens_out": 185,
+   "size": [
+    1800,
+    232
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Atorvastatin Tablets 10mg\", \"batch\": \"XT-85933\", \"expiry\": \"04/29\"}, {\"sr\": \"7\", \"product\": \"Combiflam Tab\", \"batch\": \"X371139\", \"expiry\": \"06/29\"}, {\"sr\": \"8\", \"product\": \"Rosuvastatin Tablets 10mg\", \"batch\": \"QLE70W00\", \"expiry\": \"02/28\"}, {\"sr\": \"9\", \"product\": \"Insulin Glargine 100IU\", \"batch\": \"B02570\", \"expiry\": \"12/29\"}]",
+   "seconds": 11.44,
+   "tokens_in": 1309,
+   "tokens_out": 143,
+   "size": [
+    1800,
+    192
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

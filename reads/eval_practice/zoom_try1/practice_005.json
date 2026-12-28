@@ -1,0 +1,35 @@
+{
+ "page": "practice_005.jpg",
+ "sha": "6efe13e271b6115edec490f5c3ac2c33c414517974a85e970dab9b59b483f449",
+ "prompt": "9702d8121e3e31b9",
+ "pass": "zoom",
+ "seconds": 32.64,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"batch\": \"G373836\", \"expiry\": \"09/27\"}, {\"sr\": \"2\", \"batch\": \"MW-95049\", \"expiry\": \"05/28\"}, {\"sr\": \"3\", \"batch\": \"BGL07376\", \"expiry\": \"05/27\"}, {\"sr\": \"4\", \"batch\": \"Q11B230\", \"expiry\": \"08/27\"}, {\"sr\": \"5\", \"batch\": \"AER38287\", \"expiry\": \"03/28\"}, {\"sr\": \"6\", \"batch\": \"9801R\", \"expiry\": \"05/27\"}, {\"sr\": null, \"batch\": \"KD-38006\", \"expiry\": \"09/29\"}]",
+   "seconds": 16.16,
+   "tokens_in": 2666,
+   "tokens_out": 161,
+   "size": [
+    1800,
+    664
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"4\", \"batch\": \"30042019\", \"expiry\": \"Q11B230\"}, {\"sr\": \"5\", \"batch\": \"30049099\", \"expiry\": \"AER38287\"}, {\"sr\": \"6\", \"batch\": \"30042019\", \"expiry\": \"9801R\"}, {\"sr\": \"7\", \"batch\": \"30042019\", \"expiry\": \"KD-36006\"}, {\"sr\": \"8\", \"batch\": \"30049099\", \"expiry\": \"U34410\"}, {\"sr\": \"9\", \"batch\": \"30049099\", \"expiry\": \"3FRG240054\"}, {\"sr\": \"10\", \"batch\": \"30049099\", \"expiry\": \"DT2601014C\"}]",
+   "seconds": 16.42,
+   "tokens_in": 2666,
+   "tokens_out": 164,
+   "size": [
+    1800,
+    688
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

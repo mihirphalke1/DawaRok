@@ -1,0 +1,14 @@
+{
+ "page": "test_032.jpg",
+ "sha": "7f06e61f235e0ac2c357ec829cc97d89b5741338c5bd3fe2429b3b32e20c09cd",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 5.43,
+ "parts": [],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

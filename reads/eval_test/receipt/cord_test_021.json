@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_021.jpg",
+ "sha": "f4ec833b7b577f39211046770ae40e89f24c2486fe425898a06849384dea5c0f",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 10.35,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"NASI GOR SFD TLR\",\n      \"count\": \"1\",\n      \"price\": \"Rp35.000\"\n    },\n    {\n      \"name\": \"ES TEH TAWAR\",\n      \"count\": \"1\",\n      \"price\": \"Rp3.000\"\n    }\n  ],\n  \"total\": \"Rp38.000\"\n}\n```",
+   "seconds": 10.34,
+   "tokens_in": 2542,
+   "tokens_out": 92,
+   "size": [
+    960,
+    1280
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

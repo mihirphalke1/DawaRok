@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_012.jpg",
+ "sha": "b5f8a3a9a5431b8e38a8e5a16011d6a5a457f7ae4c4ef31da77e589c0b1ad882",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 6.66,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"BLUS WANITA\",\n      \"count\": \"1\",\n      \"price\": \"120,000\"\n    },\n    {\n      \"name\": \"SHOPPING BAG\",\n      \"count\": \"1\",\n      \"price\": \"0\"\n    }\n  ],\n  \"total\": \"120,000\"\n}\n```",
+   "seconds": 6.66,
+   "tokens_in": 1098,
+   "tokens_out": 81,
+   "size": [
+    576,
+    864
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

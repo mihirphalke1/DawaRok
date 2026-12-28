@@ -1,0 +1,25 @@
+{
+ "page": "cord_validation_002.jpg",
+ "sha": "3d9bdf850a9b04fc1faf023667225c28af4c75d62511c6c410ee34ad801dfd95",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 4.85,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"S-Ovaltine\",\n      \"count\": 1,\n      \"price\": \"20,000\"\n    }\n  ],\n  \"total\": \"20,000\"\n}\n```",
+   "seconds": 4.85,
+   "tokens_in": 1098,
+   "tokens_out": 54,
+   "size": [
+    418,
+    740
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

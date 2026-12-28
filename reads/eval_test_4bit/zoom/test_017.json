@@ -1,0 +1,35 @@
+{
+ "page": "test_017.jpg",
+ "sha": "c0b9e7c455f89832c938ce87b61e4073d5ea7a5d45d46f677a9a642373460626",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 19.99,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Furosemide Tablets 40mg\", \"batch\": \"F43280\", \"expiry\": \"Jun-29\"}, {\"sr\": \"2\", \"product\": \"Insulin Glargine 100IU\", \"batch\": \"7739E\", \"expiry\": \"Oct-27\"}, {\"sr\": \"3\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"PME50E15\", \"expiry\": \"Jan-28\"}, {\"sr\": \"4\", \"product\": \"Ascoril LS Syrup\", \"batch\": \"CFL49M82\", \"expiry\": \"May-28\"}]",
+   "seconds": 9.32,
+   "tokens_in": 1309,
+   "tokens_out": 145,
+   "size": [
+    1800,
+    215
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Rabeprazole Tablets 20mg\", \"batch\": \"845440\", \"expiry\": \"Feb-27\"}, {\"sr\": \"6\", \"product\": \"Dolo 650 Tab\", \"batch\": \"1207R\", \"expiry\": \"Nov-29\"}, {\"sr\": \"7\", \"product\": \"3% Sodium Chloride Injection USP\", \"batch\": \"G25B016\", \"expiry\": \"Jan-27\"}, {\"sr\": \"8\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"VSX50D14\", \"expiry\": \"Nov-29\"}]",
+   "seconds": 9.06,
+   "tokens_in": 1309,
+   "tokens_out": 140,
+   "size": [
+    1800,
+    215
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

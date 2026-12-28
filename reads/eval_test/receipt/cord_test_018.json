@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_018.jpg",
+ "sha": "88c35bbd2e2a634e89f2c5bfd30f7b530b1082c1f4e6e7cb3cb913f0b46c3868",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 4.71,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Propolis Cair 1\",\n      \"count\": 1,\n      \"price\": \"156000\"\n    }\n  ],\n  \"total\": \"156000\"\n}\n```",
+   "seconds": 4.71,
+   "tokens_in": 1098,
+   "tokens_out": 52,
+   "size": [
+    576,
+    864
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

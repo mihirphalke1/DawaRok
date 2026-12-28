@@ -1,0 +1,35 @@
+{
+ "page": "practice_008.jpg",
+ "sha": "eaa069118061c16be34705b8ab552d7384bdbb0bcf58fcf181f59e7c2dae1273",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 28.61,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Ciprofloxacin Tablets I.P. 500 mg\", \"batch\": \"GT50135\", \"expiry\": \"04/2028\"}, {\"sr\": \"2\", \"product\": \"Nicoz-5 Nicorandil Tablets IP 5 mg\", \"batch\": \"NBT251046\", \"expiry\": \"09/2027\"}, {\"sr\": \"3\", \"product\": \"Hydroxyzine HCl IP /BP\", \"batch\": \"225004009\", \"expiry\": \"07/2027\"}, {\"sr\": \"4\", \"product\": \"Levothyroxine Tablets 50mcg\", \"batch\": \"C641071\", \"expiry\": \"06/2027\"}, {\"sr\": \"5\", \"product\": \"Salbutamol Inhaler 100mcg\", \"batch\": \"HA-80576\", \"expiry\": \"08/2029\"}]",
+   "seconds": 15.42,
+   "tokens_in": 1309,
+   "tokens_out": 200,
+   "size": [
+    1800,
+    222
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Dettol Antiseptic 250ml\", \"batch\": \"RD7357\", \"expiry\": \"09/2029\"}, {\"sr\": \"7\", \"product\": \"Metformin Tablets 500mg\", \"batch\": \"808723\", \"expiry\": \"06/2027\"}, {\"sr\": \"8\", \"product\": \"Shelcal 500 Tab\", \"batch\": \"TDM35967\", \"expiry\": \"10/2027\"}, {\"sr\": \"9\", \"product\": \"Salbutamol Inhaler 100mcg\", \"batch\": \"M96X339\", \"expiry\": \"01/2029\"}]",
+   "seconds": 11.75,
+   "tokens_in": 1309,
+   "tokens_out": 148,
+   "size": [
+    1800,
+    185
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

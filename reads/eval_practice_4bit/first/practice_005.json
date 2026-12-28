@@ -1,0 +1,25 @@
+{
+ "page": "practice_005.jpg",
+ "sha": "6efe13e271b6115edec490f5c3ac2c33c414517974a85e970dab9b59b483f449",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 39.45,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"TRIAL DRUG HOUSE\", \"bill_no\": \"P412/005\", \"bill_date\": \"26/12/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Losartan Tablets 50mg\", \"batch\": \"G37836\", \"expiry\": \"09/27\", \"qty\": \"100\", \"rate\": \"294.52\", \"amount\": \"29452.00\"}, {\"sr\": \"2\", \"product\": \"Losartan Tablets 50mg\", \"batch\": \"MW-95049\", \"expiry\": \"05/28\", \"qty\": \"10\", \"rate\": \"271.11\", \"amount\": \"2711.10\"}, {\"sr\": \"3\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"BGL07376\", \"expiry\": \"05/27\", \"qty\": \"10\", \"rate\": \"305.06\", \"amount\": \"3050.60\"}, {\"sr\": \"4\", \"product\": \"Nurokind-LC Tab\", \"batch\": \"Q11B230\", \"expiry\": \"08/27\", \"qty\": \"25\", \"rate\": \"372.98\", \"amount\": \"9324.50\"}, {\"sr\": \"5\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"AER38287\", \"expiry\": \"03/28\", \"qty\": \"12\", \"rate\": \"26.91\", \"amount\": \"322.92\"}, {\"sr\": \"6\", \"product\": \"Losartan Tablets 50mg\", \"batch\": \"9801R\", \"expiry\": \"05/27\", \"qty\": \"25\", \"rate\": \"148.37\", \"amount\": \"3709.25\"}, {\"sr\": \"7\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"KD-36006\", \"expiry\": \"09/29\", \"qty\": \"50\", \"rate\": \"346.11\", \"amount\": \"17305.50\"}, {\"sr\": \"8\", \"product\": \"Dettol Antiseptic 250ml\", \"batch\": \"U34410\", \"expiry\": \"06/27\", \"qty\": \"12\", \"rate\": \"162.66\", \"amount\": \"1951.92\"}, {\"sr\": \"9\", \"product\": \"Glycerin IP\", \"batch\": \"3FRG240054\", \"expiry\": \"10/29\", \"qty\": \"50\", \"rate\": \"61.40\", \"amount\": \"3070.00\"}, {\"sr\": \"10\", \"product\": \"Pantoprazole Gastro-Resistant Tablets IP\", \"batch\": \"DT2601014C\", \"expiry\": \"12/27\", \"qty\": \"20\", \"rate\": \"26.90\", \"amount\": \"538.00\"}], \"total\": \"71435.79\"}",
+   "seconds": 39.45,
+   "tokens_in": 1793,
+   "tokens_out": 642,
+   "size": [
+    1000,
+    659
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

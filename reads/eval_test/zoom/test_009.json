@@ -1,0 +1,35 @@
+{
+ "page": "test_009.jpg",
+ "sha": "aa741d48312cb4d676a76249cd3018f20729cc05d0852d55d7733bc4dbd7b519",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 23.66,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"XS-64730\", \"expiry\": \"08/2027\"}, {\"sr\": \"2\", \"product\": \"Diclofenac Injection 3ml\", \"batch\": \"I83575\", \"expiry\": \"12/2028\"}, {\"sr\": \"3\", \"product\": \"Enoxaparin Injection 40mg\", \"batch\": \"845125\", \"expiry\": \"07/2029\"}, {\"sr\": \"4\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"Y75829\", \"expiry\": \"09/2027\"}]",
+   "seconds": 11.55,
+   "tokens_in": 1309,
+   "tokens_out": 144,
+   "size": [
+    1800,
+    235
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Frusemide Tablets IP 40 mg\", \"batch\": \"SMP\", \"expiry\": \"06/2028\"}, {\"sr\": \"6\", \"product\": \"Promethazine HCl Injection IP\", \"batch\": \"SMP\", \"expiry\": \"03/2028\"}, {\"sr\": \"7\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"XYZ\", \"expiry\": \"05/2028\"}]",
+   "seconds": 8.91,
+   "tokens_in": 1309,
+   "tokens_out": 107,
+   "size": [
+    1800,
+    188
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

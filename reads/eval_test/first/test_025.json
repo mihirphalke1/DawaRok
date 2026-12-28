@@ -1,0 +1,25 @@
+{
+ "page": "test_025.jpg",
+ "sha": "8b3d1b9973b4aa433872fbf86ae30164bb4e1b50628705e904dc3d6d386a6a1a",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 41.66,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"DUMMY SURGICAL AND PHARMA\",\n  \"bill_no\": \"E281/025\",\n  \"bill_date\": \"24/10/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Ciprofloxacin Tablets 500mg\",\n      \"batch\": \"SIV89015\",\n      \"expiry\": \"01/28\",\n      \"qty\": \"12\",\n      \"rate\": \"54.84\",\n      \"amount\": \"658.08\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Furosemide Tablets 40mg\",\n      \"batch\": \"NVY85031\",\n      \"expiry\": \"09/29\",\n      \"qty\": \"50\",\n      \"rate\": \"155.00\",\n      \"amount\": \"7750.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Ciprofloxacin Tablets 500mg\",\n      \"batch\": \"H660125\",\n      \"expiry\": \"12/27\",\n      \"qty\": \"5\",\n      \"rate\": \"264.26\",\n      \"amount\": \"1321.30\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Prednisolone Tablets 10mg\",\n      \"batch\": \"M00U584\",\n      \"expiry\": \"10/29\",\n      \"qty\": \"20\",\n      \"rate\": \"281.84\",\n      \"amount\": \"5636.80\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Paritroazole Mouth Dissolving Tablets 20 mg\",\n      \"batch\": \"18254947A\",\n      \"expiry\": \"11/27\",\n      \"qty\": \"25\",\n      \"rate\": \"153.18\",\n      \"amount\": \"3829.50\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Amiodipine Tablets 5mg\",\n      \"batch\": \"EUS33C64\",\n      \"expiry\": \"11/29\",\n      \"qty\": \"60\",\n      \"rate\": \"379.40\",\n      \"amount\": \"18970.00\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Dolo 650 Tab\",\n      \"batch\": \"4017T\",\n      \"expiry\": \"08/27\",\n      \"qty\": \"5\",\n      \"rate\": \"249.10\",\n      \"amount\": \"1245.50\"\n    }\n  ],\n  \"total\": \"41381.74\"\n}\n```",
+   "seconds": 41.66,
+   "tokens_in": 1363,
+   "tokens_out": 563,
+   "size": [
+    1080,
+    616
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

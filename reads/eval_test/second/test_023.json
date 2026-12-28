@@ -1,0 +1,25 @@
+{
+ "page": "test_023.jpg",
+ "sha": "aeb75ee5d290a6cb26c7eb76a4f0596acbfcb9abda6ef2a99831a9559c046bf7",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 56.42,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"MOCK HEALTHCARE TRADERS\",\n  \"bill_no\": \"E920/023\",\n  \"bill_date\": \"13/11/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Furosemide Tablets 40mg\",\n      \"batch\": \"UH-03864\",\n      \"expiry\": \"Nov-28\",\n      \"qty\": \"100\",\n      \"rate\": \"310.27\",\n      \"amount\": \"31027.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Liv 52 Tab\",\n      \"batch\": \"CR-33773\",\n      \"expiry\": \"Apr-29\",\n      \"qty\": \"12\",\n      \"rate\": \"264.65\",\n      \"amount\": \"3175.80\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Ascoril LS Syrup\",\n      \"batch\": \"FGT25L58\",\n      \"expiry\": \"May-27\",\n      \"qty\": \"50+2\",\n      \"rate\": \"267.09\",\n      \"amount\": \"13354.50\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Combiflam Tab\",\n      \"batch\": \"B80543\",\n      \"expiry\": \"Mar-29\",\n      \"qty\": \"20+1\",\n      \"rate\": \"306.35\",\n      \"amount\": \"6127.00\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Clopidogrel & Aspirin Tablets\",\n      \"batch\": \"GT31923C\",\n      \"expiry\": \"Jan-28\",\n      \"qty\": \"50\",\n      \"rate\": \"157.37\",\n      \"amount\": \"7868.50\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Pantoprazole Tablets 40mg\",\n      \"batch\": \"QBU87U27\",\n      \"expiry\": \"Aug-28\",\n      \"qty\": \"25\",\n      \"rate\": \"81.63\",\n      \"amount\": \"2040.75\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Becosules Capsules\",\n      \"batch\": \"LZ6262\",\n      \"expiry\": \"Jan-28\",\n      \"qty\": \"5+2\",\n      \"rate\": \"310.27\",\n      \"amount\": \"1551.35\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Cefixime Tablets 200mg\",\n      \"batch\": \"DJ-90687\",\n      \"expiry\": \"Nov-28\",\n      \"qty\": \"10\",\n      \"rate\": \"88.07\",\n      \"amount\": \"880.70\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Montelukast Tablets 10mg\",\n      \"batch\": \"S52630\",\n      \"expiry\": \"Feb-29\",\n      \"qty\": \"50+2\",\n      \"rate\": \"132.72\",\n      \"amount\": \"6636.00\"\n    }\n  ],\n  \"total\": \"72661.60\"\n}\n```",
+   "seconds": 56.39,
+   "tokens_in": 2123,
+   "tokens_out": 700,
+   "size": [
+    1240,
+    779
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "practice_008.jpg",
+ "sha": "eaa069118061c16be34705b8ab552d7384bdbb0bcf58fcf181f59e7c2dae1273",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 39.06,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"TRIAL DRUG HOUSE\", \"bill_no\": \"P366/008\", \"bill_date\": \"14/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Ciprofloxacin Tablets I.P. 500 mg\", \"batch\": \"GT50135\", \"expiry\": \"04/2028\", \"qty\": \"12\", \"rate\": \"342.04\", \"amount\": \"4104.48\"}, {\"sr\": \"2\", \"product\": \"Nicoz-5 Nicorandil Tablets IP 5 mg\", \"batch\": \"NBT251046\", \"expiry\": \"09/2027\", \"qty\": \"5\", \"rate\": \"236.35\", \"amount\": \"1122.66\"}, {\"sr\": \"3\", \"product\": \"Hydroxyzine HCl IP /BP\", \"batch\": \"225004009\", \"expiry\": \"07/2027\", \"qty\": \"12\", \"rate\": \"335.27\", \"amount\": \"3822.08\"}, {\"sr\": \"4\", \"product\": \"Levothyroxine Tablets 50mcg\", \"batch\": \"C641071\", \"expiry\": \"06/2027\", \"qty\": \"12\", \"rate\": \"219.28\", \"amount\": \"2631.36\"}, {\"sr\": \"5\", \"product\": \"Salbutamol Inhaler 100mcg\", \"batch\": \"HA-80576\", \"expiry\": \"08/2029\", \"qty\": \"25\", \"rate\": \"267.53\", \"amount\": \"6688.25\"}, {\"sr\": \"6\", \"product\": \"Dettol Antiseptic 250ml\", \"batch\": \"RD7357\", \"expiry\": \"09/2029\", \"qty\": \"12\", \"rate\": \"55.08\", \"amount\": \"627.91\"}, {\"sr\": \"7\", \"product\": \"Metformin Tablets 500mg\", \"batch\": \"808723\", \"expiry\": \"06/2027\", \"qty\": \"30\", \"rate\": \"48.62\", \"amount\": \"1458.60\"}, {\"sr\": \"8\", \"product\": \"Shelcal 500 Tab\", \"batch\": \"TDM35967\", \"expiry\": \"10/2027\", \"qty\": \"12\", \"rate\": \"39.34\", \"amount\": \"448.48\"}, {\"sr\": \"9\", \"product\": \"Salbutamol Inhaler 100mcg\", \"batch\": \"M96X339\", \"expiry\": \"01/2029\", \"qty\": \"25\", \"rate\": \"14.85\", \"amount\": \"334.13\"}], \"total\": \"21237.95\"}",
+   "seconds": 39.06,
+   "tokens_in": 2123,
+   "tokens_out": 602,
+   "size": [
+    1240,
+    753
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

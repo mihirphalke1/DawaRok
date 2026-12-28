@@ -1,0 +1,124 @@
+{
+ "page": "bill002_clean.png",
+ "sig": "31bdc9b7007e16cb",
+ "seconds": 127.52,
+ "complete": true,
+ "rows": [
+  {
+   "sr": 1,
+   "product": "Amlodipine Tablets 5mg",
+   "batch": "V00921",
+   "expiry": "May-29",
+   "qty": 20,
+   "rate": 9.54,
+   "amount": 190.8
+  },
+  {
+   "sr": 2,
+   "product": "ORS Powder 21g",
+   "batch": "N9518",
+   "expiry": "Oct-29",
+   "qty": 100,
+   "rate": 14.81,
+   "amount": 1481.0
+  },
+  {
+   "sr": 3,
+   "product": "Losartan Tablets 50mg",
+   "batch": "BN54935",
+   "expiry": "Jun-27",
+   "qty": 100,
+   "rate": 166.64,
+   "amount": 16664.0
+  },
+  {
+   "sr": 4,
+   "product": "ORS Powder 21g",
+   "batch": "AE85142",
+   "expiry": "Jul-27",
+   "qty": 100,
+   "rate": 70.58,
+   "amount": 7058.0
+  },
+  {
+   "sr": 5,
+   "product": "Flupirtine Maleate and Paracetamol Tablets",
+   "batch": "T26H297",
+   "expiry": "Jul-28",
+   "qty": 50,
+   "rate": 147.77,
+   "amount": 7388.5
+  },
+  {
+   "sr": 6,
+   "product": "Ondansetron Hydrochloride Injection IP",
+   "batch": "NON09",
+   "expiry": "Jun-28",
+   "qty": 20,
+   "rate": 19.89,
+   "amount": 397.8
+  },
+  {
+   "sr": 7,
+   "product": "Cetirizine Tablets 10mg",
+   "batch": "C9276",
+   "expiry": "Jun-28",
+   "qty": 30,
+   "rate": 69.93,
+   "amount": 2097.9
+  },
+  {
+   "sr": 8,
+   "product": "Omeprazole Capsules 20mg",
+   "batch": "V774573",
+   "expiry": "Feb-28",
+   "qty": 50,
+   "rate": 165.64,
+   "amount": 8282.0
+  },
+  {
+   "sr": 9,
+   "product": "Ranitidine Tablets 150mg",
+   "batch": "U15905",
+   "expiry": "Feb-29",
+   "qty": 30,
+   "rate": 74.41,
+   "amount": 2232.3
+  },
+  {
+   "sr": 10,
+   "product": "Omeprazole Capsules 20mg",
+   "batch": "MCV7806",
+   "expiry": "Jul-27",
+   "qty": 10,
+   "rate": 158.35,
+   "amount": 1583.5
+  },
+  {
+   "sr": 11,
+   "product": "Ranitidine Tablets 150mg",
+   "batch": "D411271",
+   "expiry": "Sep-28",
+   "qty": 30,
+   "rate": 108.14,
+   "amount": 3244.2
+  },
+  {
+   "sr": 12,
+   "product": "Folic Acid Tablets 5mg",
+   "batch": "GE00925",
+   "expiry": "Jul-28",
+   "qty": 30,
+   "rate": 80.54,
+   "amount": 2416.2
+  }
+ ],
+ "total": "53036.20",
+ "raw": "```json\n{\n  \"rows\": [\n    {\n      \"sr\": 1,\n      \"product\": \"Amlodipine Tablets 5mg\",\n      \"batch\": \"V00921\",\n      \"expiry\": \"May-29\",\n      \"qty\": 20,\n      \"rate\": 9.54,\n      \"amount\": 190.80\n    },\n    {\n      \"sr\": 2,\n      \"product\": \"ORS Powder 21g\",\n      \"batch\": \"N9518\",\n      \"expiry\": \"Oct-29\",\n      \"qty\": 100,\n      \"rate\": 14.81,\n      \"amount\": 1481.00\n    },\n    {\n      \"sr\": 3,\n      \"product\": \"Losartan Tablets 50mg\",\n      \"batch\": \"BN54935\",\n      \"expiry\": \"Jun-27\",\n      \"qty\": 100,\n      \"rate\": 166.64,\n      \"amount\": 16664.00\n    },\n    {\n      \"sr\": 4,\n      \"product\": \"ORS Powder 21g\",\n      \"batch\": \"AE85142\",\n      \"expiry\": \"Jul-27\",\n      \"qty\": 100,\n      \"rate\": 70.58,\n      \"amount\": 7058.00\n    },\n    {\n      \"sr\": 5,\n      \"product\": \"Flupirtine Maleate and Paracetamol Tablets\",\n      \"batch\": \"T26H297\",\n      \"expiry\": \"Jul-28\",\n      \"qty\": 50,\n      \"rate\": 147.77,\n      \"amount\": 7388.50\n    },\n    {\n      \"sr\": 6,\n      \"product\": \"Ondansetron Hydrochloride Injection IP\",\n      \"batch\": \"NON09\",\n      \"expiry\": \"Jun-28\",\n      \"qty\": 20,\n      \"rate\": 19.89,\n      \"amount\": 397.80\n    },\n    {\n      \"sr\": 7,\n      \"product\": \"Cetirizine Tablets 10mg\",\n      \"batch\": \"C9276\",\n      \"expiry\": \"Jun-28\",\n      \"qty\": 30,\n      \"rate\": 69.93,\n      \"amount\": 2097.90\n    },\n    {\n      \"sr\": 8,\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"V774573\",\n      \"expiry\": \"Feb-28\",\n      \"qty\": 50,\n      \"rate\": 165.64,\n      \"amount\": 8282.00\n    },\n    {\n      \"sr\": 9,\n      \"product\": \"Ranitidine Tablets 150mg\",\n      \"batch\": \"U15905\",\n      \"expiry\": \"Feb-29\",\n      \"qty\": 30,\n      \"rate\": 74.41,\n      \"amount\": 2232.30\n    },\n    {\n      \"sr\": 10,\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"MCV7806\",\n      \"expiry\": \"Jul-27\",\n      \"qty\": 10,\n      \"rate\": 158.35,\n      \"amount\": 1583.50\n    },\n    {\n      \"sr\": 11,\n      \"product\": \"Ranitidine Tablets 150mg\",\n      \"batch\": \"D411271\",\n      \"expiry\": \"Sep-28\",\n      \"qty\": 30,\n      \"rate\": 108.14,\n      \"amount\": 3244.20\n    },\n    {\n      \"sr\": 12,\n      \"product\": \"Folic Acid Tablets 5mg\",\n      \"batch\": \"GE00925\",\n      \"expiry\": \"Jul-28\",\n      \"qty\": 30,\n      \"rate\": 80.54,\n      \"amount\": 2416.20\n    }\n  ],\n  \"total\": \"53036.20\"\n}\n```",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "bf16",
+ "gpu": "Tesla T4, Tesla T4",
+ "tokens_in": 2547,
+ "tokens_out": 853
+}

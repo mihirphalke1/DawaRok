@@ -1,0 +1,25 @@
+{
+ "page": "cord_validation_005.jpg",
+ "sha": "f2f39d5f12253390f4c8264a8fa96e9bfdde78009e57068cb05ca5ad3c5b7d02",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 6.23,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"LE MINERAL\", \"count\": \"1.00\", \"price\": \"8,000\"}], \"total\": \"8,000\"}",
+   "seconds": 6.22,
+   "tokens_in": 2542,
+   "tokens_out": 37,
+   "size": [
+    960,
+    1280
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

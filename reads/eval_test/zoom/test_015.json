@@ -1,0 +1,35 @@
+{
+ "page": "test_015.jpg",
+ "sha": "89086b8cae5a63ccf6902f387b5ba1c70888c386700e764488508902685b451e",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 23.19,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Becomes Capsules\", \"batch\": \"XYZ\", \"expiry\": \"11/2026\"}, {\"sr\": \"2\", \"product\": \"Dolo 650 Tab\", \"batch\": \"SMP\", \"expiry\": \"09/2028\"}, {\"sr\": \"3\", \"product\": \"Volmi Gel 30g\", \"batch\": \"XYZ\", \"expiry\": \"01/2029\"}, {\"sr\": \"4\", \"product\": \"Metoclopramide Injection BP\", \"batch\": \"XYZ\", \"expiry\": \"07/2027\"}]",
+   "seconds": 10.62,
+   "tokens_in": 1309,
+   "tokens_out": 131,
+   "size": [
+    1800,
+    245
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Furosemide Tablets 40mg\", \"batch\": \"XYZ\", \"expiry\": \"06/2029\"}, {\"sr\": \"6\", \"product\": \"Combiflam Tab\", \"batch\": \"ABC\", \"expiry\": \"04/2029\"}, {\"sr\": \"7\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"XYZ\", \"expiry\": \"06/2029\"}, {\"sr\": \"8\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"SMP\", \"expiry\": \"04/2029\"}]",
+   "seconds": 10.91,
+   "tokens_in": 1309,
+   "tokens_out": 136,
+   "size": [
+    1800,
+    245
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

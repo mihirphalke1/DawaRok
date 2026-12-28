@@ -1,0 +1,25 @@
+{
+ "page": "test_016.jpg",
+ "sha": "4bfc1fb7779304f4393923a5a9014768d70291d9c86d21860d9b2c19dc146d78",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 43.04,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"DUMMY SURGICAL AND PHARMA\", \"bill_no\": \"E517/016\", \"bill_date\": \"17/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Insulin Glargine 100IU\", \"batch\": \"172768\", \"expiry\": \"02/29\", \"qty\": \"30\", \"rate\": \"218.68\", \"amount\": \"5205.30\"}, {\"sr\": \"2\", \"product\": \"Combiflam Tab\", \"batch\": \"A66T727\", \"expiry\": \"12/27\", \"qty\": \"10\", \"rate\": \"142.48\", \"amount\": \"980.00\"}, {\"sr\": \"3\", \"product\": \"Telmisartan Tablets 40mg\", \"batch\": \"T98195\", \"expiry\": \"03/27\", \"qty\": \"12\", \"rate\": \"256.49\", \"amount\": \"3084.83\"}, {\"sr\": \"4\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"V42U875\", \"expiry\": \"01/27\", \"qty\": \"30\", \"rate\": \"494.26\", \"amount\": \"14842.90\"}, {\"sr\": \"5\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"M701361\", \"expiry\": \"07/29\", \"qty\": \"20\", \"rate\": \"213.35\", \"amount\": \"4266.70\"}, {\"sr\": \"6\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"HU-7291\", \"expiry\": \"01/28\", \"qty\": \"12\", \"rate\": \"159.58\", \"amount\": \"1903.46\"}, {\"sr\": \"7\", \"product\": \"Levocetirizine Tablets IP\", \"batch\": \"PGT252392G\", \"expiry\": \"08/27\", \"qty\": \"30\", \"rate\": \"358.16\", \"amount\": \"10749.60\"}, {\"sr\": \"8\", \"product\": \"Combiflam Tab\", \"batch\": \"KH-47410\", \"expiry\": \"07/28\", \"qty\": \"50\", \"rate\": \"425.35\", \"amount\": \"21367.50\"}, {\"sr\": \"9\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"HHD57X69\", \"expiry\": \"08/27\", \"qty\": \"50\", \"rate\": \"283.46\", \"amount\": \"14173.00\"}, {\"sr\": \"10\", \"product\": \"Etoricoxib Tablets IP\", \"batch\": \"CPT250212\", \"expiry\": \"01/27\", \"qty\": \"20\", \"rate\": \"376.49\", \"amount\": \"7529.80\"}, {\"sr\": \"11\", \"product\": \"Phenytoin Sodium Tablets IP 100 mg\", \"batch\": \"T01268980\", \"expiry\": \"12/27\", \"qty\": \"12\", \"rate\": \"422.94\", \"amount\": \"5069.28\"}], \"total\": \"66525.36\"}",
+   "seconds": 43.04,
+   "tokens_in": 1793,
+   "tokens_out": 699,
+   "size": [
+    1000,
+    734
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "cord_validation_003.jpg",
+ "sha": "e2dfa54e0af1fe1234e98d45026c7b7f82db7bb0299196b8f4fe4b29ee8b218b",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 8.61,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"M-Caramel Black Tea\",\n      \"count\": \"1X\",\n      \"price\": \"28,000\"\n    }\n  ],\n  \"total\": \"28,000\"\n}\n```",
+   "seconds": 8.45,
+   "tokens_in": 2929,
+   "tokens_out": 55,
+   "size": [
+    1012,
+    1800
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,106 @@
+{
+ "page": "bill005_dirty.png",
+ "sig": "aee797d1590d244f",
+ "seconds": 109.64,
+ "complete": true,
+ "rows": [
+  {
+   "sr": "1",
+   "product": "Domperidone Tablets 10mg",
+   "batch": "SUF733426",
+   "expiry": "04/29",
+   "qty": "30",
+   "rate": "183.41",
+   "amount": "5502.30"
+  },
+  {
+   "sr": "2",
+   "product": "Cefixime Tablets IP",
+   "batch": "25460922",
+   "expiry": "04/27",
+   "qty": "20",
+   "rate": "161.57",
+   "amount": "3231.40"
+  },
+  {
+   "sr": "3",
+   "product": "Cetirizine Tablets 10mg",
+   "batch": "KWW7161",
+   "expiry": "08/29",
+   "qty": "100",
+   "rate": "174.19",
+   "amount": "17419.00"
+  },
+  {
+   "sr": "4",
+   "product": "Folic Acid Tablets 5mg",
+   "batch": "P41784",
+   "expiry": "07/28",
+   "qty": "20",
+   "rate": "29.08",
+   "amount": "581.60"
+  },
+  {
+   "sr": "5",
+   "product": "Losartan Tablets 50mg",
+   "batch": "RBE40105",
+   "expiry": "11/27",
+   "qty": "10",
+   "rate": "97.99",
+   "amount": "979.90"
+  },
+  {
+   "sr": "6",
+   "product": "Azithromycin Tablets 500mg",
+   "batch": "XPG16034",
+   "expiry": "03/28",
+   "qty": "20",
+   "rate": "50.90",
+   "amount": "1018.00"
+  },
+  {
+   "sr": "7",
+   "product": "Omeprazole Capsules 20mg",
+   "batch": "MH73599",
+   "expiry": "01/27",
+   "qty": "10",
+   "rate": "164.08",
+   "amount": "1640.80"
+  },
+  {
+   "sr": "8",
+   "product": "Paracetamol Syrup 60ml",
+   "batch": "UF3871",
+   "expiry": "01/27",
+   "qty": "50",
+   "rate": "34.42",
+   "amount": "1721.00"
+  },
+  {
+   "sr": "9",
+   "product": "Domperidone Tablets 10mg",
+   "batch": "BHC63055",
+   "expiry": "01/27",
+   "qty": "30",
+   "rate": "150.10",
+   "amount": "4503.00"
+  },
+  {
+   "sr": "10",
+   "product": "Metformin Tablets 500mg",
+   "batch": "D67686",
+   "expiry": "06/28",
+   "qty": "30",
+   "rate": "184.47",
+   "amount": "5534.10"
+  }
+ ],
+ "total": "42131.10",
+ "raw": "```json\n{\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Domperidone Tablets 10mg\",\n      \"batch\": \"SUF733426\",\n      \"expiry\": \"04/29\",\n      \"qty\": \"30\",\n      \"rate\": \"183.41\",\n      \"amount\": \"5502.30\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Cefixime Tablets IP\",\n      \"batch\": \"25460922\",\n      \"expiry\": \"04/27\",\n      \"qty\": \"20\",\n      \"rate\": \"161.57\",\n      \"amount\": \"3231.40\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Cetirizine Tablets 10mg\",\n      \"batch\": \"KWW7161\",\n      \"expiry\": \"08/29\",\n      \"qty\": \"100\",\n      \"rate\": \"174.19\",\n      \"amount\": \"17419.00\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Folic Acid Tablets 5mg\",\n      \"batch\": \"P41784\",\n      \"expiry\": \"07/28\",\n      \"qty\": \"20\",\n      \"rate\": \"29.08\",\n      \"amount\": \"581.60\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Losartan Tablets 50mg\",\n      \"batch\": \"RBE40105\",\n      \"expiry\": \"11/27\",\n      \"qty\": \"10\",\n      \"rate\": \"97.99\",\n      \"amount\": \"979.90\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Azithromycin Tablets 500mg\",\n      \"batch\": \"XPG16034\",\n      \"expiry\": \"03/28\",\n      \"qty\": \"20\",\n      \"rate\": \"50.90\",\n      \"amount\": \"1018.00\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"MH73599\",\n      \"expiry\": \"01/27\",\n      \"qty\": \"10\",\n      \"rate\": \"164.08\",\n      \"amount\": \"1640.80\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Paracetamol Syrup 60ml\",\n      \"batch\": \"UF3871\",\n      \"expiry\": \"01/27\",\n      \"qty\": \"50\",\n      \"rate\": \"34.42\",\n      \"amount\": \"1721.00\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Domperidone Tablets 10mg\",\n      \"batch\": \"BHC63055\",\n      \"expiry\": \"01/27\",\n      \"qty\": \"30\",\n      \"rate\": \"150.10\",\n      \"amount\": \"4503.00\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Metformin Tablets 500mg\",\n      \"batch\": \"D67686\",\n      \"expiry\": \"06/28\",\n      \"qty\": \"30\",\n      \"rate\": \"184.47\",\n      \"amount\": \"5534.10\"\n    }\n  ],\n  \"total\": \"42131.10\"\n}\n```",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "bf16",
+ "gpu": "Tesla T4, Tesla T4",
+ "tokens_in": 2547,
+ "tokens_out": 715
+}

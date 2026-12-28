@@ -1,0 +1,35 @@
+{
+ "page": "test_007.jpg",
+ "sha": "c2cf8cba58caaa457c8e2f4ca051e0d7af4c16416ff19d1a310a36442e27f4a3",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 24.33,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"UDF59248\", \"expiry\": \"10/29\"}, {\"sr\": \"2\", \"product\": \"R-Zara DSR Capsules\", \"batch\": \"SC88656\", \"expiry\": \"12/27\"}, {\"sr\": \"3\", \"product\": \"Sodium Valporate IP Powder\", \"batch\": \"SV020125\", \"expiry\": \"12/29\"}, {\"sr\": \"4\", \"product\": \"Electral Powder 21.8g\", \"batch\": \"HK3175\", \"expiry\": \"07/27\"}, {\"sr\": \"5\", \"product\": \"Rabeprazole Tablets 20mg\", \"batch\": \"RY-07714\", \"expiry\": \"09/28\"}]",
+   "seconds": 11.02,
+   "tokens_in": 1309,
+   "tokens_out": 177,
+   "size": [
+    1800,
+    240
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Diclofenac Injection 3ml\", \"batch\": \"R530154\", \"expiry\": \"12/27\"}, {\"sr\": \"7\", \"product\": \"Amlodipine Tablets 5mg\", \"batch\": \"193081\", \"expiry\": \"06/28\"}, {\"sr\": \"8\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"DX5139\", \"expiry\": \"03/28\"}, {\"sr\": \"9\", \"product\": \"Telmisartan & Amlodipine Tablets I.P.\", \"batch\": \"DLT260356\", \"expiry\": \"04/28\"}, {\"sr\": \"10\", \"product\": \"Telmisartan Tablets 40mg\", \"batch\": \"PC-68365\", \"expiry\": \"01/29\"}]",
+   "seconds": 11.56,
+   "tokens_in": 1309,
+   "tokens_out": 187,
+   "size": [
+    1800,
+    240
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "test_007.jpg",
+ "sha": "c2cf8cba58caaa457c8e2f4ca051e0d7af4c16416ff19d1a310a36442e27f4a3",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 39.45,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"FICTION MEDICARE DISTRIBUTORS\", \"bill_no\": \"E947/007\", \"bill_date\": \"02/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"UDF59248\", \"expiry\": \"10/29\", \"qty\": \"50\", \"rate\": \"23.57\", \"amount\": \"1178.50\"}, {\"sr\": \"2\", \"product\": \"R-Zara DSR Capsules\", \"batch\": \"SC88656\", \"expiry\": \"12/27\", \"qty\": \"10\", \"rate\": \"180.94\", \"amount\": \"1809.40\"}, {\"sr\": \"3\", \"product\": \"Sodium Valporate IP Powder\", \"batch\": \"SV020125\", \"expiry\": \"12/29\", \"qty\": \"12\", \"rate\": \"23.50\", \"amount\": \"282.00\"}, {\"sr\": \"4\", \"product\": \"Electral Powder 21.8g\", \"batch\": \"HK3175\", \"expiry\": \"07/27\", \"qty\": \"30\", \"rate\": \"272.56\", \"amount\": \"8176.80\"}, {\"sr\": \"5\", \"product\": \"Rabeprazole Tablets 20mg\", \"batch\": \"RY-07714\", \"expiry\": \"09/28\", \"qty\": \"30\", \"rate\": \"99.37\", \"amount\": \"2981.10\"}, {\"sr\": \"6\", \"product\": \"Diclofenac Injection 3ml\", \"batch\": \"R530154\", \"expiry\": \"12/27\", \"qty\": \"10\", \"rate\": \"38.56\", \"amount\": \"385.60\"}, {\"sr\": \"7\", \"product\": \"Amlodipine Tablets 5mg\", \"batch\": \"193081\", \"expiry\": \"06/28\", \"qty\": \"20\", \"rate\": \"188.28\", \"amount\": \"3765.60\"}, {\"sr\": \"8\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"DX5139\", \"expiry\": \"03/28\", \"qty\": \"50\", \"rate\": \"257.65\", \"amount\": \"12882.50\"}, {\"sr\": \"9\", \"product\": \"Telmisartan & Amlodipine Tablets I.P.\", \"batch\": \"DLT260356\", \"expiry\": \"04/28\", \"qty\": \"25\", \"rate\": \"34.18\", \"amount\": \"854.50\"}, {\"sr\": \"10\", \"product\": \"Telmisartan Tablets 40mg\", \"batch\": \"PC-68365\", \"expiry\": \"01/29\", \"qty\": \"5\", \"rate\": \"47.84\", \"amount\": \"239.20\"}], \"total\": \"34182.96\"}",
+   "seconds": 39.45,
+   "tokens_in": 1793,
+   "tokens_out": 642,
+   "size": [
+    1080,
+    687
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

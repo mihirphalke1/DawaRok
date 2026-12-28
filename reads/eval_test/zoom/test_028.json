@@ -1,0 +1,35 @@
+{
+ "page": "test_028.jpg",
+ "sha": "029fa314f15bd0351bb034fc17ddc81fc739553266fabbd553bf3448a155fd17",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 22.3,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Oral Rehydration Salts IP\", \"batch\": \"P750228\", \"expiry\": \"04/27\"}, {\"sr\": \"2\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"GZN25693\", \"expiry\": \"12/27\"}, {\"sr\": \"3\", \"product\": \"Thyronorm 50mcg\", \"batch\": \"5346W\", \"expiry\": \"01/28\"}, {\"sr\": \"4\", \"product\": \"Combiflam Tab\", \"batch\": \"QY-58940\", \"expiry\": \"02/27\"}]",
+   "seconds": 11.38,
+   "tokens_in": 1309,
+   "tokens_out": 142,
+   "size": [
+    1800,
+    204
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Hydroxyzine Tablets 25mg\", \"batch\": \"TP-31074\", \"expiry\": \"02/28\"}, {\"sr\": \"6\", \"product\": \"Hydroxyzine HCl IP /BP\", \"batch\": \"225004015\", \"expiry\": \"08/27\"}, {\"sr\": \"7\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"AT172466\", \"expiry\": \"06/28\"}]",
+   "seconds": 9.2,
+   "tokens_in": 1309,
+   "tokens_out": 111,
+   "size": [
+    1800,
+    163
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

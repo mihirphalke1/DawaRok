@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_019.jpg",
+ "sha": "b076921ed83bdf900cab539f219cac8dddfaa4a99c13f7d66d7303d9f8c4c8c7",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 5.23,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"AMBUSH DBL CHS\", \"count\": \"4\", \"price\": \"60000\"}, {\"name\": \"AMBUSH CHS BUR\", \"count\": \"10\", \"price\": \"100000\"}], \"total\": \"176000\"}",
+   "seconds": 5.23,
+   "tokens_in": 1098,
+   "tokens_out": 60,
+   "size": [
+    576,
+    864
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "test_001.jpg",
+ "sha": "3ab4a487a31835d9581fc469daf0f96a800968332b56cee7b1111ab71ab17283",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 56.28,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"DUMMY SURGICAL AND PHARMA\",\n  \"bill_no\": \"E285/001\",\n  \"bill_date\": \"07/11/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Liv 52 Tab\",\n      \"batch\": \"9523T\",\n      \"expiry\": \"11/28\",\n      \"qty\": \"30\",\n      \"rate\": \"375.41\",\n      \"amount\": \"11262.30\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Glimepiride Tablets 2mg\",\n      \"batch\": \"WA-74054\",\n      \"expiry\": \"03/29\",\n      \"qty\": \"10\",\n      \"rate\": \"279.42\",\n      \"amount\": \"2794.20\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Levocetirizine & Montelukast Tablets IP\",\n      \"batch\": \"TGT25156\",\n      \"expiry\": \"06/27\",\n      \"qty\": \"50\",\n      \"rate\": \"103.97\",\n      \"amount\": \"5198.50\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Montelukast Tablets 10mg\",\n      \"batch\": \"2326R\",\n      \"expiry\": \"11/28\",\n      \"qty\": \"20\",\n      \"rate\": \"51.96\",\n      \"amount\": \"1039.20\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Vildagliptin Tablets IP 50mg\",\n      \"batch\": \"VL25028\",\n      \"expiry\": \"05/27\",\n      \"qty\": \"12\",\n      \"rate\": \"220.21\",\n      \"amount\": \"2642.52\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Atorvastatin Tablets 10mg\",\n      \"batch\": \"XT-85933\",\n      \"expiry\": \"04/29\",\n      \"qty\": \"50\",\n      \"rate\": \"256.08\",\n      \"amount\": \"12804.00\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Combiflam Tab\",\n      \"batch\": \"X37139\",\n      \"expiry\": \"06/29\",\n      \"qty\": \"25\",\n      \"rate\": \"320.31\",\n      \"amount\": \"8007.75\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Rosuvastatin Tablets 10mg\",\n      \"batch\": \"QLE70W00\",\n      \"expiry\": \"02/28\",\n      \"qty\": \"20\",\n      \"rate\": \"34.90\",\n      \"amount\": \"698.00\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Insulin Glargine 100IU\",\n      \"batch\": \"B02570\",\n      \"expiry\": \"12/29\",\n      \"qty\": \"20\",\n      \"rate\": \"238.71\",\n      \"amount\": \"4774.20\"\n    }\n  ],\n  \"total\": \"51681.70\"\n}\n```",
+   "seconds": 56.25,
+   "tokens_in": 2123,
+   "tokens_out": 699,
+   "size": [
+    1240,
+    761
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

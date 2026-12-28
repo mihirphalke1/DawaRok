@@ -1,0 +1,35 @@
+{
+ "page": "test_023.jpg",
+ "sha": "aeb75ee5d290a6cb26c7eb76a4f0596acbfcb9abda6ef2a99831a9559c046bf7",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 21.72,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Furosemide Tablets 40mg\", \"batch\": \"UH-03864\", \"expiry\": \"Nov-28\"}, {\"sr\": \"2\", \"product\": \"Liv 52 Tab\", \"batch\": \"CR-33773\", \"expiry\": \"Apr-29\"}, {\"sr\": \"3\", \"product\": \"Ascoril LS Syrup\", \"batch\": \"FGT25L58\", \"expiry\": \"May-27\"}, {\"sr\": \"4\", \"product\": \"Combiflam Tab\", \"batch\": \"B80543\", \"expiry\": \"Mar-29\"}, {\"sr\": \"5\", \"product\": \"Clopidogrel & Aspirin Tablets\", \"batch\": \"GT31923C\", \"expiry\": \"Jan-28\"}]",
+   "seconds": 10.81,
+   "tokens_in": 1309,
+   "tokens_out": 175,
+   "size": [
+    1800,
+    252
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"QBU87U27\", \"expiry\": \"Aug-28\"}, {\"sr\": \"7\", \"product\": \"Becosules Capsules\", \"batch\": \"LZ6262\", \"expiry\": \"Jan-28\"}, {\"sr\": \"8\", \"product\": \"Cefixime Tablets 200mg\", \"batch\": \"DJ-90687\", \"expiry\": \"Nov-28\"}, {\"sr\": \"9\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"S52630\", \"expiry\": \"Feb-29\"}]",
+   "seconds": 9.32,
+   "tokens_in": 1309,
+   "tokens_out": 146,
+   "size": [
+    1800,
+    210
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,124 @@
+{
+ "page": "bill001_dirty.png",
+ "sig": "e36d87081be4448e",
+ "seconds": 130.14,
+ "complete": true,
+ "rows": [
+  {
+   "sr": "1",
+   "product": "Metformin Tablets 500mg",
+   "batch": "TAK851306",
+   "expiry": "07/27",
+   "qty": "20",
+   "rate": "184.37",
+   "amount": "3687.40"
+  },
+  {
+   "sr": "2",
+   "product": "Folic Acid Tablets 5mg",
+   "batch": "M95367",
+   "expiry": "01/28",
+   "qty": "50",
+   "rate": "160.44",
+   "amount": "8022.00"
+  },
+  {
+   "sr": "3",
+   "product": "Azithromycin Tablets 500mg",
+   "batch": "CPS13779",
+   "expiry": "09/28",
+   "qty": "20",
+   "rate": "63.21",
+   "amount": "1264.20"
+  },
+  {
+   "sr": "4",
+   "product": "Pantoprazole Tablets 40mg",
+   "batch": "UM847463",
+   "expiry": "11/29",
+   "qty": "30",
+   "rate": "23.74",
+   "amount": "712.20"
+  },
+  {
+   "sr": "5",
+   "product": "Domperidone Tablets 10mg",
+   "batch": "CDU40079",
+   "expiry": "10/29",
+   "qty": "50",
+   "rate": "125.78",
+   "amount": "6289.00"
+  },
+  {
+   "sr": "6",
+   "product": "DICLOFENAC SODIUM TABLETS IP 50mg",
+   "batch": "S635081",
+   "expiry": "08/27",
+   "qty": "20",
+   "rate": "186.74",
+   "amount": "3734.80"
+  },
+  {
+   "sr": "7",
+   "product": "Ranitidine Tablets 150mg",
+   "batch": "M259542",
+   "expiry": "10/29",
+   "qty": "10",
+   "rate": "77.83",
+   "amount": "778.30"
+  },
+  {
+   "sr": "8",
+   "product": "Doxycycline Capsules 100mg",
+   "batch": "MCT4085",
+   "expiry": "09/27",
+   "qty": "50",
+   "rate": "96.26",
+   "amount": "4813.00"
+  },
+  {
+   "sr": "9",
+   "product": "Paracetamol Syrup 60ml",
+   "batch": "GM735865",
+   "expiry": "02/27",
+   "qty": "100",
+   "rate": "153.07",
+   "amount": "15307.00"
+  },
+  {
+   "sr": "10",
+   "product": "Doxycycline Capsules 100mg",
+   "batch": "AW0007",
+   "expiry": "05/27",
+   "qty": "10",
+   "rate": "153.11",
+   "amount": "1531.10"
+  },
+  {
+   "sr": "11",
+   "product": "Amlodipine Tablets 5mg",
+   "batch": "FD51274",
+   "expiry": "08/28",
+   "qty": "50",
+   "rate": "28.78",
+   "amount": "1439.00"
+  },
+  {
+   "sr": "12",
+   "product": "Omeprazole Capsules 20mg",
+   "batch": "GT18526",
+   "expiry": "04/27",
+   "qty": "10",
+   "rate": "80.31",
+   "amount": "803.10"
+  }
+ ],
+ "total": "48381.10",
+ "raw": "```json\n{\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Metformin Tablets 500mg\",\n      \"batch\": \"TAK851306\",\n      \"expiry\": \"07/27\",\n      \"qty\": \"20\",\n      \"rate\": \"184.37\",\n      \"amount\": \"3687.40\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Folic Acid Tablets 5mg\",\n      \"batch\": \"M95367\",\n      \"expiry\": \"01/28\",\n      \"qty\": \"50\",\n      \"rate\": \"160.44\",\n      \"amount\": \"8022.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Azithromycin Tablets 500mg\",\n      \"batch\": \"CPS13779\",\n      \"expiry\": \"09/28\",\n      \"qty\": \"20\",\n      \"rate\": \"63.21\",\n      \"amount\": \"1264.20\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Pantoprazole Tablets 40mg\",\n      \"batch\": \"UM847463\",\n      \"expiry\": \"11/29\",\n      \"qty\": \"30\",\n      \"rate\": \"23.74\",\n      \"amount\": \"712.20\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Domperidone Tablets 10mg\",\n      \"batch\": \"CDU40079\",\n      \"expiry\": \"10/29\",\n      \"qty\": \"50\",\n      \"rate\": \"125.78\",\n      \"amount\": \"6289.00\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"DICLOFENAC SODIUM TABLETS IP 50mg\",\n      \"batch\": \"S635081\",\n      \"expiry\": \"08/27\",\n      \"qty\": \"20\",\n      \"rate\": \"186.74\",\n      \"amount\": \"3734.80\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Ranitidine Tablets 150mg\",\n      \"batch\": \"M259542\",\n      \"expiry\": \"10/29\",\n      \"qty\": \"10\",\n      \"rate\": \"77.83\",\n      \"amount\": \"778.30\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Doxycycline Capsules 100mg\",\n      \"batch\": \"MCT4085\",\n      \"expiry\": \"09/27\",\n      \"qty\": \"50\",\n      \"rate\": \"96.26\",\n      \"amount\": \"4813.00\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Paracetamol Syrup 60ml\",\n      \"batch\": \"GM735865\",\n      \"expiry\": \"02/27\",\n      \"qty\": \"100\",\n      \"rate\": \"153.07\",\n      \"amount\": \"15307.00\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Doxycycline Capsules 100mg\",\n      \"batch\": \"AW0007\",\n      \"expiry\": \"05/27\",\n      \"qty\": \"10\",\n      \"rate\": \"153.11\",\n      \"amount\": \"1531.10\"\n    },\n    {\n      \"sr\": \"11\",\n      \"product\": \"Amlodipine Tablets 5mg\",\n      \"batch\": \"FD51274\",\n      \"expiry\": \"08/28\",\n      \"qty\": \"50\",\n      \"rate\": \"28.78\",\n      \"amount\": \"1439.00\"\n    },\n    {\n      \"sr\": \"12\",\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"GT18526\",\n      \"expiry\": \"04/27\",\n      \"qty\": \"10\",\n      \"rate\": \"80.31\",\n      \"amount\": \"803.10\"\n    }\n  ],\n  \"total\": \"48381.10\"\n}\n```",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "bf16",
+ "gpu": "Tesla T4, Tesla T4",
+ "tokens_in": 2547,
+ "tokens_out": 866
+}

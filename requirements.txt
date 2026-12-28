@@ -1,0 +1,13 @@
+pillow
+rapidfuzz
+requests
+openai
+fastapi
+uvicorn
+python-multipart
+numpy
+pytest
+httpx
+segno
+openpyxl
+zxing-cpp

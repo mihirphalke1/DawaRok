@@ -1,0 +1,25 @@
+{
+ "page": "test_006.jpg",
+ "sha": "0ebcde09e76c94614c0bc3f7760de5c39120a3859f43d92dcd0820cf894fc3fe",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 66.82,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"EXAMPLE PHARMA AGENCIES\",\n  \"bill_no\": \"E835/006\",\n  \"bill_date\": \"20/11/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Augmentin 625 Duo\",\n      \"batch\": \"RSJ63T28\",\n      \"expiry\": \"08/29\",\n      \"qty\": \"25\",\n      \"rate\": \"234.86\",\n      \"amount\": \"5871.50\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Ciprofloxacin Tablets 500mg\",\n      \"batch\": \"WEK48X72\",\n      \"expiry\": \"09/29\",\n      \"qty\": \"30\",\n      \"rate\": \"9.54\",\n      \"amount\": \"286.20\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Ibuprofen & Paracetamol Suspension\",\n      \"batch\": \"OML25170A\",\n      \"expiry\": \"11/27\",\n      \"qty\": \"12\",\n      \"rate\": \"375.72\",\n      \"amount\": \"4508.64\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Pantoprazole Tablets IP\",\n      \"batch\": \"PEP6001\",\n      \"expiry\": \"01/27\",\n      \"qty\": \"5\",\n      \"rate\": \"134.69\",\n      \"amount\": \"673.45\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Dolo 650 Tab\",\n      \"batch\": \"NIZ75591\",\n      \"expiry\": \"07/27\",\n      \"qty\": \"30\",\n      \"rate\": \"336.70\",\n      \"amount\": \"10101.00\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Diclohelp SP Tablets\",\n      \"batch\": \"MT25392\",\n      \"expiry\": \"09/27\",\n      \"qty\": \"25\",\n      \"rate\": \"75.75\",\n      \"amount\": \"1893.75\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Insulin Glargine 100IU\",\n      \"batch\": \"OUU36V82\",\n      \"expiry\": \"04/28\",\n      \"qty\": \"20\",\n      \"rate\": \"150.55\",\n      \"amount\": \"3011.00\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Rabeprazole Tablets 20mg\",\n      \"batch\": \"6167W\",\n      \"expiry\": \"05/27\",\n      \"qty\": \"5\",\n      \"rate\": \"347.51\",\n      \"amount\": \"1737.55\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Rabeprazole Tablets 20mg\",\n      \"batch\": \"UCI177314\",\n      \"expiry\": \"07/29\",\n      \"qty\": \"30\",\n      \"rate\": \"339.17\",\n      \"amount\": \"10175.10\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Ecosprin 75 Tab\",\n      \"batch\": \"K50G193\",\n      \"expiry\": \"10/27\",\n      \"qty\": \"100\",\n      \"rate\": \"248.92\",\n      \"amount\": \"24892.00\"\n    },\n    {\n      \"sr\": \"11\",\n      \"product\": \"Augmentin 625 Duo\",\n      \"batch\": \"208532\",\n      \"expiry\": \"10/28\",\n      \"qty\": \"30\",\n      \"rate\": \"141.34\",\n      \"amount\": \"4240.20\"\n    }\n  ],\n  \"total\": \"67390.39\"\n}\n```",
+   "seconds": 66.79,
+   "tokens_in": 2123,
+   "tokens_out": 831,
+   "size": [
+    1240,
+    795
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

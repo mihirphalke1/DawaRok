@@ -1,0 +1,25 @@
+{
+ "page": "test_028.jpg",
+ "sha": "029fa314f15bd0351bb034fc17ddc81fc739553266fabbd553bf3448a155fd17",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 29.15,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"EXAMPLE PHARMA AGENCIES\", \"bill_no\": \"E775/028\", \"bill_date\": \"08/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Oral Rehydration Salts IP\", \"batch\": \"P750228\", \"expiry\": \"04/27\", \"qty\": \"5\", \"rate\": \"226.51\", \"amount\": \"1075.92\"}, {\"sr\": \"2\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"GZN25693\", \"expiry\": \"12/27\", \"qty\": \"5\", \"rate\": \"212.64\", \"amount\": \"1063.20\"}, {\"sr\": \"3\", \"product\": \"Thyronorm 50mcg\", \"batch\": \"5346W\", \"expiry\": \"01/28\", \"qty\": \"30\", \"rate\": \"363.30\", \"amount\": \"10354.05\"}, {\"sr\": \"4\", \"product\": \"Combiflam Tab\", \"batch\": \"QY-58940\", \"expiry\": \"02/27\", \"qty\": \"30\", \"rate\": \"187.63\", \"amount\": \"5628.90\"}, {\"sr\": \"5\", \"product\": \"Hydroxyzine Tablets 25mg\", \"batch\": \"TP-31074\", \"expiry\": \"02/28\", \"qty\": \"5\", \"rate\": \"214.78\", \"amount\": \"1020.21\"}, {\"sr\": \"6\", \"product\": \"Hydroxyzine HCl IP /BP\", \"batch\": \"225004015\", \"expiry\": \"08/27\", \"qty\": \"12\", \"rate\": \"221.71\", \"amount\": \"2394.47\"}, {\"sr\": \"7\", \"product\": \"Omeprazole Capsules 20mg\", \"batch\": \"AT172466\", \"expiry\": \"06/28\", \"qty\": \"100\", \"rate\": \"38.86\", \"amount\": \"3886.00\"}], \"total\": \"26693.89\"}",
+   "seconds": 29.15,
+   "tokens_in": 1793,
+   "tokens_out": 466,
+   "size": [
+    1080,
+    694
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

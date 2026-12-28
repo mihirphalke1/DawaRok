@@ -1,0 +1,25 @@
+{
+ "page": "test_017.jpg",
+ "sha": "c0b9e7c455f89832c938ce87b61e4073d5ea7a5d45d46f677a9a642373460626",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 36.49,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"SPECIMEN MEDICAL STORES\",\n  \"bill_no\": \"E350/037\",\n  \"bill_date\": \"20/11/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Furosemide Tablets 40mg\",\n      \"batch\": \"F43280\",\n      \"expiry\": \"Jun-29\",\n      \"qty\": \"20\",\n      \"rate\": \"160.15\",\n      \"amount\": \"3203.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Insulin Glargine 100IU\",\n      \"batch\": \"7739E\",\n      \"expiry\": \"Oct-27\",\n      \"qty\": \"30+2\",\n      \"rate\": \"300.91\",\n      \"amount\": \"9027.30\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Arithromycin Tablets 500mg\",\n      \"batch\": \"PME50E45\",\n      \"expiry\": \"Jan-28\",\n      \"qty\": \"5+2\",\n      \"rate\": \"345.98\",\n      \"amount\": \"1579.90\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Ascoril LS Syrup\",\n      \"batch\": \"CFL49M82\",\n      \"expiry\": \"May-28\",\n      \"qty\": \"20+1\",\n      \"rate\": \"367.08\",\n      \"amount\": \"7341.60\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Rabeprazole Tablets 40mg\",\n      \"batch\": \"845449\",\n      \"expiry\": \"Feb-27\",\n      \"qty\": \"50\",\n      \"rate\": \"369.07\",\n      \"amount\": \"18453.50\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Dolo 650 Tab\",\n      \"batch\": \"1207R\",\n      \"expiry\": \"Nov-29\",\n      \"qty\": \"20+1\",\n      \"rate\": \"3+3.33\",\n      \"amount\": \"6467.00\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"5% Sodium Chloride Injection USP\",\n      \"batch\": \"G25B016\",\n      \"expiry\": \"Jan-27\",\n      \"qty\": \"30\",\n      \"rate\": \"81.40\",\n      \"amount\": \"4070.00\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Augmentin 625 Duo\",\n      \"batch\": \"VX59D14\",\n      \"expiry\": \"Nov-29\",\n      \"qty\": \"50+1\",\n      \"rate\": \"341.93\",\n      \"amount\": \"17096.50\"\n    }\n  ],\n  \"total\": \"68238.80\"\n}\n```",
+   "seconds": 36.49,
+   "tokens_in": 1363,
+   "tokens_out": 634,
+   "size": [
+    1000,
+    605
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

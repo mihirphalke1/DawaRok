@@ -1,0 +1,25 @@
+{
+ "page": "test_026.jpg",
+ "sha": "d0fc38c107053f919bcdd9770a6903276ad265e038e7fb259b8ecc4fa05a0e49",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 60.89,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"FICTION MEDICARE DISTRIBUTORS\",\n  \"bill_no\": \"E414/026\",\n  \"bill_date\": \"26/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Aceclofenac & Paracetamol Tablets\",\n      \"batch\": \"T2601006A\",\n      \"expiry\": \"Dec-28\",\n      \"qty\": \"100\",\n      \"rate\": \"259.62\",\n      \"amount\": \"25962.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Ondansetron Injection IP-2mg/ml\",\n      \"batch\": \"TON102\",\n      \"expiry\": \"Oct-27\",\n      \"qty\": \"100\",\n      \"rate\": \"226.01\",\n      \"amount\": \"22601.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Omeprazole Capsules 20mg\",\n      \"batch\": \"QPD35979\",\n      \"expiry\": \"Oct-27\",\n      \"qty\": \"20\",\n      \"rate\": \"169.61\",\n      \"amount\": \"3392.20\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Glycomet GP 1 Tab\",\n      \"batch\": \"QOA12229\",\n      \"expiry\": \"Mar-29\",\n      \"qty\": \"30+1\",\n      \"rate\": \"222.66\",\n      \"amount\": \"6679.80\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Prednisolone Tablets 10mg\",\n      \"batch\": \"LNO86D07\",\n      \"expiry\": \"Jan-29\",\n      \"qty\": \"10\",\n      \"rate\": \"97.56\",\n      \"amount\": \"975.60\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Thyronorm 50mcg\",\n      \"batch\": \"WCM10N12\",\n      \"expiry\": \"Nov-28\",\n      \"qty\": \"10\",\n      \"rate\": \"241.72\",\n      \"amount\": \"2417.20\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Ascoril LS Syrup\",\n      \"batch\": \"414078\",\n      \"expiry\": \"Sep-28\",\n      \"qty\": \"20\",\n      \"rate\": \"349.24\",\n      \"amount\": \"6984.80\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Diclofenac Injection 3ml\",\n      \"batch\": \"F59B598\",\n      \"expiry\": \"Apr-28\",\n      \"qty\": \"5+1\",\n      \"rate\": \"377.64\",\n      \"amount\": \"1888.20\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Ciprofloxacin Tablets 500mg\",\n      \"batch\": \"UQR92G10\",\n      \"expiry\": \"Aug-28\",\n      \"qty\": \"30+1\",\n      \"rate\": \"12.07\",\n      \"amount\": \"362.10\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Ecosprin 75 Tab\",\n      \"batch\": \"WF-38160\",\n      \"expiry\": \"Feb-29\",\n      \"qty\": \"25+1\",\n      \"rate\": \"161.90\",\n      \"amount\": \"4047.50\"\n    }\n  ],\n  \"total\": \"75310.40\"\n}\n```",
+   "seconds": 60.87,
+   "tokens_in": 1793,
+   "tokens_out": 781,
+   "size": [
+    1080,
+    720
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

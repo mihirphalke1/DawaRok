@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_032.jpg",
+ "sha": "1ff069117e26f1742907192475affdfb5b997e12dc6a1209156d1d10c1c9b94e",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 7.12,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"THAI ICED GREEN TEA\", \"count\": \"1\", \"price\": \"24.000\"}], \"total\": \"24.000\"}",
+   "seconds": 7.02,
+   "tokens_in": 2929,
+   "tokens_out": 39,
+   "size": [
+    1012,
+    1800
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

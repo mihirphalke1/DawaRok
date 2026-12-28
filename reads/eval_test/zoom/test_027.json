@@ -1,0 +1,35 @@
+{
+ "page": "test_027.jpg",
+ "sha": "927b6266ccd0f6b8d1f6027d128b8b2d92f5c994ec2cc0fe65ad854006a2a56d",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 25.34,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Glycomet GP 1 Tab\", \"batch\": \"L19B454\", \"expiry\": \"10/2028\"}, {\"sr\": \"2\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"WB4325\", \"expiry\": \"04/2029\"}, {\"sr\": \"3\", \"product\": \"Diclofenac Injection 3ml\", \"batch\": \"MNI27J41\", \"expiry\": \"04/2028\"}, {\"sr\": \"4\", \"product\": \"Becosules Capsules\", \"batch\": \"8128L\", \"expiry\": \"09/2028\"}]",
+   "seconds": 11.91,
+   "tokens_in": 1309,
+   "tokens_out": 149,
+   "size": [
+    1800,
+    245
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Ceftriaxone Injection 1g\", \"batch\": \"SMP\", \"expiry\": \"09/2027\"}, {\"sr\": \"6\", \"product\": \"Combiflam Tab\", \"batch\": \"SMP\", \"expiry\": \"03/2027\"}, {\"sr\": \"7\", \"product\": \"Insulin Glargine 100IU\", \"batch\": \"XYZ\", \"expiry\": \"11/2028\"}, {\"sr\": \"8\", \"product\": \"Levosulbutamol Guaphenesin & Ambroxol Hel Syrup\", \"batch\": \"XYZ\", \"expiry\": \"03/2027\"}]",
+   "seconds": 11.78,
+   "tokens_in": 1309,
+   "tokens_out": 148,
+   "size": [
+    1800,
+    245
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

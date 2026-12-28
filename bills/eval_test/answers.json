@@ -1,0 +1,3783 @@
+{
+ "test_001.jpg": {
+  "layout": 2,
+  "level": "fair",
+  "distributor": "DUMMY SURGICAL AND PHARMA",
+  "bill_no": "E285/001",
+  "bill_date": "07/11/2026",
+  "total": "51681.70",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Liv 52 Tab",
+    "batch": "9523T",
+    "expiry": "11/28",
+    "qty": "30",
+    "rate": "375.41",
+    "amount": "11262.30",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Glimepiride Tablets 2mg",
+    "batch": "WA-74054",
+    "expiry": "03/29",
+    "qty": "10",
+    "rate": "279.42",
+    "amount": "2794.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Levocetirizine & Montelukast Tablets IP",
+    "batch": "TGT25156",
+    "expiry": "06/27",
+    "qty": "50",
+    "rate": "103.97",
+    "amount": "5198.50",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Montelukast Tablets 10mg",
+    "batch": "2326R",
+    "expiry": "11/28",
+    "qty": "20",
+    "rate": "51.96",
+    "amount": "1039.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Vildagliptin Tablets IP 50mg",
+    "batch": "VL25028",
+    "expiry": "05/27",
+    "qty": "12",
+    "rate": "220.21",
+    "amount": "2642.52",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 6,
+    "product": "Atorvastatin Tablets 10mg",
+    "batch": "XT-85933",
+    "expiry": "04/29",
+    "qty": "50",
+    "rate": "256.08",
+    "amount": "12804.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Combiflam Tab",
+    "batch": "X37I139",
+    "expiry": "06/29",
+    "qty": "25",
+    "rate": "320.31",
+    "amount": "8007.75",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Rosuvastatin Tablets 10mg",
+    "batch": "QLE70W00",
+    "expiry": "02/28",
+    "qty": "20",
+    "rate": "34.90",
+    "amount": "698.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Insulin Glargine 100IU",
+    "batch": "B02570",
+    "expiry": "12/29",
+    "qty": "20",
+    "rate": "238.71",
+    "amount": "4774.20",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_002.jpg": {
+  "layout": 3,
+  "level": "fair",
+  "distributor": "SPECIMEN MEDICAL STORES",
+  "bill_no": "E613/002",
+  "bill_date": "18/10/2026",
+  "total": "54270.75",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "IBUT Plus",
+    "batch": "T5863",
+    "expiry": "Jan-27",
+    "qty": "50",
+    "rate": "277.66",
+    "amount": "13883.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 2,
+    "product": "Pantoprazole Tablets 40mg",
+    "batch": "ZXO23729",
+    "expiry": "Oct-28",
+    "qty": "5+2",
+    "rate": "61.00",
+    "amount": "305.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Atorvastatin Tablets IP 10mg",
+    "batch": "RT258560",
+    "expiry": "Apr-27",
+    "qty": "30",
+    "rate": "246.79",
+    "amount": "7403.70",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 4,
+    "product": "Montelukast Tablets 10mg",
+    "batch": "LXZ19O32",
+    "expiry": "May-29",
+    "qty": "20+2",
+    "rate": "184.13",
+    "amount": "3682.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Ondansetron Injection IP",
+    "batch": "LA24174B",
+    "expiry": "Jan-27",
+    "qty": "12",
+    "rate": "233.85",
+    "amount": "2806.20",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 6,
+    "product": "Liv 52 Tab",
+    "batch": "VO1970",
+    "expiry": "Oct-27",
+    "qty": "100",
+    "rate": "180.98",
+    "amount": "18098.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Ciprofloxacin Tablets 500mg",
+    "batch": "VX-27014",
+    "expiry": "Mar-28",
+    "qty": "5",
+    "rate": "81.91",
+    "amount": "409.55",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Pantoprazole Tablets 40mg",
+    "batch": "ZZ-95744",
+    "expiry": "Jul-28",
+    "qty": "100",
+    "rate": "10.39",
+    "amount": "1039.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "FL-38765",
+    "expiry": "Aug-29",
+    "qty": "25",
+    "rate": "69.38",
+    "amount": "1734.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Insulin Glargine 100IU",
+    "batch": "QPQ90M87",
+    "expiry": "May-28",
+    "qty": "30+1",
+    "rate": "163.64",
+    "amount": "4909.20",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_003.jpg": {
+  "layout": 4,
+  "level": "fair",
+  "distributor": "MOCK HEALTHCARE TRADERS",
+  "bill_no": "E809/003",
+  "bill_date": "14/12/2026",
+  "total": "38309.20",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Combiflam Tab",
+    "batch": "U34705",
+    "expiry": "07/2029",
+    "qty": "10",
+    "rate": "304.50",
+    "amount": "3045.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Prednisolone Tablets 10mg",
+    "batch": "G48312",
+    "expiry": "03/2028",
+    "qty": "20",
+    "rate": "136.25",
+    "amount": "2725.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Calcium & Vitamin D3 Tablets IP",
+    "batch": "T250024",
+    "expiry": "03/2027",
+    "qty": "25",
+    "rate": "215.18",
+    "amount": "5379.50",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Rabeprazole Tablets 20mg",
+    "batch": "4616Z",
+    "expiry": "05/2027",
+    "qty": "100",
+    "rate": "229.29",
+    "amount": "22929.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Zincovit Tab",
+    "batch": "028485",
+    "expiry": "12/2027",
+    "qty": "20",
+    "rate": "194.11",
+    "amount": "3882.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Diclofenac Injection 3ml",
+    "batch": "063973",
+    "expiry": "06/2028",
+    "qty": "5",
+    "rate": "69.70",
+    "amount": "348.50",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_004.jpg": {
+  "layout": 5,
+  "level": "fair",
+  "distributor": "EXAMPLE PHARMA AGENCIES",
+  "bill_no": "E658/004",
+  "bill_date": "04/12/2026",
+  "total": "57205.84",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Cefixime & Lactic Acid Bacillus Tablets",
+    "batch": "DF3021",
+    "expiry": "02/28",
+    "qty": "30",
+    "rate": "164.46",
+    "amount": "4933.80",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 2,
+    "product": "Ceftriaxone Injection 1g",
+    "batch": "J69934",
+    "expiry": "08/29",
+    "qty": "10",
+    "rate": "36.74",
+    "amount": "367.40",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Volini Gel 30g",
+    "batch": "DC-05641",
+    "expiry": "04/28",
+    "qty": "20",
+    "rate": "306.29",
+    "amount": "6125.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Ondansetron Tablets IP",
+    "batch": "ONST1006",
+    "expiry": "06/27",
+    "qty": "25",
+    "rate": "317.35",
+    "amount": "7933.75",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 5,
+    "product": "Ciprofloxacin Tablets 500mg",
+    "batch": "HUM77401",
+    "expiry": "09/29",
+    "qty": "50",
+    "rate": "214.98",
+    "amount": "10749.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "J03399",
+    "expiry": "01/28",
+    "qty": "25",
+    "rate": "366.99",
+    "amount": "9174.75",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Zincovit Tab",
+    "batch": "ESE03R73",
+    "expiry": "03/29",
+    "qty": "10",
+    "rate": "60.23",
+    "amount": "542.07",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Cefixime Tablets 200mg",
+    "batch": "3282Q",
+    "expiry": "01/27",
+    "qty": "50",
+    "rate": "252.87",
+    "amount": "12643.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Rabeprazole Tablets 20mg",
+    "batch": "M47O602",
+    "expiry": "04/27",
+    "qty": "12",
+    "rate": "167.64",
+    "amount": "2011.68",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_005.jpg": {
+  "layout": 6,
+  "level": "fair",
+  "distributor": "EXAMPLE PHARMA AGENCIES",
+  "bill_no": "E651/005",
+  "bill_date": "18/10/2026",
+  "total": "38373.13",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Ecosprin 75 Tab",
+    "batch": "B41574",
+    "expiry": "Nov-29",
+    "qty": "12",
+    "rate": "349.24",
+    "amount": "4190.88",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Insulin Glargine 100IU",
+    "batch": "VJ6712",
+    "expiry": "Oct-27",
+    "qty": "20",
+    "rate": "41.53",
+    "amount": "830.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Becosules Capsules",
+    "batch": "WQ-57355",
+    "expiry": "Jan-28",
+    "qty": "20+1",
+    "rate": "163.51",
+    "amount": "3270.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Combiflam Tab",
+    "batch": "TK2681",
+    "expiry": "Jul-28",
+    "qty": "20+1",
+    "rate": "330.41",
+    "amount": "6608.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Augmentin 625 Duo",
+    "batch": "G46044",
+    "expiry": "Jan-29",
+    "qty": "25",
+    "rate": "39.65",
+    "amount": "991.25",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Sorbitol 70% IP (Non Crysallizing)",
+    "batch": "HMSB011",
+    "expiry": "Aug-30",
+    "qty": "100",
+    "rate": "224.82",
+    "amount": "22482.00",
+    "failed": true,
+    "kind": "failed"
+   }
+  ]
+ },
+ "test_006.jpg": {
+  "layout": 7,
+  "level": "fair",
+  "distributor": "EXAMPLE PHARMA AGENCIES",
+  "bill_no": "E835/006",
+  "bill_date": "20/11/2026",
+  "total": "67390.39",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Augmentin 625 Duo",
+    "batch": "RSJ63T28",
+    "expiry": "08/29",
+    "qty": "25",
+    "rate": "234.86",
+    "amount": "5871.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Ciprofloxacin Tablets 500mg",
+    "batch": "WEK48X72",
+    "expiry": "09/29",
+    "qty": "30",
+    "rate": "9.54",
+    "amount": "286.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Ibuprofen & Paracetamol Suspension",
+    "batch": "OML25170A",
+    "expiry": "11/27",
+    "qty": "12",
+    "rate": "375.72",
+    "amount": "4508.64",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Pantoprazole Tablets IP",
+    "batch": "PEP6001",
+    "expiry": "01/27",
+    "qty": "5",
+    "rate": "134.69",
+    "amount": "673.45",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 5,
+    "product": "Dolo 650 Tab",
+    "batch": "NIZ75591",
+    "expiry": "07/27",
+    "qty": "30",
+    "rate": "336.70",
+    "amount": "10101.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Diclohelp SP Tablets",
+    "batch": "MT25392",
+    "expiry": "09/27",
+    "qty": "25",
+    "rate": "75.75",
+    "amount": "1893.75",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 7,
+    "product": "Insulin Glargine 100IU",
+    "batch": "OUU36V82",
+    "expiry": "04/28",
+    "qty": "20",
+    "rate": "150.55",
+    "amount": "3011.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Rabeprazole Tablets 20mg",
+    "batch": "6167W",
+    "expiry": "05/27",
+    "qty": "5",
+    "rate": "347.51",
+    "amount": "1737.55",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Rabeprazole Tablets 20mg",
+    "batch": "UCI77314",
+    "expiry": "07/29",
+    "qty": "30",
+    "rate": "339.17",
+    "amount": "10175.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Ecosprin 75 Tab",
+    "batch": "K50G193",
+    "expiry": "10/27",
+    "qty": "100",
+    "rate": "248.92",
+    "amount": "24892.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 11,
+    "product": "Augmentin 625 Duo",
+    "batch": "208532",
+    "expiry": "10/28",
+    "qty": "30",
+    "rate": "141.34",
+    "amount": "4240.20",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_007.jpg": {
+  "layout": 2,
+  "level": "poor",
+  "distributor": "FICTION MEDICARE DISTRIBUTORS",
+  "bill_no": "E947/007",
+  "bill_date": "02/10/2026",
+  "total": "34182.96",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Montelukast Tablets 10mg",
+    "batch": "UDF59248",
+    "expiry": "10/29",
+    "qty": "50",
+    "rate": "23.57",
+    "amount": "1178.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "R-Zara DSR Capsules",
+    "batch": "SC88656",
+    "expiry": "12/27",
+    "qty": "10",
+    "rate": "180.94",
+    "amount": "1809.40",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 3,
+    "product": "Sodium Valporate IP Powder",
+    "batch": "SV020125",
+    "expiry": "12/29",
+    "qty": "12",
+    "rate": "23.50",
+    "amount": "282.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Electral Powder 21.8g",
+    "batch": "HK3175",
+    "expiry": "07/27",
+    "qty": "30",
+    "rate": "272.56",
+    "amount": "8176.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Rabeprazole Tablets 20mg",
+    "batch": "RY-07714",
+    "expiry": "09/28",
+    "qty": "30",
+    "rate": "99.37",
+    "amount": "2981.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Diclofenac Injection 3ml",
+    "batch": "R53O154",
+    "expiry": "12/27",
+    "qty": "10",
+    "rate": "38.56",
+    "amount": "385.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Amlodipine Tablets 5mg",
+    "batch": "193081",
+    "expiry": "06/28",
+    "qty": "20",
+    "rate": "188.28",
+    "amount": "3765.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Pantoprazole Tablets 40mg",
+    "batch": "DX5139",
+    "expiry": "03/28",
+    "qty": "50",
+    "rate": "257.65",
+    "amount": "12882.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Telmisartan & Amlodipine Tablets I.P.",
+    "batch": "DLT260356",
+    "expiry": "04/28",
+    "qty": "25",
+    "rate": "34.18",
+    "amount": "854.50",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 10,
+    "product": "Telmisartan Tablets 40mg",
+    "batch": "PC-68365",
+    "expiry": "01/29",
+    "qty": "5",
+    "rate": "47.84",
+    "amount": "239.20",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_008.jpg": {
+  "layout": 3,
+  "level": "poor",
+  "distributor": "EXAMPLE PHARMA AGENCIES",
+  "bill_no": "E349/008",
+  "bill_date": "06/12/2026",
+  "total": "68508.65",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Rabeprazole Tablets 20mg",
+    "batch": "HH2473",
+    "expiry": "Aug-29",
+    "qty": "5",
+    "rate": "130.93",
+    "amount": "654.65",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Combiflam Tab",
+    "batch": "BNS04K18",
+    "expiry": "Aug-29",
+    "qty": "30+1",
+    "rate": "367.97",
+    "amount": "11039.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "DBL54O31",
+    "expiry": "Oct-28",
+    "qty": "30+1",
+    "rate": "167.10",
+    "amount": "5013.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Thyronorm 50mcg",
+    "batch": "V85Q194",
+    "expiry": "Aug-27",
+    "qty": "10",
+    "rate": "111.46",
+    "amount": "1114.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Dolo 650 Tab",
+    "batch": "PC2699",
+    "expiry": "Jun-29",
+    "qty": "12+1",
+    "rate": "255.40",
+    "amount": "3064.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Ceftriaxone Injection 1g",
+    "batch": "2186U",
+    "expiry": "Dec-27",
+    "qty": "10",
+    "rate": "65.60",
+    "amount": "656.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Paracetamol DispersibleTablets BP 500mg",
+    "batch": "HPJ405",
+    "expiry": "Aug-27",
+    "qty": "30",
+    "rate": "28.16",
+    "amount": "844.80",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 8,
+    "product": "Piperacillin & Tazobactam Inj I.P -4.5gm",
+    "batch": "338609",
+    "expiry": "Feb-28",
+    "qty": "100+2",
+    "rate": "373.37",
+    "amount": "37337.00",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 9,
+    "product": "Electral Powder 21.8g",
+    "batch": "Y70559",
+    "expiry": "Nov-29",
+    "qty": "50",
+    "rate": "92.10",
+    "amount": "4605.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Atorvastatin Tablets 10mg",
+    "batch": "GX-87325",
+    "expiry": "May-29",
+    "qty": "10+2",
+    "rate": "376.45",
+    "amount": "3764.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 11,
+    "product": "Electral Powder 21.8g",
+    "batch": "CW-24621",
+    "expiry": "Oct-28",
+    "qty": "20",
+    "rate": "20.76",
+    "amount": "415.20",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_009.jpg": {
+  "layout": 4,
+  "level": "poor",
+  "distributor": "PLACEHOLDER DRUG LINES",
+  "bill_no": "E499/009",
+  "bill_date": "17/11/2026",
+  "total": "36607.10",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Ecosprin 75 Tab",
+    "batch": "XS-64730",
+    "expiry": "08/2027",
+    "qty": "20",
+    "rate": "77.05",
+    "amount": "1541.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Diclofenac Injection 3ml",
+    "batch": "I83575",
+    "expiry": "12/2028",
+    "qty": "25",
+    "rate": "327.92",
+    "amount": "8198.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Enoxaparin Injection 40mg",
+    "batch": "845125",
+    "expiry": "07/2029",
+    "qty": "10",
+    "rate": "212.41",
+    "amount": "2124.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Augmentin 625 Duo",
+    "batch": "Y75829",
+    "expiry": "09/2027",
+    "qty": "20",
+    "rate": "108.07",
+    "amount": "2161.40",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Frusemide Tablets IP 40 mg",
+    "batch": "IT01501",
+    "expiry": "06/2028",
+    "qty": "100",
+    "rate": "201.64",
+    "amount": "20164.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 6,
+    "product": "Promethazine HCl Injection IP",
+    "batch": "26FND37",
+    "expiry": "03/2028",
+    "qty": "12",
+    "rate": "188.75",
+    "amount": "2265.00",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 7,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "FW-45002",
+    "expiry": "05/2028",
+    "qty": "10",
+    "rate": "15.36",
+    "amount": "153.60",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_010.jpg": {
+  "layout": 5,
+  "level": "poor",
+  "distributor": "EXAMPLE PHARMA AGENCIES",
+  "bill_no": "E549/010",
+  "bill_date": "16/11/2026",
+  "total": "49259.71",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Tamoxifen Citrate Tablets IP 20mg",
+    "batch": "ST26210",
+    "expiry": "04/28",
+    "qty": "30",
+    "rate": "25.49",
+    "amount": "764.70",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 2,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "A69019",
+    "expiry": "03/28",
+    "qty": "25",
+    "rate": "272.84",
+    "amount": "6138.90",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Volini Gel 30g",
+    "batch": "G70812",
+    "expiry": "06/28",
+    "qty": "12",
+    "rate": "151.33",
+    "amount": "1634.36",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Methyl Prednisolone Tablets IP 4mg",
+    "batch": "B2508249B",
+    "expiry": "07/27",
+    "qty": "10",
+    "rate": "176.34",
+    "amount": "1587.06",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 5,
+    "product": "Glimepiride Tablets 2mg",
+    "batch": "BU3221",
+    "expiry": "10/27",
+    "qty": "25",
+    "rate": "341.19",
+    "amount": "8103.26",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Atorvastatin Tablets 10mg",
+    "batch": "CO6260",
+    "expiry": "04/27",
+    "qty": "50",
+    "rate": "216.11",
+    "amount": "10805.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Volini Gel 30g",
+    "batch": "KI5846",
+    "expiry": "08/28",
+    "qty": "12",
+    "rate": "345.98",
+    "amount": "3736.58",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Metronidazole Tablets 400mg",
+    "batch": "755984",
+    "expiry": "04/27",
+    "qty": "25",
+    "rate": "254.67",
+    "amount": "6366.75",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Atorvastatin Tablets 10mg",
+    "batch": "216269",
+    "expiry": "01/28",
+    "qty": "50",
+    "rate": "172.82",
+    "amount": "7776.90",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_011.jpg": {
+  "layout": 6,
+  "level": "poor",
+  "distributor": "PLACEHOLDER DRUG LINES",
+  "bill_no": "E741/011",
+  "bill_date": "26/10/2026",
+  "total": "36299.04",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Augmentin 625 Duo",
+    "batch": "BK3666",
+    "expiry": "Mar-27",
+    "qty": "20",
+    "rate": "42.40",
+    "amount": "848.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Electral Powder 21.8g",
+    "batch": "UKA78073",
+    "expiry": "Feb-29",
+    "qty": "20",
+    "rate": "22.55",
+    "amount": "451.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Enoxaparin Injection 40mg",
+    "batch": "X66800",
+    "expiry": "Apr-29",
+    "qty": "12",
+    "rate": "253.40",
+    "amount": "3040.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Hydroxyzine Tablets 25mg",
+    "batch": "YQE11010",
+    "expiry": "Jan-27",
+    "qty": "50+1",
+    "rate": "266.23",
+    "amount": "13311.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "UF3018",
+    "expiry": "Jan-27",
+    "qty": "50",
+    "rate": "74.81",
+    "amount": "3740.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Rabeprazole Tablets 20mg",
+    "batch": "BKT39A83",
+    "expiry": "Nov-29",
+    "qty": "12",
+    "rate": "288.68",
+    "amount": "3464.16",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Glimepiride Tablets IP",
+    "batch": "5NG001",
+    "expiry": "Dec-27",
+    "qty": "25+1",
+    "rate": "188.34",
+    "amount": "4708.50",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 8,
+    "product": "Prednisolone Tablets 10mg",
+    "batch": "QW-49542",
+    "expiry": "Jul-28",
+    "qty": "20",
+    "rate": "106.13",
+    "amount": "2122.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Omeprazole Capsules 20mg",
+    "batch": "BU-76266",
+    "expiry": "Sep-27",
+    "qty": "50",
+    "rate": "48.67",
+    "amount": "2433.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Pantoprazole for Injection IP",
+    "batch": "D25JR138A",
+    "expiry": "Nov-27",
+    "qty": "12",
+    "rate": "181.54",
+    "amount": "2178.48",
+    "failed": true,
+    "kind": "failed"
+   }
+  ]
+ },
+ "test_012.jpg": {
+  "layout": 7,
+  "level": "poor",
+  "distributor": "EXAMPLE PHARMA AGENCIES",
+  "bill_no": "E388/012",
+  "bill_date": "08/11/2026",
+  "total": "26362.40",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Augmentin 625 Duo",
+    "batch": "YC-92018",
+    "expiry": "12/28",
+    "qty": "12",
+    "rate": "59.40",
+    "amount": "712.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Becosules Capsules",
+    "batch": "L50S938",
+    "expiry": "11/27",
+    "qty": "100",
+    "rate": "54.65",
+    "amount": "5465.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Enoxaparin Injection 40mg",
+    "batch": "DU-49646",
+    "expiry": "07/28",
+    "qty": "5",
+    "rate": "276.56",
+    "amount": "1382.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "T92J535",
+    "expiry": "03/28",
+    "qty": "25",
+    "rate": "164.25",
+    "amount": "4106.25",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Loperamide Hydrochloride Tablets IP 2 mg",
+    "batch": "34L26013",
+    "expiry": "02/29",
+    "qty": "25",
+    "rate": "344.46",
+    "amount": "8611.50",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 6,
+    "product": "Iron with Folic Acid Syrup IP",
+    "batch": "IFIS25025",
+    "expiry": "04/27",
+    "qty": "5",
+    "rate": "337.91",
+    "amount": "1689.55",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 7,
+    "product": "Diclofenac Injection 3ml",
+    "batch": "KUX39159",
+    "expiry": "02/29",
+    "qty": "25",
+    "rate": "175.78",
+    "amount": "4394.50",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_013.jpg": {
+  "layout": 2,
+  "level": "bad",
+  "distributor": "FICTION MEDICARE DISTRIBUTORS",
+  "bill_no": "E481/013",
+  "bill_date": "23/11/2026",
+  "total": "134343.20",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Cefixime Dispersible Tablets I.P.",
+    "batch": "PYITL003",
+    "expiry": "04/27",
+    "qty": "50",
+    "rate": "186.08",
+    "amount": "9304.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 2,
+    "product": "Promethazine Injection IP",
+    "batch": "HLI511G",
+    "expiry": "06/27",
+    "qty": "100",
+    "rate": "301.33",
+    "amount": "30133.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 3,
+    "product": "Amlodipine Tablets 5mg",
+    "batch": "Z56874",
+    "expiry": "05/29",
+    "qty": "50",
+    "rate": "295.24",
+    "amount": "14762.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Nifedipine Sustained Release Tablets IP 10 mg",
+    "batch": "T258809",
+    "expiry": "07/27",
+    "qty": "25",
+    "rate": "268.96",
+    "amount": "6724.00",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 5,
+    "product": "Omeprazole Capsules 20mg",
+    "batch": "ODD68M95",
+    "expiry": "01/27",
+    "qty": "12",
+    "rate": "220.55",
+    "amount": "2646.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Atorvastatin Tablets 10mg",
+    "batch": "QT-69577",
+    "expiry": "03/27",
+    "qty": "30",
+    "rate": "18.60",
+    "amount": "558.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Furosemide Tablets 40mg",
+    "batch": "708643",
+    "expiry": "05/29",
+    "qty": "30",
+    "rate": "165.81",
+    "amount": "4974.30",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Becosules Capsules",
+    "batch": "3682V",
+    "expiry": "12/29",
+    "qty": "100",
+    "rate": "364.83",
+    "amount": "36483.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Diclofenac Injection 3ml",
+    "batch": "058621",
+    "expiry": "05/28",
+    "qty": "100",
+    "rate": "189.44",
+    "amount": "18944.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "5158B",
+    "expiry": "02/28",
+    "qty": "25",
+    "rate": "136.68",
+    "amount": "3417.00",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_014.jpg": {
+  "layout": 3,
+  "level": "bad",
+  "distributor": "FICTION MEDICARE DISTRIBUTORS",
+  "bill_no": "E532/014",
+  "bill_date": "20/12/2026",
+  "total": "92303.54",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Ceftriaxone Injection 1g",
+    "batch": "PW9876",
+    "expiry": "Jul-28",
+    "qty": "20+2",
+    "rate": "321.65",
+    "amount": "6433.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Azithromycin Oral Suspension 100 ml",
+    "batch": "26243",
+    "expiry": "Jun-27",
+    "qty": "25",
+    "rate": "236.30",
+    "amount": "5907.50",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 3,
+    "product": "Folic Acid Tablets IP 5 mg",
+    "batch": "T60098",
+    "expiry": "Feb-28",
+    "qty": "50+1",
+    "rate": "111.19",
+    "amount": "5559.50",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Combiflam Tab",
+    "batch": "JXJ67Z70",
+    "expiry": "May-28",
+    "qty": "5+2",
+    "rate": "133.68",
+    "amount": "668.40",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Thyronorm 50mcg",
+    "batch": "TY-28467",
+    "expiry": "Jul-27",
+    "qty": "5",
+    "rate": "130.58",
+    "amount": "652.90",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Electral Powder 21.8g",
+    "batch": "R66T703",
+    "expiry": "Jun-29",
+    "qty": "100+2",
+    "rate": "202.79",
+    "amount": "20279.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "KGR03238",
+    "expiry": "Oct-28",
+    "qty": "100+1",
+    "rate": "159.67",
+    "amount": "15967.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Atorvastatin Tablets 10mg",
+    "batch": "JSX76P38",
+    "expiry": "Nov-27",
+    "qty": "12+2",
+    "rate": "295.36",
+    "amount": "3544.32",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Furosemide Tablets 40mg",
+    "batch": "RPZ09K90",
+    "expiry": "Aug-27",
+    "qty": "12",
+    "rate": "175.66",
+    "amount": "2107.92",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "2439G",
+    "expiry": "Jul-29",
+    "qty": "100+1",
+    "rate": "311.84",
+    "amount": "31184.00",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_015.jpg": {
+  "layout": 4,
+  "level": "bad",
+  "distributor": "SPECIMEN MEDICAL STORES",
+  "bill_no": "E269/015",
+  "bill_date": "08/11/2026",
+  "total": "50940.80",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Becosules Capsules",
+    "batch": "028087",
+    "expiry": "11/2028",
+    "qty": "25",
+    "rate": "26.87",
+    "amount": "671.75",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Dolo 650 Tab",
+    "batch": "499686",
+    "expiry": "09/2028",
+    "qty": "30",
+    "rate": "231.03",
+    "amount": "6930.90",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Volini Gel 30g",
+    "batch": "RW7430",
+    "expiry": "01/2029",
+    "qty": "20",
+    "rate": "61.52",
+    "amount": "1230.40",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Metoclopramide Injection BP",
+    "batch": "4EC038092",
+    "expiry": "07/2027",
+    "qty": "30",
+    "rate": "279.04",
+    "amount": "8371.20",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 5,
+    "product": "Furosemide Tablets 40mg",
+    "batch": "E28L113",
+    "expiry": "06/2029",
+    "qty": "25",
+    "rate": "43.97",
+    "amount": "1099.25",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Combiflam Tab",
+    "batch": "W47781",
+    "expiry": "04/2029",
+    "qty": "50",
+    "rate": "364.96",
+    "amount": "18248.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "8790U",
+    "expiry": "06/2029",
+    "qty": "30",
+    "rate": "320.26",
+    "amount": "9607.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Montelukast Tablets 10mg",
+    "batch": "2383W",
+    "expiry": "04/2029",
+    "qty": "25",
+    "rate": "191.26",
+    "amount": "4781.50",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_016.jpg": {
+  "layout": 5,
+  "level": "bad",
+  "distributor": "DUMMY SURGICAL AND PHARMA",
+  "bill_no": "E517/016",
+  "bill_date": "17/10/2026",
+  "total": "66525.36",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Insulin Glargine 100IU",
+    "batch": "172768",
+    "expiry": "02/29",
+    "qty": "30",
+    "rate": "173.51",
+    "amount": "5205.30",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Combiflam Tab",
+    "batch": "A66T727",
+    "expiry": "12/27",
+    "qty": "10",
+    "rate": "98.00",
+    "amount": "980.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Telmisartan Tablets 40mg",
+    "batch": "T98195",
+    "expiry": "03/27",
+    "qty": "12",
+    "rate": "182.88",
+    "amount": "2084.83",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Montelukast Tablets 10mg",
+    "batch": "V42U875",
+    "expiry": "01/27",
+    "qty": "30",
+    "rate": "361.43",
+    "amount": "10842.90",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "M70J361",
+    "expiry": "07/29",
+    "qty": "20",
+    "rate": "156.87",
+    "amount": "2980.53",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Ecosprin 75 Tab",
+    "batch": "HU-72791",
+    "expiry": "01/28",
+    "qty": "12",
+    "rate": "127.90",
+    "amount": "1534.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Levocetirizine Tablets IP",
+    "batch": "PGT252392G",
+    "expiry": "08/27",
+    "qty": "30",
+    "rate": "244.44",
+    "amount": "6599.88",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 8,
+    "product": "Combiflam Tab",
+    "batch": "KH-47410",
+    "expiry": "07/28",
+    "qty": "50",
+    "rate": "313.13",
+    "amount": "14873.68",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "HHD57X69",
+    "expiry": "08/27",
+    "qty": "50",
+    "rate": "215.57",
+    "amount": "9700.65",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Etoricoxib Tablets IP",
+    "batch": "CPT250212",
+    "expiry": "01/27",
+    "qty": "20",
+    "rate": "280.80",
+    "amount": "5054.40",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 11,
+    "product": "Phenytoin Sodium Tablets I.P 100 mg",
+    "batch": "T01268980",
+    "expiry": "12/27",
+    "qty": "12",
+    "rate": "291.71",
+    "amount": "3500.52",
+    "failed": false,
+    "kind": "decoy"
+   }
+  ]
+ },
+ "test_017.jpg": {
+  "layout": 6,
+  "level": "bad",
+  "distributor": "SPECIMEN MEDICAL STORES",
+  "bill_no": "E350/017",
+  "bill_date": "20/11/2026",
+  "total": "68238.80",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Furosemide Tablets 40mg",
+    "batch": "F43280",
+    "expiry": "Jun-29",
+    "qty": "20",
+    "rate": "160.15",
+    "amount": "3203.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Insulin Glargine 100IU",
+    "batch": "7739E",
+    "expiry": "Oct-27",
+    "qty": "30+2",
+    "rate": "300.91",
+    "amount": "9027.30",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "PME56E15",
+    "expiry": "Jan-28",
+    "qty": "5+2",
+    "rate": "315.98",
+    "amount": "1579.90",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Ascoril LS Syrup",
+    "batch": "CFI49M82",
+    "expiry": "May-28",
+    "qty": "20+1",
+    "rate": "367.08",
+    "amount": "7341.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Rabeprazole Tablets 20mg",
+    "batch": "845440",
+    "expiry": "Feb-27",
+    "qty": "50",
+    "rate": "389.07",
+    "amount": "19453.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Dolo 650 Tab",
+    "batch": "1207R",
+    "expiry": "Nov-29",
+    "qty": "20+1",
+    "rate": "323.35",
+    "amount": "6467.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "3% Sodium Chloride Injection USP",
+    "batch": "G25B016",
+    "expiry": "Jan-27",
+    "qty": "50",
+    "rate": "81.40",
+    "amount": "4070.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 8,
+    "product": "Augmentin 625 Duo",
+    "batch": "VSX59D14",
+    "expiry": "Nov-29",
+    "qty": "50+1",
+    "rate": "341.93",
+    "amount": "17096.50",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_018.jpg": {
+  "layout": 7,
+  "level": "bad",
+  "distributor": "DUMMY SURGICAL AND PHARMA",
+  "bill_no": "E763/018",
+  "bill_date": "06/12/2026",
+  "total": "57882.86",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Prednisolone Tablets 10mg",
+    "batch": "WW8151",
+    "expiry": "07/27",
+    "qty": "25",
+    "rate": "215.19",
+    "amount": "5379.75",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Insulin Glargine 100IU",
+    "batch": "OK-61807",
+    "expiry": "01/29",
+    "qty": "20",
+    "rate": "152.81",
+    "amount": "3056.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Metronidazole Tablets 400mg",
+    "batch": "694375",
+    "expiry": "06/27",
+    "qty": "30",
+    "rate": "350.32",
+    "amount": "10509.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Ecosprin 75 Tab",
+    "batch": "V22A317",
+    "expiry": "12/29",
+    "qty": "12",
+    "rate": "296.79",
+    "amount": "3561.48",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Augmentin 625 Duo",
+    "batch": "W01R035",
+    "expiry": "05/27",
+    "qty": "12",
+    "rate": "106.49",
+    "amount": "1277.88",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Rosuvastatin Tablets 10mg",
+    "batch": "PYH73M12",
+    "expiry": "06/29",
+    "qty": "100",
+    "rate": "138.23",
+    "amount": "13823.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Paracetamol Tablets IP 500 mg",
+    "batch": "PAK783",
+    "expiry": "09/27",
+    "qty": "5",
+    "rate": "377.77",
+    "amount": "1888.85",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 8,
+    "product": "Paracetamol Tablets IP 650 mg,",
+    "batch": "CAAL75019",
+    "expiry": "03/28",
+    "qty": "50",
+    "rate": "212.13",
+    "amount": "10606.50",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 9,
+    "product": "Electral Powder 21.8g",
+    "batch": "STP95241",
+    "expiry": "05/28",
+    "qty": "20",
+    "rate": "388.98",
+    "amount": "7779.60",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_019.jpg": {
+  "layout": 2,
+  "level": "fair",
+  "distributor": "FICTION MEDICARE DISTRIBUTORS",
+  "bill_no": "E650/019",
+  "bill_date": "20/10/2026",
+  "total": "101714.29",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Prednisolone Tablets 10mg",
+    "batch": "CD7367",
+    "expiry": "11/27",
+    "qty": "5",
+    "rate": "141.03",
+    "amount": "705.15",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Thyronorm 50mcg",
+    "batch": "3941R",
+    "expiry": "05/27",
+    "qty": "50",
+    "rate": "362.68",
+    "amount": "18134.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Rosuvastatin Tablets 10mg",
+    "batch": "TQL97K07",
+    "expiry": "12/27",
+    "qty": "30",
+    "rate": "90.45",
+    "amount": "2713.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Furosemide Tablets 40mg",
+    "batch": "U20O102",
+    "expiry": "08/28",
+    "qty": "100",
+    "rate": "312.69",
+    "amount": "31269.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Pantoprazole Tablets 40mg",
+    "batch": "NIQ92318",
+    "expiry": "05/27",
+    "qty": "5",
+    "rate": "135.94",
+    "amount": "679.70",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "U54298",
+    "expiry": "01/28",
+    "qty": "50",
+    "rate": "257.73",
+    "amount": "12886.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Vildagliptin Tablets IP 50mg",
+    "batch": "VL25028",
+    "expiry": "05/27",
+    "qty": "100",
+    "rate": "201.79",
+    "amount": "20179.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 8,
+    "product": "Buprenorphine and Naloxone Sublingual Tablets I.P",
+    "batch": "P577506",
+    "expiry": "07/28",
+    "qty": "30",
+    "rate": "76.54",
+    "amount": "2296.20",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 9,
+    "product": "Aceclofenac, Paracetamol & Serratiopeptidase Tablets",
+    "batch": "MDT4458",
+    "expiry": "08/27",
+    "qty": "5",
+    "rate": "327.86",
+    "amount": "1639.30",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 10,
+    "product": "Ciprofloxacin Tablets 500mg",
+    "batch": "W74019",
+    "expiry": "12/28",
+    "qty": "30",
+    "rate": "212.28",
+    "amount": "6368.40",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_020.jpg": {
+  "layout": 3,
+  "level": "fair",
+  "distributor": "FICTION MEDICARE DISTRIBUTORS",
+  "bill_no": "E397/020",
+  "bill_date": "18/12/2026",
+  "total": "52119.40",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Hydroxyzine Tablets 25mg",
+    "batch": "FH-73334",
+    "expiry": "May-29",
+    "qty": "30+2",
+    "rate": "271.32",
+    "amount": "8139.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Ciprofloxacin Tablets 500mg",
+    "batch": "FTH67I22",
+    "expiry": "Aug-27",
+    "qty": "50+2",
+    "rate": "174.88",
+    "amount": "8744.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Telmisartan Tablets 40mg",
+    "batch": "ZMU16629",
+    "expiry": "Jul-28",
+    "qty": "50",
+    "rate": "258.46",
+    "amount": "12923.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Telmisartan Tablets 40mg",
+    "batch": "YBE81R85",
+    "expiry": "Jul-28",
+    "qty": "20",
+    "rate": "233.72",
+    "amount": "4674.40",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "9064D",
+    "expiry": "Sep-28",
+    "qty": "10+2",
+    "rate": "113.91",
+    "amount": "1139.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Urja Urbpro Capsule",
+    "batch": "URJA702",
+    "expiry": "Apr-29",
+    "qty": "100+1",
+    "rate": "151.45",
+    "amount": "15145.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 7,
+    "product": "Furosemide Tablets 40mg",
+    "batch": "5388W",
+    "expiry": "Apr-28",
+    "qty": "5",
+    "rate": "270.86",
+    "amount": "1354.30",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_021.jpg": {
+  "layout": 4,
+  "level": "fair",
+  "distributor": "SPECIMEN MEDICAL STORES",
+  "bill_no": "E811/021",
+  "bill_date": "13/10/2026",
+  "total": "38103.10",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Rosuvastatin Tablets 10mg",
+    "batch": "S74N521",
+    "expiry": "12/2027",
+    "qty": "5",
+    "rate": "137.05",
+    "amount": "685.25",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Liv 52 Tab",
+    "batch": "4016S",
+    "expiry": "09/2027",
+    "qty": "30",
+    "rate": "377.76",
+    "amount": "11332.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "393232",
+    "expiry": "07/2027",
+    "qty": "5",
+    "rate": "165.14",
+    "amount": "825.70",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Amlodipine Tablets 5mg",
+    "batch": "GFM19491",
+    "expiry": "12/2028",
+    "qty": "20",
+    "rate": "128.69",
+    "amount": "2573.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Glimpiride Tablets I.P. 2 MG.",
+    "batch": "SGYT134",
+    "expiry": "02/2027",
+    "qty": "50",
+    "rate": "186.33",
+    "amount": "9316.50",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 6,
+    "product": "Zincovit Tab",
+    "batch": "GZP54P71",
+    "expiry": "03/2029",
+    "qty": "10",
+    "rate": "47.38",
+    "amount": "473.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "MP-19100",
+    "expiry": "07/2029",
+    "qty": "25",
+    "rate": "35.63",
+    "amount": "890.75",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Dolo 650 Tab",
+    "batch": "5848G",
+    "expiry": "03/2029",
+    "qty": "30",
+    "rate": "313.45",
+    "amount": "9403.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Ceftriaxone Injection 1g",
+    "batch": "V97W056",
+    "expiry": "06/2028",
+    "qty": "25",
+    "rate": "104.04",
+    "amount": "2601.00",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_022.jpg": {
+  "layout": 5,
+  "level": "fair",
+  "distributor": "PLACEHOLDER DRUG LINES",
+  "bill_no": "E563/022",
+  "bill_date": "12/11/2026",
+  "total": "64104.58",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Hydroxyzine HCl IP /BP",
+    "batch": "225084009",
+    "expiry": "07/27",
+    "qty": "100",
+    "rate": "313.62",
+    "amount": "28225.80",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 2,
+    "product": "Aceclofenac Tablets IP 100 mg",
+    "batch": "GAC55",
+    "expiry": "12/27",
+    "qty": "20",
+    "rate": "188.35",
+    "amount": "3767.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 3,
+    "product": "Zincovit Tab",
+    "batch": "XB-89732",
+    "expiry": "02/28",
+    "qty": "25",
+    "rate": "31.94",
+    "amount": "798.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Prednisolone Tablets 10mg",
+    "batch": "895245",
+    "expiry": "12/29",
+    "qty": "10",
+    "rate": "202.73",
+    "amount": "2027.30",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Cefixime Tablets 200mg",
+    "batch": "H30F152",
+    "expiry": "03/27",
+    "qty": "50",
+    "rate": "334.98",
+    "amount": "15074.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Metronidazole Tablets 400mg",
+    "batch": "DS-56164",
+    "expiry": "05/29",
+    "qty": "10",
+    "rate": "119.72",
+    "amount": "1077.48",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Thyronorm 50mcg",
+    "batch": "881076",
+    "expiry": "03/27",
+    "qty": "30",
+    "rate": "336.06",
+    "amount": "10081.80",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_023.jpg": {
+  "layout": 6,
+  "level": "fair",
+  "distributor": "MOCK HEALTHCARE TRADERS",
+  "bill_no": "E920/023",
+  "bill_date": "13/11/2026",
+  "total": "72661.60",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Furosemide Tablets 40mg",
+    "batch": "UH-03864",
+    "expiry": "Nov-28",
+    "qty": "100",
+    "rate": "310.27",
+    "amount": "31027.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Liv 52 Tab",
+    "batch": "CR-33773",
+    "expiry": "Apr-29",
+    "qty": "12",
+    "rate": "264.65",
+    "amount": "3175.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Ascoril LS Syrup",
+    "batch": "FGT25L58",
+    "expiry": "May-27",
+    "qty": "50+2",
+    "rate": "267.09",
+    "amount": "13354.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Combiflam Tab",
+    "batch": "B80543",
+    "expiry": "Mar-29",
+    "qty": "20+1",
+    "rate": "306.35",
+    "amount": "6127.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Clopidogrel & Aspirin Tablets",
+    "batch": "GT31923C",
+    "expiry": "Jan-28",
+    "qty": "50",
+    "rate": "157.37",
+    "amount": "7868.50",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 6,
+    "product": "Pantoprazole Tablets 40mg",
+    "batch": "QBU87U27",
+    "expiry": "Aug-28",
+    "qty": "25",
+    "rate": "81.63",
+    "amount": "2040.75",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Becosules Capsules",
+    "batch": "LZ6262",
+    "expiry": "Jan-28",
+    "qty": "5+2",
+    "rate": "310.27",
+    "amount": "1551.35",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Cefixime Tablets 200mg",
+    "batch": "DJ-90687",
+    "expiry": "Nov-28",
+    "qty": "10",
+    "rate": "88.07",
+    "amount": "880.70",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Montelukast Tablets 10mg",
+    "batch": "S52630",
+    "expiry": "Feb-29",
+    "qty": "50+2",
+    "rate": "132.72",
+    "amount": "6636.00",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_024.jpg": {
+  "layout": 7,
+  "level": "fair",
+  "distributor": "EXAMPLE PHARMA AGENCIES",
+  "bill_no": "E875/024",
+  "bill_date": "21/12/2026",
+  "total": "58855.74",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Ecosprin 75 Tab",
+    "batch": "R65732",
+    "expiry": "08/28",
+    "qty": "30",
+    "rate": "126.73",
+    "amount": "3801.90",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Montelukast Tablets 10mg",
+    "batch": "PFS56965",
+    "expiry": "01/29",
+    "qty": "30",
+    "rate": "376.96",
+    "amount": "11308.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Itraconazole Capsule IP 200 mg",
+    "batch": "IG25045",
+    "expiry": "05/27",
+    "qty": "12",
+    "rate": "109.67",
+    "amount": "1316.04",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Thyronorm 50mcg",
+    "batch": "F55145",
+    "expiry": "11/29",
+    "qty": "30",
+    "rate": "116.38",
+    "amount": "3491.40",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Ibuprofen Tablets IP 400 mg",
+    "batch": "IBPT1002",
+    "expiry": "06/27",
+    "qty": "25",
+    "rate": "189.79",
+    "amount": "4744.75",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 6,
+    "product": "Liv 52 Tab",
+    "batch": "WG9868",
+    "expiry": "07/29",
+    "qty": "100",
+    "rate": "292.09",
+    "amount": "29209.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Rosuvastatin Tablets 10mg",
+    "batch": "673080",
+    "expiry": "04/27",
+    "qty": "10",
+    "rate": "132.01",
+    "amount": "1320.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Liv 52 Tab",
+    "batch": "QB0993",
+    "expiry": "02/27",
+    "qty": "25",
+    "rate": "146.55",
+    "amount": "3663.75",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_025.jpg": {
+  "layout": 2,
+  "level": "poor",
+  "distributor": "DUMMY SURGICAL AND PHARMA",
+  "bill_no": "E281/025",
+  "bill_date": "24/10/2026",
+  "total": "41381.74",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Ciprofloxacin Tablets 500mg",
+    "batch": "SIV89015",
+    "expiry": "01/28",
+    "qty": "12",
+    "rate": "54.84",
+    "amount": "658.08",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Furosemide Tablets 40mg",
+    "batch": "NVY85031",
+    "expiry": "09/29",
+    "qty": "50",
+    "rate": "155.00",
+    "amount": "7750.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Ciprofloxacin Tablets 500mg",
+    "batch": "H66O125",
+    "expiry": "12/27",
+    "qty": "5",
+    "rate": "264.26",
+    "amount": "1321.30",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Prednisolone Tablets 10mg",
+    "batch": "M00U584",
+    "expiry": "10/29",
+    "qty": "20",
+    "rate": "281.84",
+    "amount": "5636.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Pantoprazole Mouth Dissolving Tablets 20 mg",
+    "batch": "18254947A",
+    "expiry": "11/27",
+    "qty": "25",
+    "rate": "153.18",
+    "amount": "3829.50",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 6,
+    "product": "Amlodipine Tablets 5mg",
+    "batch": "EUS33C64",
+    "expiry": "11/29",
+    "qty": "50",
+    "rate": "379.40",
+    "amount": "18970.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Dolo 650 Tab",
+    "batch": "4017T",
+    "expiry": "08/27",
+    "qty": "5",
+    "rate": "249.10",
+    "amount": "1245.50",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_026.jpg": {
+  "layout": 3,
+  "level": "poor",
+  "distributor": "FICTION MEDICARE DISTRIBUTORS",
+  "bill_no": "E414/026",
+  "bill_date": "26/12/2026",
+  "total": "75310.40",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Aceclofenac & Paracetamol Tablets",
+    "batch": "T2601006A",
+    "expiry": "Dec-28",
+    "qty": "100",
+    "rate": "259.62",
+    "amount": "25962.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 2,
+    "product": "Ondansetron Injection IP-2mg/ml",
+    "batch": "TON102",
+    "expiry": "Oct-27",
+    "qty": "100",
+    "rate": "226.01",
+    "amount": "22601.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 3,
+    "product": "Omeprazole Capsules 20mg",
+    "batch": "QPD35979",
+    "expiry": "Oct-27",
+    "qty": "20",
+    "rate": "169.61",
+    "amount": "3392.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "QOA12Z29",
+    "expiry": "Mar-29",
+    "qty": "30+1",
+    "rate": "222.66",
+    "amount": "6679.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Prednisolone Tablets 10mg",
+    "batch": "LNO86D07",
+    "expiry": "Jan-29",
+    "qty": "10",
+    "rate": "97.56",
+    "amount": "975.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Thyronorm 50mcg",
+    "batch": "WCM10N12",
+    "expiry": "Nov-28",
+    "qty": "10",
+    "rate": "241.72",
+    "amount": "2417.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Ascoril LS Syrup",
+    "batch": "414078",
+    "expiry": "Sep-28",
+    "qty": "20",
+    "rate": "349.24",
+    "amount": "6984.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Diclofenac Injection 3ml",
+    "batch": "F59B598",
+    "expiry": "Apr-28",
+    "qty": "5+1",
+    "rate": "377.64",
+    "amount": "1888.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Ciprofloxacin Tablets 500mg",
+    "batch": "UQR92G10",
+    "expiry": "Aug-28",
+    "qty": "30+1",
+    "rate": "12.07",
+    "amount": "362.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Ecosprin 75 Tab",
+    "batch": "WF-38160",
+    "expiry": "Feb-29",
+    "qty": "25+1",
+    "rate": "161.90",
+    "amount": "4047.50",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_027.jpg": {
+  "layout": 4,
+  "level": "poor",
+  "distributor": "SPECIMEN MEDICAL STORES",
+  "bill_no": "E901/027",
+  "bill_date": "02/12/2026",
+  "total": "79746.66",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "L19B454",
+    "expiry": "10/2028",
+    "qty": "30",
+    "rate": "265.00",
+    "amount": "7950.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Ciprofloxacin Tablets 500mg",
+    "batch": "WB4325",
+    "expiry": "04/2029",
+    "qty": "100",
+    "rate": "65.22",
+    "amount": "6522.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Diclofenac Injection 3ml",
+    "batch": "MNI27J41",
+    "expiry": "04/2028",
+    "qty": "12",
+    "rate": "84.53",
+    "amount": "1014.36",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Becosules Capsules",
+    "batch": "8128L",
+    "expiry": "09/2028",
+    "qty": "50",
+    "rate": "297.34",
+    "amount": "14867.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Ceftriaxone Injection 1g",
+    "batch": "U34Z721",
+    "expiry": "09/2027",
+    "qty": "10",
+    "rate": "89.83",
+    "amount": "898.30",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Combiflam Tab",
+    "batch": "W34I977",
+    "expiry": "03/2027",
+    "qty": "10",
+    "rate": "306.61",
+    "amount": "3066.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Insulin Glargine 100IU",
+    "batch": "MPM61740",
+    "expiry": "11/2028",
+    "qty": "30",
+    "rate": "242.33",
+    "amount": "7269.90",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Levosalbutamol, Guaiphenesin & Ambroxol Hcl Syrup",
+    "batch": "UFL250378L",
+    "expiry": "03/2027",
+    "qty": "100",
+    "rate": "381.59",
+    "amount": "38159.00",
+    "failed": true,
+    "kind": "failed"
+   }
+  ]
+ },
+ "test_028.jpg": {
+  "layout": 5,
+  "level": "poor",
+  "distributor": "EXAMPLE PHARMA AGENCIES",
+  "bill_no": "E775/028",
+  "bill_date": "08/10/2026",
+  "total": "26693.89",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Oral Rehydration Salts IP",
+    "batch": "P750228",
+    "expiry": "04/27",
+    "qty": "5",
+    "rate": "226.51",
+    "amount": "1075.92",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 2,
+    "product": "Omeprazole Capsules 20mg",
+    "batch": "GZN25693",
+    "expiry": "12/27",
+    "qty": "5",
+    "rate": "212.64",
+    "amount": "1063.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Thyronorm 50mcg",
+    "batch": "5346W",
+    "expiry": "01/28",
+    "qty": "30",
+    "rate": "363.30",
+    "amount": "10354.05",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Combiflam Tab",
+    "batch": "QY-58940",
+    "expiry": "02/27",
+    "qty": "30",
+    "rate": "187.63",
+    "amount": "5628.90",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Hydroxyzine Tablets 25mg",
+    "batch": "TP-31074",
+    "expiry": "02/28",
+    "qty": "5",
+    "rate": "214.78",
+    "amount": "1020.21",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Hydroxyzine HCl IP /BP",
+    "batch": "225004015",
+    "expiry": "08/27",
+    "qty": "12",
+    "rate": "221.71",
+    "amount": "2394.47",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 7,
+    "product": "Omeprazole Capsules 20mg",
+    "batch": "ATI72466",
+    "expiry": "06/28",
+    "qty": "100",
+    "rate": "38.86",
+    "amount": "3886.00",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_029.jpg": {
+  "layout": 6,
+  "level": "poor",
+  "distributor": "SPECIMEN MEDICAL STORES",
+  "bill_no": "E347/029",
+  "bill_date": "09/11/2026",
+  "total": "32595.71",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Telmisartan Tablets 40mg",
+    "batch": "SES17396",
+    "expiry": "Feb-29",
+    "qty": "20",
+    "rate": "37.18",
+    "amount": "743.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Rabeprazole Tablets 20mg",
+    "batch": "143513",
+    "expiry": "Sep-28",
+    "qty": "12",
+    "rate": "347.84",
+    "amount": "4174.08",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Liv 52 Tab",
+    "batch": "RY-70623",
+    "expiry": "Nov-27",
+    "qty": "5",
+    "rate": "380.43",
+    "amount": "1902.15",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Furosemide Tablets 40mg",
+    "batch": "1217E",
+    "expiry": "Sep-29",
+    "qty": "50",
+    "rate": "270.51",
+    "amount": "13525.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Nitrazepam Tablets I.P. 10 mg. (Nitravet-10)",
+    "batch": "AXI28003P",
+    "expiry": "Feb-28",
+    "qty": "25+1",
+    "rate": "257.28",
+    "amount": "6432.00",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 6,
+    "product": "Amlodipine Tablets 5mg",
+    "batch": "Q74P141",
+    "expiry": "Jan-27",
+    "qty": "30",
+    "rate": "78.17",
+    "amount": "2345.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Levetiracetam Tablets IP 500 mg",
+    "batch": "ABT6731",
+    "expiry": "Jun-28",
+    "qty": "12",
+    "rate": "289.44",
+    "amount": "3473.28",
+    "failed": true,
+    "kind": "failed"
+   }
+  ]
+ },
+ "test_030.jpg": {
+  "layout": 7,
+  "level": "poor",
+  "distributor": "PLACEHOLDER DRUG LINES",
+  "bill_no": "E952/030",
+  "bill_date": "08/10/2026",
+  "total": "19933.88",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Ecosprin 75 Tab",
+    "batch": "JQ2793",
+    "expiry": "03/28",
+    "qty": "12",
+    "rate": "61.78",
+    "amount": "741.36",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Metoprolol Succinate Prolonged-release Tablets IP",
+    "batch": "MER2135D",
+    "expiry": "06/27",
+    "qty": "10",
+    "rate": "21.86",
+    "amount": "218.60",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 3,
+    "product": "Ciprofloxacin Tablets 500mg",
+    "batch": "0794S",
+    "expiry": "11/27",
+    "qty": "12",
+    "rate": "301.39",
+    "amount": "3616.68",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Hydroxyzine Tablets 25mg",
+    "batch": "V68U058",
+    "expiry": "04/27",
+    "qty": "12",
+    "rate": "30.92",
+    "amount": "371.04",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Prednisolone Tablets 10mg",
+    "batch": "VVL66V46",
+    "expiry": "11/28",
+    "qty": "10",
+    "rate": "77.65",
+    "amount": "776.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Dolo 650 Tab",
+    "batch": "166452",
+    "expiry": "09/29",
+    "qty": "50",
+    "rate": "266.61",
+    "amount": "13330.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Augmentin 625 Duo",
+    "batch": "XTW02V45",
+    "expiry": "05/28",
+    "qty": "5",
+    "rate": "175.84",
+    "amount": "879.20",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_031.jpg": {
+  "layout": 2,
+  "level": "bad",
+  "distributor": "FICTION MEDICARE DISTRIBUTORS",
+  "bill_no": "E287/031",
+  "bill_date": "13/12/2026",
+  "total": "60344.55",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Omeprazole Capsules 20mg",
+    "batch": "IXS25W72",
+    "expiry": "10/28",
+    "qty": "100",
+    "rate": "356.16",
+    "amount": "35616.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Cefixime Tablets 200mg",
+    "batch": "4528S",
+    "expiry": "04/29",
+    "qty": "30",
+    "rate": "73.00",
+    "amount": "2190.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Diclofenac Injection 3ml",
+    "batch": "0597Z",
+    "expiry": "03/28",
+    "qty": "12",
+    "rate": "304.60",
+    "amount": "3655.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Telmisartan Tablets 40mg",
+    "batch": "N46B931",
+    "expiry": "12/27",
+    "qty": "30",
+    "rate": "321.67",
+    "amount": "9650.10",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Thyronorm 50mcg",
+    "batch": "728852",
+    "expiry": "09/28",
+    "qty": "30",
+    "rate": "10.52",
+    "amount": "315.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Telmisartan Tablets IP 40 MG",
+    "batch": "493TTF001",
+    "expiry": "06/27",
+    "qty": "12",
+    "rate": "367.00",
+    "amount": "4404.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 7,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "RQ7213",
+    "expiry": "02/29",
+    "qty": "5",
+    "rate": "328.02",
+    "amount": "1640.10",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_032.jpg": {
+  "layout": 3,
+  "level": "bad",
+  "distributor": "SPECIMEN MEDICAL STORES",
+  "bill_no": "E496/032",
+  "bill_date": "10/12/2026",
+  "total": "44854.36",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Folic Acid Tablets IP",
+    "batch": "FTV25002",
+    "expiry": "Feb-27",
+    "qty": "20+2",
+    "rate": "246.39",
+    "amount": "4927.80",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 2,
+    "product": "Electral Powder 21.8g",
+    "batch": "295923",
+    "expiry": "Dec-29",
+    "qty": "100",
+    "rate": "21.53",
+    "amount": "2153.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Paracetamol Tablets IP 500 mg",
+    "batch": "PAK825",
+    "expiry": "Dec-27",
+    "qty": "30",
+    "rate": "31.56",
+    "amount": "946.80",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 4,
+    "product": "Dolo 650 Tab",
+    "batch": "COD34938",
+    "expiry": "Apr-27",
+    "qty": "12",
+    "rate": "186.78",
+    "amount": "2241.36",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Becosules Capsules",
+    "batch": "1278O",
+    "expiry": "Apr-28",
+    "qty": "20+1",
+    "rate": "211.67",
+    "amount": "4233.40",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Pantoprazole Tablets 40mg",
+    "batch": "418953",
+    "expiry": "Oct-27",
+    "qty": "10",
+    "rate": "339.79",
+    "amount": "3397.90",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Pantoprazole Tablets 40mg",
+    "batch": "GVP40V09",
+    "expiry": "Jul-28",
+    "qty": "30+1",
+    "rate": "293.85",
+    "amount": "8815.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Insulin Glargine 100IU",
+    "batch": "LP-51789",
+    "expiry": "Nov-27",
+    "qty": "50+2",
+    "rate": "128.54",
+    "amount": "6427.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 9,
+    "product": "Ceftriaxone Injection 1g",
+    "batch": "6783N",
+    "expiry": "Jan-29",
+    "qty": "20+1",
+    "rate": "199.73",
+    "amount": "3994.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 10,
+    "product": "Amlodipine Tablets 5mg",
+    "batch": "5165D",
+    "expiry": "Mar-27",
+    "qty": "10",
+    "rate": "253.65",
+    "amount": "2536.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 11,
+    "product": "Furosemide Tablets 40mg",
+    "batch": "C31131",
+    "expiry": "Nov-29",
+    "qty": "25",
+    "rate": "207.22",
+    "amount": "5180.50",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_033.jpg": {
+  "layout": 4,
+  "level": "bad",
+  "distributor": "MOCK HEALTHCARE TRADERS",
+  "bill_no": "E429/033",
+  "bill_date": "25/10/2026",
+  "total": "74750.05",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Bethanechol Chloride Tablets USP 25mg",
+    "batch": "T251976",
+    "expiry": "09/2027",
+    "qty": "100",
+    "rate": "265.05",
+    "amount": "26505.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 2,
+    "product": "TELMISARTAN TAB I.P. 40 MG.",
+    "batch": "GT2502",
+    "expiry": "02/2027",
+    "qty": "5",
+    "rate": "142.52",
+    "amount": "712.60",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 3,
+    "product": "Rosuvastatin Tablets 10mg",
+    "batch": "KI-13291",
+    "expiry": "05/2029",
+    "qty": "5",
+    "rate": "219.67",
+    "amount": "1098.35",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Sodium Bicarbonate Enteric Coated Tablets 500 mg",
+    "batch": "NPT6309A",
+    "expiry": "02/2028",
+    "qty": "25",
+    "rate": "121.90",
+    "amount": "3047.50",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 5,
+    "product": "Dolo 650 Tab",
+    "batch": "5117T",
+    "expiry": "10/2028",
+    "qty": "100",
+    "rate": "325.67",
+    "amount": "32567.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Ascoril LS Syrup",
+    "batch": "1196I",
+    "expiry": "10/2029",
+    "qty": "10",
+    "rate": "366.06",
+    "amount": "3660.60",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Hydroxyzine Tablets 25mg",
+    "batch": "2211K",
+    "expiry": "01/2027",
+    "qty": "20",
+    "rate": "319.14",
+    "amount": "6382.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Insulin Glargine 100IU",
+    "batch": "X42M183",
+    "expiry": "02/2029",
+    "qty": "20",
+    "rate": "38.81",
+    "amount": "776.20",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_034.jpg": {
+  "layout": 5,
+  "level": "bad",
+  "distributor": "EXAMPLE PHARMA AGENCIES",
+  "bill_no": "E814/034",
+  "bill_date": "03/11/2026",
+  "total": "81794.08",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Azithromycin Tablets 500mg",
+    "batch": "E94175",
+    "expiry": "12/28",
+    "qty": "50",
+    "rate": "41.22",
+    "amount": "2061.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Albendazole Tablets IP 400 mg",
+    "batch": "AAO7502",
+    "expiry": "03/27",
+    "qty": "30",
+    "rate": "356.14",
+    "amount": "10684.20",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 3,
+    "product": "Pantoprazole Tablets 40mg",
+    "batch": "7092M",
+    "expiry": "05/29",
+    "qty": "50",
+    "rate": "200.49",
+    "amount": "9022.05",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Diclofenac Injection 3ml",
+    "batch": "QV5659",
+    "expiry": "03/28",
+    "qty": "5",
+    "rate": "176.07",
+    "amount": "836.33",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Ascoril LS Syrup",
+    "batch": "N60494",
+    "expiry": "06/27",
+    "qty": "30",
+    "rate": "31.26",
+    "amount": "844.02",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Augmentin 625 Duo",
+    "batch": "039678",
+    "expiry": "02/29",
+    "qty": "50",
+    "rate": "146.00",
+    "amount": "7300.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Enoxaparin Injection 40mg",
+    "batch": "MCK84796",
+    "expiry": "05/28",
+    "qty": "10",
+    "rate": "65.62",
+    "amount": "623.39",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Indansetron Tablets IP",
+    "batch": "ONS124",
+    "expiry": "01/29",
+    "qty": "12",
+    "rate": "246.56",
+    "amount": "2810.78",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 9,
+    "product": "Rabeprazole Sodium Injection IP",
+    "batch": "MD25C11",
+    "expiry": "02/27",
+    "qty": "30",
+    "rate": "104.93",
+    "amount": "3147.90",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 10,
+    "product": "Pantoprazole Tablets 40mg",
+    "batch": "4722R",
+    "expiry": "10/29",
+    "qty": "100",
+    "rate": "172.37",
+    "amount": "15513.30",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 11,
+    "product": "Atorvastatin Tablets 10mg",
+    "batch": "133346",
+    "expiry": "06/27",
+    "qty": "50",
+    "rate": "386.87",
+    "amount": "17409.15",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 12,
+    "product": "Metronidazole Tablets 400mg",
+    "batch": "XA2831",
+    "expiry": "02/28",
+    "qty": "20",
+    "rate": "382.35",
+    "amount": "7647.00",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_035.jpg": {
+  "layout": 6,
+  "level": "bad",
+  "distributor": "MOCK HEALTHCARE TRADERS",
+  "bill_no": "E784/035",
+  "bill_date": "07/10/2026",
+  "total": "52494.42",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Sucralate & Oxetacaine suspension",
+    "batch": "BGL260620",
+    "expiry": "May-28",
+    "qty": "5+1",
+    "rate": "357.97",
+    "amount": "1789.85",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 2,
+    "product": "Hydroxyzine Tablets 25mg",
+    "batch": "1152E",
+    "expiry": "Sep-29",
+    "qty": "20",
+    "rate": "382.57",
+    "amount": "7651.40",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 3,
+    "product": "Dolo 650 Tab",
+    "batch": "G82A466",
+    "expiry": "Feb-28",
+    "qty": "12",
+    "rate": "326.34",
+    "amount": "3916.08",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Metronidazole Tablets 400mg",
+    "batch": "AI-40154",
+    "expiry": "Jul-28",
+    "qty": "30",
+    "rate": "169.15",
+    "amount": "5074.50",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Becosules Capsules",
+    "batch": "Z80484",
+    "expiry": "Apr-29",
+    "qty": "12+1",
+    "rate": "170.82",
+    "amount": "2049.84",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Ceftriaxone Injection 1g",
+    "batch": "3559R",
+    "expiry": "Mar-27",
+    "qty": "30",
+    "rate": "216.46",
+    "amount": "6493.80",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Montelukast Tablets 10mg",
+    "batch": "DNL31217",
+    "expiry": "Nov-28",
+    "qty": "100+2",
+    "rate": "245.75",
+    "amount": "24575.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 8,
+    "product": "Pantoprazole Tablets 40mg",
+    "batch": "TH4929",
+    "expiry": "Mar-28",
+    "qty": "5",
+    "rate": "188.79",
+    "amount": "943.95",
+    "failed": false,
+    "kind": "ok"
+   }
+  ]
+ },
+ "test_036.jpg": {
+  "layout": 7,
+  "level": "bad",
+  "distributor": "PLACEHOLDER DRUG LINES",
+  "bill_no": "E882/036",
+  "bill_date": "26/11/2026",
+  "total": "43437.65",
+  "rows": [
+   {
+    "sr": 1,
+    "product": "Glycomet GP 1 Tab",
+    "batch": "SDZ54K25",
+    "expiry": "02/27",
+    "qty": "10",
+    "rate": "365.42",
+    "amount": "3654.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 2,
+    "product": "Levosalbutamol, Ambroxol Hcl & Guaiphenesin Syrup",
+    "batch": "L25111",
+    "expiry": "02/28",
+    "qty": "100",
+    "rate": "157.40",
+    "amount": "15740.00",
+    "failed": false,
+    "kind": "decoy"
+   },
+   {
+    "sr": 3,
+    "product": "Rosuvastatin Tablets 10mg",
+    "batch": "OT-66327",
+    "expiry": "02/27",
+    "qty": "10",
+    "rate": "156.92",
+    "amount": "1569.20",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 4,
+    "product": "Glimepiride Tablets 2mg",
+    "batch": "3028Z",
+    "expiry": "08/29",
+    "qty": "25",
+    "rate": "263.60",
+    "amount": "6590.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 5,
+    "product": "Montelukast Tablets 10mg",
+    "batch": "EN6951",
+    "expiry": "12/27",
+    "qty": "5",
+    "rate": "100.53",
+    "amount": "502.65",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 6,
+    "product": "Augmentin 625 Duo",
+    "batch": "WVK26122",
+    "expiry": "05/28",
+    "qty": "20",
+    "rate": "265.40",
+    "amount": "5308.00",
+    "failed": false,
+    "kind": "ok"
+   },
+   {
+    "sr": 7,
+    "product": "Albendazole Tablets IP 400mg",
+    "batch": "LMT240917",
+    "expiry": "01/27",
+    "qty": "100",
+    "rate": "92.79",
+    "amount": "9279.00",
+    "failed": true,
+    "kind": "failed"
+   },
+   {
+    "sr": 8,
+    "product": "Amoxycillin & Potassium Clavulanate Tablets IP",
+    "batch": "JMT251014C",
+    "expiry": "03/27",
+    "qty": "5",
+    "rate": "158.92",
+    "amount": "794.60",
+    "failed": true,
+    "kind": "failed"
+   }
+  ]
+ }
+}

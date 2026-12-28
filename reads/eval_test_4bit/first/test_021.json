@@ -1,0 +1,25 @@
+{
+ "page": "test_021.jpg",
+ "sha": "005d31f9c9ce26955a3752ef2bc7ead6f55c4b65a89693e1ade82cc8b13b1273",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 36.65,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"SPECIMEN MEDICAL STORES\", \"bill_no\": \"E811/021\", \"bill_date\": \"13/10/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Rosuvastatin Tablets 10mg\", \"batch\": \"ABC\", \"expiry\": \"12/2027\", \"qty\": \"5\", \"rate\": \"137.05\", \"amount\": \"685.25\"}, {\"sr\": \"2\", \"product\": \"Liv 52 Tab\", \"batch\": \"SMP\", \"expiry\": \"09/2027\", \"qty\": \"30\", \"rate\": \"377.76\", \"amount\": \"11332.80\"}, {\"sr\": \"3\", \"product\": \"Glycomet GP 1 Tab\", \"batch\": \"XYZ\", \"expiry\": \"07/2027\", \"qty\": \"5\", \"rate\": \"165.14\", \"amount\": \"825.70\"}, {\"sr\": \"4\", \"product\": \"Amlodipine Tablets 5mg\", \"batch\": \"ABC\", \"expiry\": \"12/2028\", \"qty\": \"20\", \"rate\": \"128.69\", \"amount\": \"2573.80\"}, {\"sr\": \"5\", \"product\": \"Glimpiride Tablets I.P. 2 MG.\", \"batch\": \"SMP\", \"expiry\": \"02/2027\", \"qty\": \"50\", \"rate\": \"186.33\", \"amount\": \"9316.50\"}, {\"sr\": \"6\", \"product\": \"Zincovit Tab\", \"batch\": \"XYZ\", \"expiry\": \"03/2029\", \"qty\": \"10\", \"rate\": \"47.38\", \"amount\": \"473.80\"}, {\"sr\": \"7\", \"product\": \"Glycomet GP 1 Tab\", \"batch\": \"SMP\", \"expiry\": \"07/2029\", \"qty\": \"25\", \"rate\": \"35.63\", \"amount\": \"890.75\"}, {\"sr\": \"8\", \"product\": \"Dolo 650 Tab\", \"batch\": \"XYZ\", \"expiry\": \"03/2029\", \"qty\": \"30\", \"rate\": \"313.45\", \"amount\": \"9403.50\"}, {\"sr\": \"9\", \"product\": \"Ceftriaxone Injection 1g\", \"batch\": \"SMP\", \"expiry\": \"06/2028\", \"qty\": \"25\", \"rate\": \"104.04\", \"amount\": \"2601.00\"}], \"total\": \"38103.10\"}",
+   "seconds": 36.65,
+   "tokens_in": 2123,
+   "tokens_out": 566,
+   "size": [
+    1240,
+    823
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

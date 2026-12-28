@@ -1,0 +1,35 @@
+{
+ "page": "test_012.jpg",
+ "sha": "462508157f652c98ec1d34f6b98eac342b30c09d8dc877ad892b7626a342044f",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 18.12,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"YC-92818\", \"expiry\": \"12/28\"}, {\"sr\": \"2\", \"product\": \"Becosules Capsules\", \"batch\": \"L505938\", \"expiry\": \"11/27\"}, {\"sr\": \"3\", \"product\": \"Enoxaparin Injection 40mg\", \"batch\": \"DU-49646\", \"expiry\": \"07/28\"}, {\"sr\": \"4\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"T921J535\", \"expiry\": \"03/28\"}]",
+   "seconds": 9.1,
+   "tokens_in": 1309,
+   "tokens_out": 142,
+   "size": [
+    1800,
+    185
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Loperamide Hydrochloride Tablets IP 2 mg\", \"batch\": \"34L26013\", \"expiry\": \"02/29\"}, {\"sr\": \"6\", \"product\": \"Iron with Folic Acid Syrup IP\", \"batch\": \"IF1525025\", \"expiry\": \"04/27\"}, {\"sr\": \"7\", \"product\": \"Diclofenac Injection 3ml\", \"batch\": \"KUX39159\", \"expiry\": \"02/29\"}]",
+   "seconds": 7.63,
+   "tokens_in": 1309,
+   "tokens_out": 114,
+   "size": [
+    1800,
+    148
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

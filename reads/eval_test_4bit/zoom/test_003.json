@@ -1,0 +1,25 @@
+{
+ "page": "test_003.jpg",
+ "sha": "a69f1c0216f0b43cb72421c27244978a25cb9a645fd85bec7a87e365ad288a61",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 13.83,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Combiflam Tab\", \"batch\": \"ABC\", \"expiry\": \"07/2029\"}, {\"sr\": \"2\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"ABC\", \"expiry\": \"03/2028\"}, {\"sr\": \"3\", \"product\": \"Calcium & Vitamin D3 Tablets IP\", \"batch\": \"SMP\", \"expiry\": \"03/2027\"}, {\"sr\": \"4\", \"product\": \"Rabeprazole Tablets 20mg\", \"batch\": \"SMP\", \"expiry\": \"05/2027\"}, {\"sr\": \"5\", \"product\": \"Zincovit Tab\", \"batch\": \"XYZ\", \"expiry\": \"12/2027\"}, {\"sr\": \"6\", \"product\": \"Diclofenac Injection 3ml\", \"batch\": \"XYZ\", \"expiry\": \"06/2028\"}]",
+   "seconds": 12.35,
+   "tokens_in": 1309,
+   "tokens_out": 202,
+   "size": [
+    1800,
+    339
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "practice_005.jpg",
+ "sha": "6efe13e271b6115edec490f5c3ac2c33c414517974a85e970dab9b59b483f449",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 59.7,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"TRIAL DRUG HOUSE\",\n  \"bill_no\": \"P412/005\",\n  \"bill_date\": \"26/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Losartan Tablets 50mg\",\n      \"batch\": \"G373836\",\n      \"expiry\": \"09/27\",\n      \"qty\": \"100\",\n      \"rate\": \"294.52\",\n      \"amount\": \"29452.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Losartan Tablets 50mg\",\n      \"batch\": \"MW-95049\",\n      \"expiry\": \"05/28\",\n      \"qty\": \"10\",\n      \"rate\": \"271.11\",\n      \"amount\": \"2711.10\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Doxycycline Capsules 100mg\",\n      \"batch\": \"BGL07376\",\n      \"expiry\": \"05/27\",\n      \"qty\": \"10\",\n      \"rate\": \"305.06\",\n      \"amount\": \"3050.60\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Nurokind-LC Tab\",\n      \"batch\": \"Q11BZ30\",\n      \"expiry\": \"08/27\",\n      \"qty\": \"25\",\n      \"rate\": \"372.98\",\n      \"amount\": \"9324.50\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Betadine Ointment 20g\",\n      \"batch\": \"AER38287\",\n      \"expiry\": \"03/28\",\n      \"qty\": \"12\",\n      \"rate\": \"26.91\",\n      \"amount\": \"322.92\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Losartan Tablets 50mg\",\n      \"batch\": \"9801R\",\n      \"expiry\": \"05/27\",\n      \"qty\": \"25\",\n      \"rate\": \"148.37\",\n      \"amount\": \"3709.25\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Betadine Ointment 20g\",\n      \"batch\": \"KD-36006\",\n      \"expiry\": \"09/29\",\n      \"qty\": \"50\",\n      \"rate\": \"346.11\",\n      \"amount\": \"17305.50\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Dettol Antiseptic 250ml\",\n      \"batch\": \"U34410\",\n      \"expiry\": \"09/27\",\n      \"qty\": \"12\",\n      \"rate\": \"162.66\",\n      \"amount\": \"1951.92\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Glycerin IP\",\n      \"batch\": \"3FRG240054\",\n      \"expiry\": \"10/29\",\n      \"qty\": \"50\",\n      \"rate\": \"61.40\",\n      \"amount\": \"3070.00\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Pantoprazole Gastro-Resistant Tablets IP\",\n      \"batch\": \"DT2601014C\",\n      \"expiry\": \"12/27\",\n      \"qty\": \"20\",\n      \"rate\": \"26.90\",\n      \"amount\": \"538.00\"\n    }\n  ],\n  \"total\": \"71435.79\"\n}\n```",
+   "seconds": 59.68,
+   "tokens_in": 1793,
+   "tokens_out": 767,
+   "size": [
+    1000,
+    659
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

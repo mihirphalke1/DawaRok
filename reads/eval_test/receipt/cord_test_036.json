@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_036.jpg",
+ "sha": "d01a1be5ce3dac70b0ddddb246a17c32c077360cb00eee25b42a4dac7be13a8d",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 10.56,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"XXL Crispy Chicken\",\n      \"count\": 1,\n      \"price\": \"40,000\"\n    },\n    {\n      \"name\": \"- Sedang\",\n      \"count\": 1,\n      \"price\": \"0\"\n    }\n  ],\n  \"total\": \"40,000\"\n}\n```",
+   "seconds": 10.4,
+   "tokens_in": 2929,
+   "tokens_out": 81,
+   "size": [
+    1012,
+    1800
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

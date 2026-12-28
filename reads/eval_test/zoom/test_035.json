@@ -1,0 +1,35 @@
+{
+ "page": "test_035.jpg",
+ "sha": "e2c607c5e17b3f1b0a2fb6db915a3475c0d1a84e68bee901b7f9ad7983a1a180",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 29.65,
+ "parts": [
+  {
+   "raw": "```json\n[\n  {\n    \"sr\": \"1\",\n    \"product\": \"Sucralate & Osetacaine suspension\",\n    \"batch\": \"BCL260620\",\n    \"expiry\": \"May-28\"\n  },\n  {\n    \"sr\": \"2\",\n    \"product\": \"Hydroxyzine Tablets 25mg\",\n    \"batch\": \"1152E\",\n    \"expiry\": \"Sep-29\"\n  },\n  {\n    \"sr\": \"3\",\n    \"product\": \"Dolo 650 Tab\",\n    \"batch\": \"G82A466\",\n    \"expiry\": \"Feb-28\"\n  },\n  {\n    \"sr\": \"4\",\n    \"product\": \"Metronidazole Tablets 400mg\",\n    \"batch\": \"AI-40154\",\n    \"expiry\": \"Jul-28\"\n  }\n]\n```",
+   "seconds": 14.01,
+   "tokens_in": 1309,
+   "tokens_out": 180,
+   "size": [
+    1800,
+    215
+   ]
+  },
+  {
+   "raw": "```json\n[\n  {\n    \"sr\": \"5\",\n    \"product\": \"Becosules Capsules\",\n    \"batch\": \"ZB0484\",\n    \"expiry\": \"Apr-20\"\n  },\n  {\n    \"sr\": \"6\",\n    \"product\": \"Ceftriaxone Injection 1g\",\n    \"batch\": \"3559R\",\n    \"expiry\": \"Mar-27\"\n  },\n  {\n    \"sr\": \"7\",\n    \"product\": \"Montelukast Tablets 10mg\",\n    \"batch\": \"DNL31217\",\n    \"expiry\": \"Nov-26\"\n  },\n  {\n    \"sr\": \"8\",\n    \"product\": \"Pantoprazole Tablets 40mg\",\n    \"batch\": \"TH4020\",\n    \"expiry\": \"Mar-28\"\n  }\n]\n```",
+   "seconds": 14.08,
+   "tokens_in": 1309,
+   "tokens_out": 182,
+   "size": [
+    1800,
+    215
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "cord_validation_004.jpg",
+ "sha": "395a4aada020d241e38ab175c6b2c230897d0197b3e78a14a6de763ad192ea2a",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 5.0,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"BBQ Chicken\", \"count\": \"1\", \"price\": \"41,000\"}, {\"name\": \"Sedang\", \"count\": \"1\", \"price\": \"0\"}], \"total\": \"41,000\"}",
+   "seconds": 4.98,
+   "tokens_in": 1098,
+   "tokens_out": 55,
+   "size": [
+    576,
+    864
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

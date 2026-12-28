@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_015.jpg",
+ "sha": "f1cd67a7d67d04ba8d5b685553b1b5addbf2039d5954ab08c92139c0ad88a796",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 6.82,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Lemon Tea (L)\",\n      \"count\": \"1\",\n      \"price\": \"25.000\"\n    },\n    {\n      \"name\": \"Caramel Small\",\n      \"count\": \"1\",\n      \"price\": \"38.000\"\n    }\n  ],\n  \"total\": \"63.000\"\n}\n```",
+   "seconds": 6.81,
+   "tokens_in": 1098,
+   "tokens_out": 83,
+   "size": [
+    576,
+    864
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

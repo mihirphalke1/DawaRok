@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_020.jpg",
+ "sha": "6213439292eb4c2ad7e04afab6bb5bc7d1d5925d18dc392c36f233d394ca7c19",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 15.31,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"cashew nuts chkn\",\n      \"count\": \"1\",\n      \"price\": \"64,500\"\n    },\n    {\n      \"name\": \"garlic pepper beef\",\n      \"count\": \"1\",\n      \"price\": \"79,500\"\n    },\n    {\n      \"name\": \"red curry beef\",\n      \"count\": \"1\",\n      \"price\": \"69,500\"\n    },\n    {\n      \"name\": \"phad thai\",\n      \"count\": \"1\",\n      \"price\": \"64,500\"\n    },\n    {\n      \"name\": \"steamed rice\",\n      \"count\": \"4\",\n      \"price\": \"47,600\"\n    }\n  ],\n  \"total\": \"377,859\"\n}\n```",
+   "seconds": 15.31,
+   "tokens_in": 2074,
+   "tokens_out": 171,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

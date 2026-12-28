@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_005.jpg",
+ "sha": "0b63b666b54ea615d1d05733ee2c6fc24f20e1a6c77b333872fa80fff28b2c48",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 8.67,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"TRAD KY TOAST CARTE\",\n      \"count\": \"1.00\",\n      \"price\": \"28.182\"\n    }\n  ],\n  \"total\": \"31.000\"\n}\n```",
+   "seconds": 8.51,
+   "tokens_in": 2929,
+   "tokens_out": 58,
+   "size": [
+    1012,
+    1800
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

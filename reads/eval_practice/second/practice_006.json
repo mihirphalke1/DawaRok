@@ -1,0 +1,25 @@
+{
+ "page": "practice_006.jpg",
+ "sha": "4d786cbb6427f612df76b9c685a3a97225ce9f721ee66a85cf5118c08b2a4f2f",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 57.12,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"SAMPLE MEDICOS\",\n  \"bill_no\": \"F889/006\",\n  \"bill_date\": \"18/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Ibuprofen Tablets 400mg\",\n      \"batch\": \"573421\",\n      \"expiry\": \"11/2027\",\n      \"qty\": \"25\",\n      \"rate\": \"18.96\",\n      \"amount\": \"474.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Nurokind-LC Tab\",\n      \"batch\": \"234678\",\n      \"expiry\": \"07/2029\",\n      \"qty\": \"10\",\n      \"rate\": \"40.73\",\n      \"amount\": \"407.30\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Shelcal 500 Tab\",\n      \"batch\": \"DMP68M61\",\n      \"expiry\": \"05/2027\",\n      \"qty\": \"12\",\n      \"rate\": \"378.06\",\n      \"amount\": \"4536.72\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Doxycycline Capsules 100mg\",\n      \"batch\": \"LV7361\",\n      \"expiry\": \"06/2028\",\n      \"qty\": \"50\",\n      \"rate\": \"20.80\",\n      \"amount\": \"249.60\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Aceclofenac and Paracetamol\",\n      \"batch\": \"T254109\",\n      \"expiry\": \"10/2027\",\n      \"qty\": \"25\",\n      \"rate\": \"231.22\",\n      \"amount\": \"6936.60\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Lenotriptine Dispersible Tablets 18 12 mg\",\n      \"batch\": \"RECEIVED\",\n      \"expiry\": \"07/2027\",\n      \"qty\": \"25\",\n      \"rate\": \"113.72\",\n      \"amount\": \"2700.85\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Norformin Tablets 500mg\",\n      \"batch\": \"0047155\",\n      \"expiry\": \"05/2027\",\n      \"qty\": \"25\",\n      \"rate\": \"341.51\",\n      \"amount\": \"8537.75\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Cetirizine Tablets 10mg\",\n      \"batch\": \"P67M382\",\n      \"expiry\": \"02/2027\",\n      \"qty\": \"50\",\n      \"rate\": \"30.48\",\n      \"amount\": \"2271.60\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Cetirizine Tablets 10mg\",\n      \"batch\": \"HA2915\",\n      \"expiry\": \"09/2028\",\n      \"qty\": \"50\",\n      \"rate\": \"324.58\",\n      \"amount\": \"15417.35\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Nurokind-LC Tab\",\n      \"batch\": \"BO-05747\",\n      \"expiry\": \"08/2027\",\n      \"qty\": \"50\",\n      \"rate\": \"209.26\",\n      \"amount\": \"9416.70\"\n    }\n  ],\n  \"total\": \"50948.67\"\n}\n```",
+   "seconds": 57.1,
+   "tokens_in": 1363,
+   "tokens_out": 771,
+   "size": [
+    1000,
+    628
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

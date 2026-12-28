@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_047.jpg",
+ "sha": "568bd64dc2b183936b66699327edb7f74878d6a6fed434f920945f55a1015c9b",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 12.24,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"COPIA 1 /GB\",\n      \"count\": 1,\n      \"price\": \"45,000.00\"\n    },\n    {\n      \"name\": \"PLASTIC BAG RED CENTRAL SI\",\n      \"count\": 1,\n      \"price\": \"0.00\"\n    },\n    {\n      \"name\": \"COPIA 1 /GB\",\n      \"count\": 1,\n      \"price\": \"18,000.00\"\n    }\n  ],\n  \"total\": \"63,000.00\"\n}\n```",
+   "seconds": 12.24,
+   "tokens_in": 2074,
+   "tokens_out": 130,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

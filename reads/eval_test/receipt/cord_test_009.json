@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_009.jpg",
+ "sha": "0411c4d9beb9be65165fdb70c2b60f8bbf9035cc9661be2b8d4c73bbfcff7972",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 4.97,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"items\": [\n    {\n      \"name\": \"Bumbu Kaldu Ayam 1\",\n      \"count\": 1,\n      \"price\": \"36000\"\n    }\n  ],\n  \"total\": \"14000\"\n}\n```",
+   "seconds": 4.97,
+   "tokens_in": 1098,
+   "tokens_out": 56,
+   "size": [
+    576,
+    864
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

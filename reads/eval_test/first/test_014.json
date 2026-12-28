@@ -1,0 +1,25 @@
+{
+ "page": "test_014.jpg",
+ "sha": "50029bcd11797e977f55882fcf59c3489e8a54247de1e16681f333985f664947",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 60.7,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"FICTION MEDICARE DISTRIBUTORS\",\n  \"bill_no\": \"E532/014\",\n  \"bill_date\": \"20/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Ceftriaxone Injection 1g\",\n      \"batch\": \"F09876\",\n      \"expiry\": \"Jul-28\",\n      \"qty\": \"20+2\",\n      \"rate\": \"321.65\",\n      \"amount\": \"6433.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Azithromycin Oral Suspension 100 ml\",\n      \"batch\": \"F6243\",\n      \"expiry\": \"Jun-27\",\n      \"qty\": \"25\",\n      \"rate\": \"236.30\",\n      \"amount\": \"5907.50\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Folic Acid Tablets IP 5 mg\",\n      \"batch\": \"T60098\",\n      \"expiry\": \"Feb-28\",\n      \"qty\": \"50+1\",\n      \"rate\": \"111.19\",\n      \"amount\": \"5559.50\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Combiflam Tab\",\n      \"batch\": \"JKJ67E70\",\n      \"expiry\": \"May-28\",\n      \"qty\": \"5+2\",\n      \"rate\": \"133.68\",\n      \"amount\": \"668.40\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Thyronorm 50mcg\",\n      \"batch\": \"TY-28467\",\n      \"expiry\": \"Jul-27\",\n      \"qty\": \"5\",\n      \"rate\": \"130.58\",\n      \"amount\": \"652.90\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Electral Powder 21.8g\",\n      \"batch\": \"F66703\",\n      \"expiry\": \"Jun-28\",\n      \"qty\": \"100+2\",\n      \"rate\": \"202.19\",\n      \"amount\": \"20279.00\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Glycomet GP 1 Tab\",\n      \"batch\": \"FGR1239\",\n      \"expiry\": \"Oct-28\",\n      \"qty\": \"100+1\",\n      \"rate\": \"159.67\",\n      \"amount\": \"15967.00\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Atorvastatin Tablets 10mg\",\n      \"batch\": \"FJX76F38\",\n      \"expiry\": \"Nov-27\",\n      \"qty\": \"12+2\",\n      \"rate\": \"295.36\",\n      \"amount\": \"3544.32\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Purosemide Tablets 40mg\",\n      \"batch\": \"RP600K30\",\n      \"expiry\": \"Aug-27\",\n      \"qty\": \"12\",\n      \"rate\": \"175.66\",\n      \"amount\": \"2107.92\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Azithromycin Tablets 500mg\",\n      \"batch\": \"2439G\",\n      \"expiry\": \"Jul-29\",\n      \"qty\": \"100+1\",\n      \"rate\": \"311.84\",\n      \"amount\": \"31184.00\"\n    }\n  ],\n  \"total\": \"92303.54\"\n}\n```",
+   "seconds": 60.7,
+   "tokens_in": 1793,
+   "tokens_out": 781,
+   "size": [
+    1000,
+    667
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,35 @@
+{
+ "page": "test_020.jpg",
+ "sha": "9a1c51356ce84ba922b53703d333f5c51d8f72fdb6b4bf96c432e3deb274f473",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 18.4,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Hydroxyzine Tablets 25mg\", \"batch\": \"FH-73334\", \"expiry\": \"May-29\"}, {\"sr\": \"2\", \"product\": \"Ciprofloxacin Tablets 500mg\", \"batch\": \"FTH67122\", \"expiry\": \"Aug-27\"}, {\"sr\": \"3\", \"product\": \"Telmisartan Tablets 40mg\", \"batch\": \"ZMU16629\", \"expiry\": \"Jul-28\"}, {\"sr\": \"4\", \"product\": \"Telmisartan Tablets 40mg\", \"batch\": \"YBE81R85\", \"expiry\": \"Jul-28\"}]",
+   "seconds": 9.56,
+   "tokens_in": 1309,
+   "tokens_out": 150,
+   "size": [
+    1800,
+    189
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"5\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"9064D\", \"expiry\": \"Sep-28\"}, {\"sr\": \"6\", \"product\": \"Urja Urbpro Capsule\", \"batch\": \"URJA702\", \"expiry\": \"Apr-29\"}, {\"sr\": \"7\", \"product\": \"Furosemide Tablets 40mg\", \"batch\": \"5388W\", \"expiry\": \"Apr-28\"}]",
+   "seconds": 7.25,
+   "tokens_in": 1309,
+   "tokens_out": 106,
+   "size": [
+    1800,
+    150
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

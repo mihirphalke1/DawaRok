@@ -1,0 +1,25 @@
+{
+ "page": "test_023.jpg",
+ "sha": "aeb75ee5d290a6cb26c7eb76a4f0596acbfcb9abda6ef2a99831a9559c046bf7",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 37.9,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"MOCK HEALTHCARE TRADERS\", \"bill_no\": \"E920/023\", \"bill_date\": \"13/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Furosemide Tablets 40mg\", \"batch\": \"UH-03864\", \"expiry\": \"Nov-28\", \"qty\": \"100\", \"rate\": \"310.27\", \"amount\": \"31027.00\"}, {\"sr\": \"2\", \"product\": \"Liv 52 Tab\", \"batch\": \"CR-33773\", \"expiry\": \"Apr-29\", \"qty\": \"12\", \"rate\": \"264.65\", \"amount\": \"3175.80\"}, {\"sr\": \"3\", \"product\": \"Ascort LS Syrup\", \"batch\": \"FGT25LS8\", \"expiry\": \"May-27\", \"qty\": \"50+2\", \"rate\": \"267.09\", \"amount\": \"13354.50\"}, {\"sr\": \"4\", \"product\": \"Combiflam Tab\", \"batch\": \"B80543\", \"expiry\": \"Mar-29\", \"qty\": \"20+1\", \"rate\": \"306.35\", \"amount\": \"6127.00\"}, {\"sr\": \"5\", \"product\": \"Clopidogrel & Aspirin Tablets\", \"batch\": \"GT31923C\", \"expiry\": \"Jan-28\", \"qty\": \"50\", \"rate\": \"157.37\", \"amount\": \"7868.50\"}, {\"sr\": \"6\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"QBU87U27\", \"expiry\": \"Aug-28\", \"qty\": \"25\", \"rate\": \"81.63\", \"amount\": \"2040.75\"}, {\"sr\": \"7\", \"product\": \"Becosules Capsules\", \"batch\": \"LZ6262\", \"expiry\": \"Jan-28\", \"qty\": \"5+2\", \"rate\": \"310.27\", \"amount\": \"1551.35\"}, {\"sr\": \"8\", \"product\": \"Cefixime Tablets 200mg\", \"batch\": \"DJ-90687\", \"expiry\": \"Nov-28\", \"qty\": \"10\", \"rate\": \"88.07\", \"amount\": \"880.70\"}, {\"sr\": \"9\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"S52630\", \"expiry\": \"Feb-29\", \"qty\": \"50+2\", \"rate\": \"132.72\", \"amount\": \"6636.00\"}], \"total\": \"72661.60\"}",
+   "seconds": 37.9,
+   "tokens_in": 2123,
+   "tokens_out": 586,
+   "size": [
+    1240,
+    779
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

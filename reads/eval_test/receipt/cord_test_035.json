@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_035.jpg",
+ "sha": "453a4ad5aadf63b2a7efdfa0915d45fd72c426254ab8f7c84d5621d56445794c",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 10.97,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"TWIST DONUT\", \"count\": \"2\", \"price\": \"18,000\"}, {\"name\": \"BANANA DONUT\", \"count\": \"1\", \"price\": \"11,000\"}, {\"name\": \"CREAMCHEESE BREAD\", \"count\": \"1\", \"price\": \"13,000\"}, {\"name\": \"FRANKFRUT SAUSAGE ROLL\", \"count\": \"1\", \"price\": \"12,000\"}], \"total\": \"54,000\"}",
+   "seconds": 10.96,
+   "tokens_in": 2074,
+   "tokens_out": 113,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

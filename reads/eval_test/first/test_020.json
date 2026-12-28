@@ -1,0 +1,25 @@
+{
+ "page": "test_020.jpg",
+ "sha": "9a1c51356ce84ba922b53703d333f5c51d8f72fdb6b4bf96c432e3deb274f473",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 45.91,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"FICTION MEDICARE DISTRIBUTORS\",\n  \"bill_no\": \"E397/020\",\n  \"bill_date\": \"18/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Hydroxyzine Tablets 25mg\",\n      \"batch\": \"FH-73334\",\n      \"expiry\": \"May-29\",\n      \"qty\": \"30+2\",\n      \"rate\": \"271.32\",\n      \"amount\": \"8139.60\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Ciprofloxacin Tablets 500mg\",\n      \"batch\": \"FTH67122\",\n      \"expiry\": \"Aug-27\",\n      \"qty\": \"50+2\",\n      \"rate\": \"174.88\",\n      \"amount\": \"8744.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Telmisartan Tablets 40mg\",\n      \"batch\": \"ZMU16629\",\n      \"expiry\": \"Jul-28\",\n      \"qty\": \"50\",\n      \"rate\": \"258.46\",\n      \"amount\": \"12923.00\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Telmisartan Tablets 40mg\",\n      \"batch\": \"YBE81R85\",\n      \"expiry\": \"Jul-28\",\n      \"qty\": \"20\",\n      \"rate\": \"233.72\",\n      \"amount\": \"4674.40\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Azithromycin Tablets 500mg\",\n      \"batch\": \"9064D\",\n      \"expiry\": \"Sep-28\",\n      \"qty\": \"10+2\",\n      \"rate\": \"113.91\",\n      \"amount\": \"1139.10\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Urja Urbpro Capsule\",\n      \"batch\": \"URJA702\",\n      \"expiry\": \"Apr-29\",\n      \"qty\": \"100+1\",\n      \"rate\": \"151.45\",\n      \"amount\": \"15145.00\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Furosemide Tablets 40mg\",\n      \"batch\": \"5388W\",\n      \"expiry\": \"Apr-28\",\n      \"qty\": \"5\",\n      \"rate\": \"270.86\",\n      \"amount\": \"1354.30\"\n    }\n  ],\n  \"total\": \"52119.40\"\n}\n```",
+   "seconds": 45.9,
+   "tokens_in": 2123,
+   "tokens_out": 567,
+   "size": [
+    1240,
+    747
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

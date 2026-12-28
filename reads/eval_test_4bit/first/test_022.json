@@ -1,0 +1,25 @@
+{
+ "page": "test_022.jpg",
+ "sha": "0709d7bb223c911896fe5d66b6c2d5633de1228ea0cf639235255a6aa993ba68",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 30.1,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"Sample Hospital Store\", \"bill_no\": \"E563/022\", \"bill_date\": \"12/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Hydroxyzine HCl IP /BP\", \"batch\": \"225084009\", \"expiry\": \"07/27\", \"qty\": \"100\", \"rate\": \"313.62\", \"amount\": \"28225.80\"}, {\"sr\": \"2\", \"product\": \"Aceclofenac Tablets IP 100 mg\", \"batch\": \"GAC55\", \"expiry\": \"12/27\", \"qty\": \"20\", \"rate\": \"188.35\", \"amount\": \"3767.00\"}, {\"sr\": \"3\", \"product\": \"Zincovit Tab\", \"batch\": \"XB-89732\", \"expiry\": \"02/28\", \"qty\": \"25\", \"rate\": \"31.94\", \"amount\": \"798.50\"}, {\"sr\": \"4\", \"product\": \"Prednisolone Tablets 10mg\", \"batch\": \"895245\", \"expiry\": \"12/29\", \"qty\": \"10\", \"rate\": \"202.73\", \"amount\": \"2027.30\"}, {\"sr\": \"5\", \"product\": \"Cefixime Tablets 200mg\", \"batch\": \"H30F152\", \"expiry\": \"03/27\", \"qty\": \"50\", \"rate\": \"334.98\", \"amount\": \"15074.10\"}, {\"sr\": \"6\", \"product\": \"Metronidazole Tablets 400mg\", \"batch\": \"DS-56164\", \"expiry\": \"05/29\", \"qty\": \"10\", \"rate\": \"119.72\", \"amount\": \"1077.48\"}, {\"sr\": \"7\", \"product\": \"Thyronorm 50mcg\", \"batch\": \"881076\", \"expiry\": \"03/27\", \"qty\": \"30\", \"rate\": \"336.06\", \"amount\": \"10081.80\"}], \"total\": \"64104.58\"}",
+   "seconds": 30.1,
+   "tokens_in": 2123,
+   "tokens_out": 459,
+   "size": [
+    1240,
+    797
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

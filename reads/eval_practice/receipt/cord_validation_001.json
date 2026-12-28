@@ -1,0 +1,25 @@
+{
+ "page": "cord_validation_001.jpg",
+ "sha": "945e505a3416b7578abeed11ad6a112b6600b24816dfb75bddbc369000b1eef9",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 7.09,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"Kopi Susu Kolonel\", \"count\": \"1\", \"price\": \"23.000\"}], \"total\": \"23.000\"}",
+   "seconds": 7.08,
+   "tokens_in": 2929,
+   "tokens_out": 39,
+   "size": [
+    1108,
+    1478
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

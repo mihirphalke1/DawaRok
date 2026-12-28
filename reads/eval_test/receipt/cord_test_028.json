@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_028.jpg",
+ "sha": "d94cc999dbef6b8384afd158cf4757b4df2bd8fadfc8ba4f077b618dc9c32dc0",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 10.68,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"SAMGYOPSAL\", \"count\": \"2\", \"price\": \"194,000\"}, {\"name\": \"SUL LUNG TANG\", \"count\": \"1\", \"price\": \"75,000\"}, {\"name\": \"MAKOLI\", \"count\": \"1\", \"price\": \"100,000\"}], \"total\": \"426,195\"}",
+   "seconds": 10.67,
+   "tokens_in": 2929,
+   "tokens_out": 84,
+   "size": [
+    1152,
+    1728
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

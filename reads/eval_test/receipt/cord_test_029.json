@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_029.jpg",
+ "sha": "1f065c268473d727282005e57441c55c3249afe0da54f3bc08823d0cbe730610",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 18.17,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"COLD OCHA\", \"count\": \"1\", \"price\": \"10,909\"}, {\"name\": \"BCA PROMO\", \"count\": \"1\", \"price\": \"54,455\"}, {\"name\": \"I-ABURA UDON SPICY\", \"count\": \"1\", \"price\": \"0\"}, {\"name\": \"I-KAKE UDON\", \"count\": \"1\", \"price\": \"0\"}, {\"name\": \"SKEWERED SHUMAI\", \"count\": \"1\", \"price\": \"12,727\"}, {\"name\": \"SKEWERED TOFU ROLL\", \"count\": \"1\", \"price\": \"12,727\"}, {\"name\": \"EBI TEMPURA\", \"count\": \"1\", \"price\": \"13,636\"}, {\"name\": \"KITSUNE UDON (KIDS)\", \"count\": \"1\", \"price\": \"28,182\"}], \"total\": \"145,900\"}",
+   "seconds": 18.17,
+   "tokens_in": 2074,
+   "tokens_out": 209,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

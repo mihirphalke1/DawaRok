@@ -1,0 +1,35 @@
+{
+ "page": "test_016.jpg",
+ "sha": "4bfc1fb7779304f4393923a5a9014768d70291d9c86d21860d9b2c19dc146d78",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 32.43,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Insulin Glargine 100IU\", \"batch\": \"172768\", \"expiry\": \"02/29\"}, {\"sr\": \"2\", \"product\": \"Combiflam Tab\", \"batch\": \"A667727\", \"expiry\": \"12/27\"}, {\"sr\": \"3\", \"product\": \"Teimisartan Tablets 40mg\", \"batch\": \"T98195\", \"expiry\": \"03/27\"}, {\"sr\": \"4\", \"product\": \"Montelukast Tablets 10mg\", \"batch\": \"V42U875\", \"expiry\": \"01/27\"}, {\"sr\": \"5\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"M70J361\", \"expiry\": \"07/29\"}, {\"sr\": \"6\", \"product\": \"Ecosprin 75 Tab\", \"batch\": \"HU-72791\", \"expiry\": \"01/28\"}]",
+   "seconds": 16.24,
+   "tokens_in": 1309,
+   "tokens_out": 211,
+   "size": [
+    1800,
+    280
+   ]
+  },
+  {
+   "raw": "[{\"sr\": \"7\", \"product\": \"Levocetirizine Tablets IP\", \"batch\": \"PGT252392G\", \"expiry\": \"08/27\"}, {\"sr\": \"8\", \"product\": \"Comiflam Tab\", \"batch\": \"KH-47410\", \"expiry\": \"07/28\"}, {\"sr\": \"9\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"HHD57X69\", \"expiry\": \"08/27\"}, {\"sr\": \"10\", \"product\": \"Etoricoxib Tablets IP\", \"batch\": \"CPT250212\", \"expiry\": \"01/27\"}, {\"sr\": \"11\", \"product\": \"Phenytoin Sodium Tablets IP 100 mg\", \"batch\": \"T01268980\", \"expiry\": \"12/27\"}]",
+   "seconds": 14.22,
+   "tokens_in": 1309,
+   "tokens_out": 183,
+   "size": [
+    1800,
+    240
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

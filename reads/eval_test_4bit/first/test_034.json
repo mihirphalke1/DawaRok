@@ -1,0 +1,25 @@
+{
+ "page": "test_034.jpg",
+ "sha": "5a2d8bb244b4385b5622da0bb0c8ae0a9b85bf92f163a3d8a9e4973e61b20b9c",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 45.92,
+ "parts": [
+  {
+   "raw": "{\"doc_type\": \"purchase_bill\", \"distributor\": \"EXAMPLE PHARMA AGENCIES\", \"bill_no\": \"E814/034\", \"bill_date\": \"03/11/2026\", \"rows\": [{\"sr\": \"1\", \"product\": \"Azithromycin Tablets 500mg\", \"batch\": \"E94175\", \"expiry\": \"12/28\", \"qty\": \"50\", \"rate\": \"50.60\", \"amount\": \"2061.00\"}, {\"sr\": \"2\", \"product\": \"Albendazole Tablets IP 400 mg\", \"batch\": \"AA07502\", \"expiry\": \"03/27\", \"qty\": \"30\", \"rate\": \"492.72\", \"amount\": \"10684.20\"}, {\"sr\": \"3\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"7092M\", \"expiry\": \"05/29\", \"qty\": \"50\", \"rate\": \"281.43\", \"amount\": \"9022.05\"}, {\"sr\": \"4\", \"product\": \"Diclofenac Injection 3ml\", \"batch\": \"QV5659\", \"expiry\": \"03/28\", \"qty\": \"5\", \"rate\": \"223.86\", \"amount\": \"836.33\"}, {\"sr\": \"5\", \"product\": \"Ascoril LS Syrup\", \"batch\": \"N60494\", \"expiry\": \"06/27\", \"qty\": \"30\", \"rate\": \"42.05\", \"amount\": \"844.02\"}, {\"sr\": \"6\", \"product\": \"Augmentin 625 Duo\", \"batch\": \"039678\", \"expiry\": \"02/29\", \"qty\": \"50\", \"rate\": \"200.88\", \"amount\": \"10040.00\"}, {\"sr\": \"7\", \"product\": \"Enoxaparin Injection 40mg\", \"batch\": \"MCK84796\", \"expiry\": \"05/28\", \"qty\": \"10\", \"rate\": \"81.54\", \"amount\": \"623.39\"}, {\"sr\": \"8\", \"product\": \"Indansetron Tablets IP\", \"batch\": \"ONS124\", \"expiry\": \"01/29\", \"qty\": \"12\", \"rate\": \"246.56\", \"amount\": \"2810.78\"}, {\"sr\": \"9\", \"product\": \"Rabeprazole Sodium Injection IP\", \"batch\": \"MD25C11\", \"expiry\": \"10/29\", \"qty\": \"30\", \"rate\": \"141.85\", \"amount\": \"3147.90\"}, {\"sr\": \"10\", \"product\": \"Pantoprazole Tablets 40mg\", \"batch\": \"4722R\", \"expiry\": \"06/27\", \"qty\": \"100\", \"rate\": \"253.68\", \"amount\": \"15513.30\"}, {\"sr\": \"11\", \"product\": \"Atorvastatin Tablets 10mg\", \"batch\": \"133346\", \"expiry\": \"02/28\", \"qty\": \"50\", \"rate\": \"542.98\", \"amount\": \"17409.15\"}, {\"sr\": \"12\", \"product\": \"Metronidazole Tablets 400mg\", \"batch\": \"XA2831\", \"expiry\": \"02/28\", \"qty\": \"20\", \"rate\": \"565.89\", \"amount\": \"7647.00\"}], \"total\": \"81794.08\"}",
+   "seconds": 45.92,
+   "tokens_in": 1793,
+   "tokens_out": 748,
+   "size": [
+    1000,
+    757
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

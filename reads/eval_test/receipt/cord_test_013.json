@@ -1,0 +1,25 @@
+{
+ "page": "cord_test_013.jpg",
+ "sha": "ca4bf89562b3f55c2c91968ca221a629e48386744a5322596d9c7345648ada13",
+ "prompt": "0097ddba69d5730b",
+ "pass": "receipt",
+ "seconds": 7.19,
+ "parts": [
+  {
+   "raw": "{\"items\": [{\"name\": \"BASO KUH\", \"count\": \"1\", \"price\": \"43.636\"}, {\"name\": \"A.MINERAL GELAS\", \"count\": \"1\", \"price\": \"3.000\"}], \"total\": \"52.000\"}",
+   "seconds": 7.19,
+   "tokens_in": 2074,
+   "tokens_out": 63,
+   "size": [
+    864,
+    1296
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,25 @@
+{
+ "page": "practice_001.jpg",
+ "sha": "4ac9626962f4d378ddb77c27aa244d481d698acb9c9e51593d1f0aecf0c9a427",
+ "prompt": "7f4e2809969f142a",
+ "pass": "first",
+ "seconds": 63.09,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"TRIAL DRUG HOUSE\",\n  \"bill_no\": \"P360/001\",\n  \"bill_date\": \"01/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Doxycycline Capsules 100mg\",\n      \"batch\": \"QVH22Y35\",\n      \"expiry\": \"05/29\",\n      \"qty\": \"12\",\n      \"rate\": \"160.42\",\n      \"amount\": \"1925.04\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Salbutamol Inhaler 100mcg\",\n      \"batch\": \"DS-00456\",\n      \"expiry\": \"06/28\",\n      \"qty\": \"30\",\n      \"rate\": \"229.78\",\n      \"amount\": \"6893.40\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Bromhexine Hydrochloride Syrup-4mg/5ml\",\n      \"batch\": \"BHS24002\",\n      \"expiry\": \"02/27\",\n      \"qty\": \"25\",\n      \"rate\": \"244.59\",\n      \"amount\": \"6114.75\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Salbutamol Inhaler 100mcg\",\n      \"batch\": \"751743\",\n      \"expiry\": \"11/27\",\n      \"qty\": \"20\",\n      \"rate\": \"37.08\",\n      \"amount\": \"741.60\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Levothyroxine Tablets 50mcg\",\n      \"batch\": \"CX-71532\",\n      \"expiry\": \"05/27\",\n      \"qty\": \"12\",\n      \"rate\": \"22.33\",\n      \"amount\": \"267.96\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Dettol Antiseptic 250ml\",\n      \"batch\": \"T19785\",\n      \"expiry\": \"09/28\",\n      \"qty\": \"10\",\n      \"rate\": \"368.12\",\n      \"amount\": \"3681.20\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Cetirizine Tablets 10mg\",\n      \"batch\": \"KI-24923\",\n      \"expiry\": \"12/28\",\n      \"qty\": \"10\",\n      \"rate\": \"108.66\",\n      \"amount\": \"1086.60\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Domperidone Tablets 10mg\",\n      \"batch\": \"801594\",\n      \"expiry\": \"04/27\",\n      \"qty\": \"5\",\n      \"rate\": \"81.52\",\n      \"amount\": \"407.60\"\n    },\n    {\n      \"sr\": \"9\",\n      \"product\": \"Betadine Ointment 20g\",\n      \"batch\": \"Q69981\",\n      \"expiry\": \"10/27\",\n      \"qty\": \"30\",\n      \"rate\": \"324.55\",\n      \"amount\": \"9736.50\"\n    },\n    {\n      \"sr\": \"10\",\n      \"product\": \"Shelcal 500 Tab\",\n      \"batch\": \"VH2285\",\n      \"expiry\": \"08/29\",\n      \"qty\": \"10\",\n      \"rate\": \"127.79\",\n      \"amount\": \"1277.90\"\n    }\n  ],\n  \"total\": \"32132.55\"\n}\n```",
+   "seconds": 63.09,
+   "tokens_in": 2123,
+   "tokens_out": 778,
+   "size": [
+    1240,
+    818
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

@@ -1,0 +1,117 @@
+{
+ "cord_validation_000.jpg": {
+  "menu": [
+   {
+    "nm": "REAL GANACHE",
+    "cnt": "1",
+    "price": "16,500"
+   },
+   {
+    "nm": "EGG TART",
+    "cnt": "1",
+    "price": "13,000"
+   },
+   {
+    "nm": "PIZZA TOAST",
+    "cnt": "1",
+    "price": "16,000"
+   }
+  ],
+  "total": {
+   "total_price": "45,500",
+   "cashprice": "50,000",
+   "changeprice": "4,500"
+  }
+ },
+ "cord_validation_001.jpg": {
+  "menu": {
+   "nm": "Kopi Susu Kolonel",
+   "cnt": "1",
+   "price": "23.000"
+  },
+  "total": {
+   "total_price": "23.000",
+   "cashprice": "50.000",
+   "changeprice": "27.000"
+  }
+ },
+ "cord_validation_002.jpg": {
+  "menu": {
+   "nm": "S-Ovaltine 50%",
+   "unitprice": "20,000",
+   "cnt": "1",
+   "price": "20,000",
+   "vatyn": "10% Tax Included"
+  },
+  "sub_total": {
+   "subtotal_price": "18,181",
+   "tax_price": "1,818"
+  },
+  "total": {
+   "total_price": "20,000",
+   "cashprice": "100,000",
+   "changeprice": "80,000"
+  }
+ },
+ "cord_validation_003.jpg": {
+  "menu": {
+   "nm": "M-Caramel Black Tea",
+   "unitprice": "@28,000",
+   "cnt": "1X",
+   "price": "28,000",
+   "sub": [
+    {
+     "nm": "70%"
+    },
+    {
+     "nm": "Less Ice"
+    }
+   ]
+  },
+  "sub_total": {
+   "subtotal_price": "28,000",
+   "tax_price": "0"
+  },
+  "total": {
+   "total_price": "28,000",
+   "cashprice": "28,000",
+   "changeprice": "0"
+  }
+ },
+ "cord_validation_004.jpg": {
+  "menu": {
+   "nm": "BBQ Chicken",
+   "cnt": "1",
+   "price": "41,000",
+   "sub": {
+    "nm": "Sedang",
+    "cnt": "1",
+    "price": "0"
+   }
+  },
+  "sub_total": {
+   "subtotal_price": "41,000"
+  },
+  "total": {
+   "total_price": "41,000",
+   "cashprice": "50.000",
+   "changeprice": ":9,000",
+   "menuqty_cnt": "1"
+  }
+ },
+ "cord_validation_005.jpg": {
+  "menu": {
+   "nm": "LE MINERAL",
+   "cnt": "1.00",
+   "price": "8,000"
+  },
+  "sub_total": {
+   "subtotal_price": "7,273",
+   "tax_price": "727"
+  },
+  "total": {
+   "total_price": "8,000",
+   "cashprice": "8,000"
+  }
+ }
+}

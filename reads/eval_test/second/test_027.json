@@ -1,0 +1,25 @@
+{
+ "page": "test_027.jpg",
+ "sha": "927b6266ccd0f6b8d1f6027d128b8b2d92f5c994ec2cc0fe65ad854006a2a56d",
+ "prompt": "7f4e2809969f142a",
+ "pass": "second",
+ "seconds": 48.94,
+ "parts": [
+  {
+   "raw": "```json\n{\n  \"doc_type\": \"purchase_bill\",\n  \"distributor\": \"SPECIMEN MEDICAL STORES\",\n  \"bill_no\": \"E901/027\",\n  \"bill_date\": \"02/12/2026\",\n  \"rows\": [\n    {\n      \"sr\": \"1\",\n      \"product\": \"Glycomet GP 1 Tab\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"10/2028\",\n      \"qty\": \"30\",\n      \"rate\": \"265.00\",\n      \"amount\": \"7950.00\"\n    },\n    {\n      \"sr\": \"2\",\n      \"product\": \"Ciprofloxacin Tablets 500mg\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"04/2029\",\n      \"qty\": \"100\",\n      \"rate\": \"65.22\",\n      \"amount\": \"6522.00\"\n    },\n    {\n      \"sr\": \"3\",\n      \"product\": \"Diclofenac Injection 3ml\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"04/2028\",\n      \"qty\": \"12\",\n      \"rate\": \"84.53\",\n      \"amount\": \"1014.36\"\n    },\n    {\n      \"sr\": \"4\",\n      \"product\": \"Becosules Capsules\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"09/2028\",\n      \"qty\": \"50\",\n      \"rate\": \"297.34\",\n      \"amount\": \"14867.00\"\n    },\n    {\n      \"sr\": \"5\",\n      \"product\": \"Ceftriaxone Injection 1g\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"09/2027\",\n      \"qty\": \"10\",\n      \"rate\": \"89.83\",\n      \"amount\": \"898.30\"\n    },\n    {\n      \"sr\": \"6\",\n      \"product\": \"Combiflam Tab\",\n      \"batch\": \"SMP\",\n      \"expiry\": \"03/2027\",\n      \"qty\": \"10\",\n      \"rate\": \"306.61\",\n      \"amount\": \"3066.10\"\n    },\n    {\n      \"sr\": \"7\",\n      \"product\": \"Insulin Glargine 100IU\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"11/2028\",\n      \"qty\": \"30\",\n      \"rate\": \"242.33\",\n      \"amount\": \"7269.90\"\n    },\n    {\n      \"sr\": \"8\",\n      \"product\": \"Levosulbutamol, Guaphenexin & Ambroxol Hel Syrup\",\n      \"batch\": \"XYZ\",\n      \"expiry\": \"03/2027\",\n      \"qty\": \"100\",\n      \"rate\": \"381.59\",\n      \"amount\": \"38159.00\"\n    }\n  ],\n  \"total\": \"79746.66\"\n}\n```",
+   "seconds": 48.92,
+   "tokens_in": 1793,
+   "tokens_out": 627,
+   "size": [
+    1080,
+    688
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

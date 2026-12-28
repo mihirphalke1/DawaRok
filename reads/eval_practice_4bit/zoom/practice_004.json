@@ -1,0 +1,25 @@
+{
+ "page": "practice_004.jpg",
+ "sha": "c3c9c02d5b5478ae2548ab74d28f65ea380305fccc3677a02bb74269d7ca3671",
+ "prompt": "3f3cc00702764d55",
+ "pass": "zoom",
+ "seconds": 14.84,
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Shelcal 500 Tab\", \"batch\": \"1862K\", \"expiry\": \"08/2028\"}, {\"sr\": \"2\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"100J772\", \"expiry\": \"06/2028\"}, {\"sr\": \"3\", \"product\": \"Diclofenac Sodium Tablets IP 50mg\", \"batch\": \"SP250934\", \"expiry\": \"08/2027\"}, {\"sr\": \"4\", \"product\": \"Calpol 650 Tab\", \"batch\": \"DHF23101\", \"expiry\": \"08/2027\"}, {\"sr\": \"5\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"VZ-22276\", \"expiry\": \"10/2027\"}, {\"sr\": \"6\", \"product\": \"Folic Acid Tablets 5mg\", \"batch\": \"LT7877\", \"expiry\": \"11/2029\"}]",
+   "seconds": 13.42,
+   "tokens_in": 1309,
+   "tokens_out": 221,
+   "size": [
+    1800,
+    266
+   ]
+  }
+ ],
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}
