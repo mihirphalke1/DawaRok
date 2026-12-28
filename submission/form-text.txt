@@ -40,6 +40,10 @@ Ten real bills with written permission, one store for a month, and fewer needles
 Built with
 Patram 1.5 7B (self-hosted, 4-bit), Python, FastAPI, SQLite, React, TypeScript, Tailwind, Docker.
 
+Live demo
+https://dawa-rok.onrender.com
+It runs on a free server. If nobody has used it for a while, the first page takes about a minute.
+
 Repository
 https://github.com/mihirphalke1/DawaRok
 

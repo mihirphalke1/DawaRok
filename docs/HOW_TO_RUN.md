@@ -1,4 +1,7 @@
 # Dawa Rok: how to run it
+Aakanksha Singh and Mihir Phalke
+
+Live demo: <https://dawa-rok.onrender.com>. It runs on a free server. If nobody has used it for a while, the first page takes about a minute.
 
 Repository: <https://github.com/mihirphalke1/DawaRok>
 
@@ -7,7 +10,7 @@ Results notebook on Kaggle: <https://www.kaggle.com/code/mihirphalke/dawa-rok-pa
 There are three things to run: the demo, the results, and the app with your own Patram. The first two need no GPU and no key.
 
 ## 1. The demo, about two minutes
-You need [Docker](https://docs.docker.com/get-docker/).
+The quickest way is the live demo at <https://dawa-rok.onrender.com>. To run the same thing on your own computer, you need [Docker](https://docs.docker.com/get-docker/).
 ```bash
 git clone https://github.com/mihirphalke1/DawaRok.git
 cd DawaRok

@@ -106,6 +106,8 @@ No good batch was stopped, out of 532. The second bills were easier for Patram, 
 
 On CORD v2: count 100%, price 97.6%, total 95.7%, item name 79.4%.
 
+**To try it:** the live demo is at [dawa-rok.onrender.com](https://dawa-rok.onrender.com).
+
 **To check it:** `python eval/run.py` scores every saved reply again and prints all the tables, with no GPU and no key. [The Kaggle notebook](https://www.kaggle.com/code/mihirphalke/dawa-rok-patram-evaluation) does the same in a browser.
 
 ## 8. Speed and cost

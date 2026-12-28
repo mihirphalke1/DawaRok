@@ -18,7 +18,10 @@ India's drug regulator, CDSCO, publishes a list of batches that failed testing e
 - **Issue** to a ward or counter. A failed batch cannot be issued.
 - Scan the code on a pack, print shelf labels, send a hold notice by WhatsApp, download Excel or CSV, install it on a phone.
 
-## Try it now, with no key
+## Try it now
+**Open the live demo: <https://dawa-rok.onrender.com>.** No key and no login. It runs on a free server. If nobody has used it for a while, the first page takes about a minute.
+
+Or run it on your own computer:
 ```bash
 docker build -t dawa-rok . && docker run -p 7860:7860 dawa-rok
 ```
