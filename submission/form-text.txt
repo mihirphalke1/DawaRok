@@ -4,6 +4,9 @@ Dawa Rok: a medicine stock register that fills itself from paper bills, and find
 TRACK
 Track 4, Built for Bharat
 
+TEAM
+Aakanksha Singh and Mihir Phalke
+
 ONE LINE
 Photograph a purchase bill. Patram 1.5 reads it, Python checks it, and every batch is matched against the government's list of failed medicines, now and each time a new list comes out.
 

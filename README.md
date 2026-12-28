@@ -4,6 +4,8 @@
 
 Photograph a bill. Patram 1.5 reads it. Plain Python checks every value and asks you only about the doubtful ones. Then the bill is in stock, and every batch you have ever received is checked against the government's list of failed batches, today and each time a new list comes out.
 
+By **Aakanksha Singh and Mihir Phalke**, for Track 4 (Built for Bharat) of the Patram Innovision Hackathon.
+
 ![A bill being checked: the strip of paper, the value Patram read, and why the app is asking](docs/bill.png)
 
 India's drug regulator, CDSCO, publishes a list of batches that failed testing every month. September to November 2026 added about 960. A small store has those batch numbers only on paper bills, so nobody can check them all, and by the time a batch is listed it may already be in a ward.

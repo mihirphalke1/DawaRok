@@ -1,5 +1,5 @@
 # Dawa Rok: a stock register that finds failed medicines
-**Track 4, Built for Bharat. Uses Patram 1.5 7B, self-hosted.**
+**Aakanksha Singh and Mihir Phalke. Track 4, Built for Bharat. Uses Patram 1.5 7B, self-hosted.**
 
 ## The problem
 Every month India's drug regulator, CDSCO, lists medicine batches that failed testing. September to November 2026 added about 960. A small hospital store or chemist has its batch numbers only on paper purchase bills, so checking the list by hand is not realistic. The list also comes late: the medicine may already be in a ward. The person who needs help is the storekeeper with a phone and a pile of bills.

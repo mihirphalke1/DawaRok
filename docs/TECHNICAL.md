@@ -1,4 +1,5 @@
 # Dawa Rok: technical overview
+Aakanksha Singh and Mihir Phalke. Patram Innovision Hackathon, Track 4.
 
 Dawa Rok is a stock register for small hospital stores and chemists. It fills itself from photos of paper purchase bills, and checks every batch against the government's list of failed medicines. This paper explains how it is built, why, and how to check it.
 
