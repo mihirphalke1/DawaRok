@@ -14,9 +14,13 @@ def seed(): return base.DATA / "seed"
 def prepare():
     """Build the practice store that every visitor starts from. It is built once."""
     if (seed() / "ready").exists(): return remember()
-    from . import demo
+    from . import demo, home, store
     shutil.rmtree(seed(), ignore_errors=True); mark = base.here.set(seed())
-    try: c = base.connect(); demo.build(c); c.close(); (seed() / "ready").touch()
+    try:
+        c = base.connect(); demo.build(c); c.close()
+        for p in store.samples().values(): home.thumb(p, store.sample_name(p))      # made once here, or every visitor waits while a slow server makes all twenty
+        for p in (seed() / "pages").glob("*.*"): home.thumb(p, p.name.split(".")[0])
+        (seed() / "ready").touch()
     finally: base.here.reset(mark)
     remember()
 

@@ -35,7 +35,7 @@ The bills are synthetic. Patram really read them, and its saved replies are used
 ![A failed batch traced from its distributor and bill to the three wards that hold it](docs/trail.png)
 
 ## Put the demo online
-It needs no GPU and no key, and runs in 512 MB of memory. On [Render](https://render.com/docs/free), choose **New**, **Blueprint** and this repository: `render.yaml` fills in the rest, on the free plan. A free server sleeps after 15 minutes without visitors, and the next one waits about a minute. For a Hugging Face Space, which now needs a paid plan, see `deploy/space.py`.
+It needs no GPU and no key, and runs in 512 MB of memory. On [Render](https://render.com/docs/free), choose **New**, **Blueprint** and this repository: `render.yaml` fills in the rest, on the free plan. [docs/DEPLOY.md](docs/DEPLOY.md) has every step, also for a frontend on Vercel with the backend on Render. A free server sleeps after 15 minutes without visitors, and the next one waits about a minute. For a Hugging Face Space, which now needs a paid plan, see `deploy/space.py`.
 
 ## Use it for real, with your own Patram
 On a machine with a 16 GB GPU, after accepting the terms on the [Patram 1.5 page](https://huggingface.co/bharatgenai/Patram1.5-7B):

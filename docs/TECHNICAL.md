@@ -13,7 +13,7 @@ Dawa Rok is a stock register for small hospital stores and chemists. It fills it
 | Web app, installable on a phone | React 19, TypeScript, Vite, Tailwind | about 1,500 lines |
 | Server | Python, FastAPI, SQLite | about 1,900 lines |
 | Patram server | Transformers, bitsandbytes, FastAPI | 58 lines, one file |
-| Tests | pytest | 235 tests |
+| Tests | pytest | 236 tests |
 
 The app server needs no GPU. Patram runs on its own machine, at an address the store sets.
 

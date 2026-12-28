@@ -68,3 +68,10 @@ def test_saved_patram_reads_come_before_pretend_ones(db, monkeypatch):
     assert {s["source"] for s in store.list_samples(db)} == {"pretend"}
     monkeypatch.setattr(reader, "REAL", base.ROOT / "reads/app"); s = store.list_samples(db); assert {x["source"] for x in s} == {"patram"} and len(s) >= 8
     b = store.add_page(db, next(p for p in store.samples().values() if p.name == "practice_005.jpg").read_bytes()); assert b["source"] == "patram" and b["second"] == "done" and b["synthetic"] and b["doubts"]
+
+def test_small_pictures_are_made_once_for_everybody(public, monkeypatch):
+    """A free server needs over ten seconds to make them all."""
+    import shutil
+    from app import home
+    shutil.rmtree(visitors.seed()); visitors.prepare(); monkeypatch.setattr(home.Image, "open", lambda *a, **k: pytest.fail("a small picture was made again")); a = public(); s = a.get("/api/samples").json()
+    assert len(s) > 9 and all(a.get(f"/api/samples/{x['name']}/small").status_code == 200 for x in s) and all(a.get(b["small"]).status_code == 200 for b in a.get("/api/bills").json())
