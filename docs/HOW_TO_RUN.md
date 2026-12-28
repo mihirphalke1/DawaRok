@@ -1,6 +1,8 @@
 # Dawa Rok: how to run it
 
-Repository: https://github.com/mihirphalke1/DawaRok
+Repository: <https://github.com/mihirphalke1/DawaRok>
+
+Results notebook on Kaggle: <https://www.kaggle.com/code/mihirphalke/dawa-rok-patram-evaluation>
 
 There are three things to run: the demo, the results, and the app with your own Patram. The first two need no GPU and no key.
 

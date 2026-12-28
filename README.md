@@ -98,6 +98,8 @@ One script scores the saved replies again and prints every result, with no GPU a
 ```bash
 .venv/bin/python eval/run.py
 ```
+Or run it in the browser: [the Kaggle notebook](https://www.kaggle.com/code/mihirphalke/dawa-rok-patram-evaluation) does the same from a fresh copy of this repository, and shows which GPU made each reply. Its source is `kaggle/results.ipynb`.
+
 To read the pages again on Kaggle's free GPUs, see `kaggle/eval_pages.ipynb` and `kaggle/pack.py`.
 
 ## What it cannot do yet

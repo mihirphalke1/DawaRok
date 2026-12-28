@@ -40,6 +40,9 @@ Patram 1.5 7B (self-hosted, 4-bit), Python, FastAPI, SQLite, React, TypeScript, 
 Repository
 https://github.com/mihirphalke1/DawaRok
 
+Results notebook on Kaggle
+https://www.kaggle.com/code/mihirphalke/dawa-rok-patram-evaluation
+
 
 SHORT DESCRIPTION (if the form has a small limit)
 Dawa Rok is a medicine stock register for small hospital stores and chemists. Photograph a paper purchase bill, and Patram 1.5 reads it. Python checks every value and asks a person only about the doubtful ones, beside the strip of paper. Every batch is then checked against the government's list of failed medicines, and again when a new list comes out, so the app can show which wards have a failed batch. On 36 new synthetic bills, missed failed batches fell from 9 of 49 to 1. Patram runs self-hosted in 4-bit on one small GPU, at $5.52 per 1,000 pages.
