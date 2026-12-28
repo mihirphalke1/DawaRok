@@ -1,4 +1,7 @@
-"""Run inside the Kaggle notebook. Starts serve/patram_server.py on the second GPU, points the real app at it, and adds a photo the app has no reply for.
+"""Run inside the Kaggle notebook, after the first cell of kaggle/eval_pages.ipynb has fetched the weights. D is the folder of a private dataset with
+  live/      app/, serve/, data/, common.py, 1_get_list.py, 3_read_bills.py and requirements.txt from this repository
+  practice/  the pages in bills/eval_practice
+Starts serve/patram_server.py on the second GPU, points the real app at it, and adds a photo the app has no reply for.
 This checks the whole product on self-hosted Patram: photo in, first read, enlarged second look, questions, all through the app's own web address."""
 import os, pathlib, shutil, subprocess, sys, time, urllib.request
 LIVE = "/tmp/live"; shutil.rmtree(LIVE, ignore_errors=True); shutil.copytree(D + "/live", LIVE)

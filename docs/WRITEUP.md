@@ -54,7 +54,7 @@ The app held up. The "no second look" fix was needed on one page and caught both
 | App, full weights (fp16), two T4s | 79 s | 0.76 | $15.30 |
 | **App, 4-bit (NF4), one T4** | **57 s** | **1.06** | **$5.52** |
 
-On the second test, 4-bit took 63 s a page ($6.11). Cost is at $0.35 per T4 hour and leaves out idle time. In 4-bit the model takes 5.5 GB of GPU memory once loaded, and we found no clear difference in mistakes (−1.4 to +0.7 points). A small store adds a few bills a day, so one shared GPU can serve many stores. `serve/patram_server.py` runs it, and bills stay on machines the store chooses.
+On the second test, 4-bit took 63 s a page ($6.11). Cost is at $0.35 per T4 hour and leaves out idle time. In 4-bit the model takes 5.5 GB of GPU memory once loaded, and we found no clear difference in mistakes (−1.4 to +0.7 points). A small store adds a few bills a day, so one shared GPU can serve many stores. `serve/patram_server.py` runs it, and bills stay on machines the store chooses. We ran the whole app against it on one T4: 69 and 75 s from photo to questions.
 
 ## What it cannot do yet
 The bills are synthetic: real ones bring handwriting, carbon copies and thermal print. No store has used it yet. More than half of its questions are about values that were right. There is no login. The pack scanner has not met real packs. Next: ten real bills with permission, one store for a month, and fewer needless questions on discounts and GST.

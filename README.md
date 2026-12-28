@@ -45,6 +45,8 @@ Then copy `.env.example` to `.env`, set the address, and start the app:
 ```bash
 .venv/bin/python -m uvicorn app.main:app --port 8000
 ```
+We ran exactly this on one Kaggle T4 (`eval/kaggle_live.py`), with two practice photos the app had no reply for. From photo to questions took 69 and 75 seconds, both looks included. All four failed batches on them were stopped. Of two misread batch numbers, the app asked about one and missed the other (`AER38Z87`, read as `AER38287`).
+
 Any address that speaks the OpenAI chat format and runs Patram works too. Bills never leave the machines you choose.
 
 ## How Patram is used
