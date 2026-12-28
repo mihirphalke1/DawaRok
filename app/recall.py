@@ -39,12 +39,17 @@ def start_cdsco():
     threading.Thread(target=_cdsco, daemon=True).start(); return job
 
 
+def saved_cdsco(db):
+    """The public demo does not send visitors to the CDSCO site. It loads the copy of the full list that is saved in this project."""
+    return {"running": False, "result": load_rows(db, "CDSCO list, saved copy", "cdsco", lists.read_csv(lists.FULL)), "missed": []}
+
+
 def _cdsco():
     end = {}
     try:
         db = base.connect()
         try:
-            info = lists.current(db).info; raw = base.DATA / "cdsco"; up = month_year(info["up_to"])
+            info = lists.current(db).info; raw = base.data() / "cdsco"; up = month_year(info["up_to"])
             years = None if info["sample"] or not up else [str(y) for y in range(up[0], stock.today().year + 1)]
             missed = cdsco.download(raw, years, newest=2, say=lambda s: None, step=lambda d, t: job.update(done=d, total=t))
             if missed is None: end = {"error": "The CDSCO site did not answer. Your list and stock are unchanged. Try again later, or load a list file."}

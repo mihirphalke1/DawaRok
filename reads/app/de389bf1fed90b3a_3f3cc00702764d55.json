@@ -1,0 +1,18 @@
+{
+ "source": "patram",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "page": "practice_002.jpg",
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"SN7236\", \"expiry\": \"01/2029\"}, {\"sr\": \"2\", \"product\": \"Dettol Antiseptic 250ml\", \"batch\": \"ZBE25837\", \"expiry\": \"09/2027\"}, {\"sr\": \"3\", \"product\": \"Sodium Valporate IP Powder\", \"batch\": \"SV020125\", \"expiry\": \"12/2029\"}, {\"sr\": \"4\", \"product\": \"Omeprazole Capsules IP\", \"batch\": \"B251266\", \"expiry\": \"07/2027\"}, {\"sr\": \"5\", \"product\": \"Clopidogrel Tablets 75mg\", \"batch\": \"YIQ69M41\", \"expiry\": \"01/2028\"}]",
+   "seconds": 14.67
+  },
+  {
+   "raw": "[{\"sr\": \"6\", \"product\": \"Ibuprofen Tablets 400mg\", \"batch\": \"9739K\", \"expiry\": \"01/2028\"}, {\"sr\": \"7\", \"product\": \"Metformin Tablets 500mg\", \"batch\": \"CIS77G99\", \"expiry\": \"04/2028\"}, {\"sr\": \"8\", \"product\": \"Doxycycline Capsules 100mg\", \"batch\": \"5099F\", \"expiry\": \"01/2028\"}, {\"sr\": \"9\", \"product\": \"Calpol 650 Tab\", \"batch\": \"K09546\", \"expiry\": \"03/2028\"}]",
+   "seconds": 11.72
+  }
+ ]
+}

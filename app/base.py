@@ -1,9 +1,13 @@
 """The store file, one connection per request, and all-or-nothing changes."""
-import os, pathlib, sqlite3
+import contextvars, os, pathlib, sqlite3
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = pathlib.Path(os.environ.get("DAWAROK_DATA", ROOT / "storage"))
 VERSION = 4
+here = contextvars.ContextVar("store", default=None)               # set only in the public demo, where every visitor has a store of their own
+
+
+def data(): return here.get() or DATA
 
 
 class Problem(Exception):
@@ -19,9 +23,9 @@ class tx:
 
 
 def connect():
-    DATA.mkdir(parents=True, exist_ok=True)
+    data().mkdir(parents=True, exist_ok=True)
     # The web server may run the parts of one request on different threads, one after the other. No connection is shared between requests.
-    db = sqlite3.connect(DATA / "dawarok.db", timeout=15, isolation_level=None, check_same_thread=False); db.row_factory = sqlite3.Row
+    db = sqlite3.connect(data() / "dawarok.db", timeout=15, isolation_level=None, check_same_thread=False); db.row_factory = sqlite3.Row
     db.execute("PRAGMA foreign_keys = ON")
     if db.execute("PRAGMA user_version").fetchone()[0] < VERSION: _set_up(db)
     return db

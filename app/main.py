@@ -1,5 +1,5 @@
 """Dawa Rok server.   uvicorn app.main:app --port 8000"""
-import re, sys, pathlib
+import asyncio, contextlib, re, sys, pathlib
 from typing import Annotated, Literal
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))      # common.py lives at the top level
 from fastapi import Depends, FastAPI, File, Query, Request, UploadFile
@@ -7,9 +7,17 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, StrictInt, StringConstraints
-from . import base, home, lists, pack, papers, reader, recall, returns, stock, store
+from . import base, home, lists, pack, papers, reader, recall, returns, stock, store, visitors
 
-app = FastAPI(title="Dawa Rok"); MAX_BYTES = 20 * 1024 * 1024
+
+@contextlib.asynccontextmanager
+async def start(_):
+    if visitors.ON: await asyncio.to_thread(visitors.prepare)
+    yield
+
+
+app = FastAPI(title="Dawa Rok", lifespan=start); MAX_BYTES = 20 * 1024 * 1024
+if visitors.ON: app.add_middleware(visitors.PerVisitor)
 Values = dict[str, str | None]
 RequestId = Annotated[str, StringConstraints(min_length=8, max_length=64)]
 
@@ -39,7 +47,12 @@ def problem(_: Request, e: base.Problem): return JSONResponse({"message": e.mess
 def bad_request(_: Request, e): return JSONResponse({"message": "Type a whole quantity of 1 or more." if any("qty" in x["loc"] for x in e.errors()) else "Something in this form is not filled in correctly.", "code": "bad_value"}, 422)
 
 @app.get("/api/status")
-def status(c=Depends(db)): return {"patram": reader.live(), "list": lists.current(c).info, "synthetic": c.execute("SELECT 1 FROM bills WHERE synthetic LIMIT 1").fetchone() is not None}
+def status(c=Depends(db)): return {"patram": reader.live(), "list": lists.current(c).info, "synthetic": c.execute("SELECT 1 FROM bills WHERE synthetic LIMIT 1").fetchone() is not None, "demo": visitors.ON}
+
+@app.post("/api/demo/start-again", status_code=204)
+def start_again():
+    if not visitors.ON: raise base.Problem(404, "This is not the public demo.", "missing")
+    visitors.start_again()
 
 @app.get("/api/today")
 def today(c=Depends(db)): return home.today(c)
@@ -141,14 +154,14 @@ def recall_file(file: UploadFile = File(...), c=Depends(db)):
     if len(data) > MAX_BYTES: raise base.Problem(413, "This file is larger than 20 MB.", "too_big")
     return recall.load_file(c, file.filename or "list file", data)
 @app.post("/api/recall/cdsco")
-def recall_cdsco(): return recall.start_cdsco()
+def recall_cdsco(c=Depends(db)): return recall.saved_cdsco(c) if visitors.ON else recall.start_cdsco()
 @app.get("/api/recall/cdsco")
 def recall_progress(): return recall.job
 @app.post("/api/recall/matches/{mid}")
 def decide(mid: int, a: Decision, c=Depends(db)): return recall.decide(c, mid, a.decision, a.note)
 
 def _page(name):
-    f = base.DATA / "pages" / name
+    f = base.data() / "pages" / name
     if not re.fullmatch(r"[0-9a-f]{64}\.(jpg|png|webp)", name) or not f.exists(): raise base.Problem(404, "This page image is missing.", "missing")
     return f
 

@@ -13,17 +13,24 @@ KINDS = {"JPEG": "jpg", "PNG": "png", "WEBP": "webp"}
 @functools.lru_cache(1)
 def samples():
     """The synthetic bills anyone can try. practice/ holds one bill that the practice store has never seen."""
-    return {hashlib.sha256(p.read_bytes()).hexdigest(): p for d in ("practice", "dev") for p in sorted((ROOT / "bills" / d).glob("*.png"))}
+    return {hashlib.sha256(p.read_bytes()).hexdigest(): p for d in ("practice", "eval_practice", "dev") for p in sorted((ROOT / "bills" / d).iterdir()) if p.suffix in (".png", ".jpg")}
+
+
+@functools.lru_cache(1)
+def levels(): return {k: v["level"] for k, v in json.loads((ROOT / "bills/eval_practice/answers.json").read_text(encoding="utf-8")).items()}
 
 
 def sample_name(p): return p.stem if p.parent.name == "dev" else f"{p.parent.name}_{p.stem}"
 
 
 def list_samples(db):
-    """Each sample, and whether that bill is in stock already. A clear scan and a poor photo of one bill count as the same bill."""
+    """Each sample with a saved reply, and whether that bill is in stock already. A clear scan and a poor photo of one bill count as the same bill.
+    Pretend reads are offered only when there is no page that Patram has really read."""
     saved = {r[0] for r in db.execute("SELECT p.image_sha FROM bills b JOIN page_reads p ON p.id = b.page_read_id WHERE b.status = 'saved'")}
-    bill = lambda p: sample_name(p).rsplit("_", 1)[0]; done = {bill(p) for sha, p in samples().items() if sha in saved}
-    return [{"name": sample_name(p), "bill": bill(p), "poor": p.stem.endswith("_dirty"), "in_stock": bill(p) in done} for p in samples().values()]
+    bill = lambda p: sample_name(p) if p.parent.name == "eval_practice" else sample_name(p).rsplit("_", 1)[0]; done = {bill(p) for sha, p in samples().items() if sha in saved}
+    look = lambda p: {"fair": "Phone photo", "poor": "Poor photo", "bad": "Very poor photo"}[levels()[p.name]] if p.parent.name == "eval_practice" else "Poor photo" if p.stem.endswith("_dirty") else "Clear scan"
+    have = {sha: src for sha in samples() if (src := reader.saved(sha))}; best = "patram" if "patram" in have.values() else "pretend"
+    return [{"name": sample_name(p), "bill": bill(p), "look": look(p), "source": best, "in_stock": bill(p) in done} for sha, p in samples().items() if have.get(sha) == best]
 
 
 # ---------- adding a page
@@ -36,9 +43,11 @@ def add_page(db, data):
         with Image.open(io.BytesIO(data)) as im: ext = KINDS.get(im.format); im.load()
     except (UnidentifiedImageError, OSError, Image.DecompressionBombError): ext = None
     if not ext: raise Problem(415, "This file is not a photo the app can open. Use a JPG or PNG.", "bad_file")
-    f = base.DATA / "pages" / f"{sha}.{ext}"; f.parent.mkdir(parents=True, exist_ok=True); f.write_bytes(data)
+    f = base.data() / "pages" / f"{sha}.{ext}"; f.parent.mkdir(parents=True, exist_ok=True); f.write_bytes(data)
     try: got = reader.read_page(f, sha)
-    except reader.NotConnected: raise Problem(503, "Patram is not connected, and there is no saved read for this page.", "not_connected")
+    except reader.NotConnected:
+        f.unlink(missing_ok=True)                                        # a photo that cannot be read is not kept
+        raise Problem(503, "Patram is not connected, and there is no saved read for this page.", "not_connected")
     except reader.ReadFailed as e: raise Problem(502, f"Patram did not answer ({e}). Your photo is fine. Try again.", "read_failed")
     page = reader.parse_page(got["raw"])
     if not page["rows"]: raise Problem(422, "No medicine rows were found on this page. Take the photo again with the whole table in view.", "no_rows")
@@ -62,7 +71,7 @@ def second_look(db, bid):
     b, _ = load(db, bid)
     if b["status"] != "draft" or b["second_state"] in ("none", "done"): return view(db, bid)
     pid = b["page_read_id"]
-    try: got, state = reader.second_look(base.DATA / "pages" / b["image_file"], b["image_sha"], json.loads(b["outlines"])), "done"
+    try: got, state = reader.second_look(base.data() / "pages" / b["image_file"], b["image_sha"], json.loads(b["outlines"])), "done"
     except (reader.NotConnected, reader.ReadFailed): got, state = {}, "failed"
     with tx(db):
         db.execute("UPDATE page_reads SET second = ?, second_state = ? WHERE id = ?", (json.dumps(got, ensure_ascii=False), state, pid))

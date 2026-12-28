@@ -1,0 +1,11 @@
+.git
+.venv
+.env
+.claude
+storage
+my_photos
+**/node_modules
+**/__pycache__
+web/dist
+reads/eval_*
+bills/eval_test*

@@ -64,6 +64,7 @@ export function Bill({ id, rowId }: { id: number; rowId?: number }) {
           : all > 0 && <div className="w-full sm:w-64"><p className="flex justify-between text-sm"><span>{n ? `${n} left to check` : "All checked"}</span><span className="text-soft">{bill.settled} of {all}</span></p><div aria-hidden className="mt-1.5 flex h-2 gap-0.5">{Array.from({ length: all }, (_, k) => <span key={k} className={`flex-1 rounded-sm ${k < bill.settled ? "bg-green" : "bg-line"}`} />)}</div></div>}
       </header>
       {bill.source === "pretend" && <p className="mb-4 text-sm text-soft"><b className="font-semibold text-ink">Synthetic bill, pretend read.</b> Patram did not read this page. The mistakes were planted to test the checks.</p>}
+      {bill.source === "patram" && bill.synthetic && <p className="mb-4 text-sm text-soft"><b className="font-semibold text-ink">Synthetic bill, read by Patram 1.5</b>{bill.seconds ? ` in ${Math.round(bill.seconds)} seconds` : ""}. This is its saved reply, unchanged.</p>}
 
       {!saved && again && <p role="status" className="mb-4 flex items-center gap-3 text-soft"><span aria-hidden className="size-2.5 shrink-0 animate-pulse rounded-full bg-green" />Patram is reading the rows again, enlarged. If anything differs, you will be asked. You can start now.</p>}
       {!saved && !again && (bill.second === "failed" || bill.second === "waiting") && <div role="status" className="note mb-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-1"><p>The second look at the rows did not finish.</p><button type="button" className="link min-h-11" onClick={lookAgain}>Try again</button></div>}
@@ -164,7 +165,7 @@ function Question({ d, bill, busy, act, place, paper }: { d: Doubt; bill: B; bus
     <Desk title={row ? `Row ${row.sr ?? ""}: ${what}` : what[0]!.toUpperCase() + what.slice(1)} right={place}>
       {row && d.grp !== "product" && <p className="-mt-2 mb-2 font-medium md:hidden">{row.product ?? "Medicine not read"}</p>}
       {d.reasons.map((r) => <p key={r.text} className="mb-3 max-w-3xl">{r.text}.</p>)}
-      {paper}
+      {d.grp === "unseen" ? <div className="h-[46vh]"><PageImage src={bill.image} outline={null} label="The whole bill, to compare the batch numbers" /></div> : paper}
       {bigger && d.grp === "batch" && row?.batch && <div className="mt-4"><Compare read={row.batch} listed={bigger} label="Enlarged" tone="text-ink" /></div>}
       {d.grp === "batch" && listed && row?.batch && <div className="mt-4"><Compare read={row.batch} listed={listed.batch} /></div>}
       {d.grp === "batch" && listed && <p className="text-soft">Failed list, {listMonth(listed.month)}: {listed.product}. {listed.why}</p>}

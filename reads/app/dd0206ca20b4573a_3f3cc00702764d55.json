@@ -1,0 +1,14 @@
+{
+ "source": "patram",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "precision": "fp16",
+ "gpu": "Tesla T4, Tesla T4",
+ "page": "practice_003.jpg",
+ "parts": [
+  {
+   "raw": "[{\"sr\": \"1\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"VK-02363\", \"expiry\": \"02/28\"}, {\"sr\": \"2\", \"product\": \"Ondansetron Injection 2ml\", \"batch\": \"IGP61C57\", \"expiry\": \"05/29\"}, {\"sr\": \"3\", \"product\": \"Sildenafil citrate oral jelly 5 gm (King of jelly)\", \"batch\": \"25005\", \"expiry\": \"01/28\"}, {\"sr\": \"4\", \"product\": \"Nurokind-LC Tab\", \"batch\": \"YZR83B11\", \"expiry\": \"08/29\"}, {\"sr\": \"5\", \"product\": \"Cetirizine Tablets 10mg\", \"batch\": \"2783F\", \"expiry\": \"12/27\"}, {\"sr\": \"6\", \"product\": \"Betadine Ointment 20g\", \"batch\": \"HYY72385\", \"expiry\": \"11/29\"}]",
+   "seconds": 17.16
+  }
+ ]
+}

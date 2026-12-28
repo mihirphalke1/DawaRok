@@ -3,7 +3,7 @@ import { api, ApiError, plural, rupees, type Bill, type BillLine } from "./api";
 import { Camera, Next, Tick, Upload } from "./icons";
 import { Failed, Head, Loading, Section } from "./ui";
 
-type Sample = { name: string; bill: string; poor: boolean; in_stock: boolean };
+type Sample = { name: string; bill: string; look: string; source: "patram" | "pretend"; in_stock: boolean };
 
 /** Add a bill, and every bill ever added. */
 export function Bills() {
@@ -47,7 +47,7 @@ export function Bills() {
   const fresh = samples.filter((s) => !s.in_stock), used = samples.filter((s) => s.in_stock), order = [...new Set(samples.map((s) => s.bill))];
   const tiles = (list: Sample[]) => <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 xl:grid-cols-6">{list.map((s) => (
     <li key={s.name}><button type="button" className="sheet w-full overflow-hidden text-left hover:border-ink/60" onClick={() => void add(`/api/samples/${s.name}/small`, () => api<Bill>(`/samples/${s.name}`, "POST"))}>
-      <img src={`/api/samples/${s.name}/small`} alt="" loading="lazy" className="aspect-[4/3] w-full border-b border-line object-cover object-top" /><span className="block px-3 pt-2 font-medium">Sample {order.indexOf(s.bill) + 1}</span><span className="block px-3 pb-2 text-sm text-soft">{s.poor ? "Poor photo" : "Clear scan"}</span></button></li>))}</ul>;
+      <img src={`/api/samples/${s.name}/small`} alt="" loading="lazy" className="aspect-[4/3] w-full border-b border-line object-cover object-top" /><span className="block px-3 pt-2 font-medium">Sample {order.indexOf(s.bill) + 1}</span><span className="block px-3 pb-2 text-sm text-soft">{s.look}</span></button></li>))}</ul>;
   return (
     <>
       <Head title="Bills" sub="Photograph a purchase bill. Every row is read, checked, and added to stock once you agree." />
@@ -66,9 +66,11 @@ export function Bills() {
           </div>
         </div>
       )}
-      {patram === false && !reading && (
-        <Section id="samples" title="Try it with a sample bill" className="mb-9">
-          <p className="-mt-1 mb-3 max-w-3xl text-soft">Patram is not connected here yet, so new photos cannot be read. These bills are synthetic and use <b className="font-semibold text-ink">pretend reads with planted mistakes</b>, so you can try every step.</p>
+      {patram === false && !reading && samples.length > 0 && (
+        <Section id="samples" title={fresh.length ? "Try it with a sample bill" : "Sample bills"} className="mb-9">
+          <p className="-mt-1 mb-3 max-w-3xl text-soft">Patram is not connected here right now, so new photos cannot be read. {samples[0]?.source === "patram"
+            ? <>These bills are synthetic, but <b className="font-semibold text-ink">Patram 1.5 really read them</b>. Its replies were saved and are used as they came, mistakes included.</>
+            : <>These bills are synthetic and use <b className="font-semibold text-ink">pretend reads with planted mistakes</b>, so you can try every step.</>}</p>
           {fresh.length > 0 && tiles(fresh)}
           {used.length > 0 && <details className="mt-3"><summary className="min-h-11 w-fit py-2 text-soft hover:text-ink">Samples already in stock ({used.length})</summary><div className="mt-1">{tiles(used)}</div></details>}
         </Section>
@@ -85,7 +87,7 @@ const List = ({ bills }: { bills: BillLine[] }) => (
   <ul className="sheet divide-y divide-rule overflow-hidden">{bills.map((b) => (
     <li key={b.id}><a href={`#/bill/${b.id}`} className="grid grid-cols-[4rem_1fr_auto] items-center gap-x-4 px-4 py-2.5 hover:bg-wash md:grid-cols-[4rem_2.2fr_1fr_1fr_1fr_9rem_auto]">
       <img src={b.small} alt="" loading="lazy" className="h-13 w-16 rounded border border-line object-cover object-top" />
-      <span className="min-w-0"><span className="block font-medium">{b.distributor ?? "Distributor not read"}</span><span className="text-sm text-soft"><span className="md:hidden">{b.bill_no ?? "No number"}, {b.bill_date ?? "no date"}</span>{b.source === "pretend" && <span className="hidden md:inline">Synthetic, pretend read</span>}</span></span>
+      <span className="min-w-0"><span className="block font-medium">{b.distributor ?? "Distributor not read"}</span><span className="text-sm text-soft"><span className="md:hidden">{b.bill_no ?? "No number"}, {b.bill_date ?? "no date"}</span>{!!b.synthetic && <span className="hidden md:inline">{b.source === "pretend" ? "Synthetic, pretend read" : "Synthetic, read by Patram"}</span>}</span></span>
       <span className="hidden md:block"><span className="block">{b.bill_no ?? "Not read"}</span><span className="text-sm text-soft">Bill number</span></span>
       <span className="hidden md:block"><span className="block">{b.bill_date ?? "Not read"}</span><span className="text-sm text-soft">Bill date</span></span>
       <span className="hidden text-right md:block"><span className="block">{rupees(b.total) ?? "Not read"}</span><span className="text-sm text-soft">{plural(b.rows, "row")}</span></span>

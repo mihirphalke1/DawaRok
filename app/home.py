@@ -37,7 +37,7 @@ def find(db, q):
 
 def thumb(path, name):
     """A small copy for lists. A phone photo is several megabytes, and a list may show fifty."""
-    f = base.DATA / "pages/small" / f"{name}.jpg"
+    f = base.data() / "pages/small" / f"{name}.jpg"
     if not f.exists():
         out = io.BytesIO()
         with Image.open(path) as im: im = ImageOps.exif_transpose(im).convert("RGB"); im.thumbnail((360, 480)); im.save(out, "JPEG", quality=82)

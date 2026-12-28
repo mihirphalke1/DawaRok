@@ -1,7 +1,7 @@
 """Get one reply per page: a saved Patram reply, a live Patram reply, or a labelled pretend reply. Never a silent mix."""
 import hashlib, importlib.util, json, os, pathlib, re, tempfile, threading
 from PIL import Image, ImageOps
-from . import closer
+from . import base, closer, visitors
 from .lines import strips
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -20,7 +20,7 @@ Return only a JSON object with these keys:
 Copy the text exactly as printed. Do not correct, complete or calculate anything.
 If a value is missing or you cannot read it clearly, use null. Do not guess."""
 PROMPT_SIG = hashlib.sha256(PROMPT.encode()).hexdigest()[:16]
-REAL, PRETEND = ROOT / "reads" / "app", ROOT / "reads" / "pretend"
+REAL, PRETEND = ROOT / "reads" / "app", ROOT / "reads" / "pretend"      # REAL holds the replies that come with this project. New ones are kept with the store, which is never committed
 FIELDS = ("sr", "product", "batch", "expiry", "qty", "rate", "amount")
 
 
@@ -47,16 +47,20 @@ def parse_page(raw):
     return {**page, "total": text(total), "rows": [{f: text(r.get(f)) for f in FIELDS} for r in rows], "complete": complete}
 
 
+def _kept(sha, sig): return next((f for d in (base.data() / "reads", REAL) if (f := d / f"{sha[:16]}_{sig}.json").exists()), None)
+def _keep(sha, sig, d): f = base.data() / "reads" / f"{sha[:16]}_{sig}.json"; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(json.dumps(d, indent=1, ensure_ascii=False), encoding="utf-8")
+def saved(sha): return "patram" if _kept(sha, PROMPT_SIG) else "pretend" if (PRETEND / f"{sha[:16]}.json").exists() else None
+
+
 def read_page(path, sha):
     """Returns {source, model, raw, seconds}. A page is sent to Patram at most once per prompt."""
-    f = REAL / f"{sha[:16]}_{PROMPT_SIG}.json"
-    if f.exists(): return json.loads(f.read_text(encoding="utf-8"))
+    if f := _kept(sha, PROMPT_SIG): return json.loads(f.read_text(encoding="utf-8"))
     if live():
+        if not visitors.may_read(): raise base.Problem(429, "The public demo has read all the new pages it can today. The sample bills still work.", "limit")
         try: raw, sec = rb.ask(path, PROMPT)
         except Exception as e: raise ReadFailed(type(e).__name__) from e
         d = {"source": "patram", "model": os.environ.get("PATRAM_MODEL", "patram"), "raw": raw, "seconds": round(sec, 2)}
-        REAL.mkdir(parents=True, exist_ok=True); f.write_text(json.dumps(d, indent=1, ensure_ascii=False), encoding="utf-8")
-        return d
+        _keep(sha, PROMPT_SIG, d); return d
     p = PRETEND / f"{sha[:16]}.json"
     if p.exists(): return json.loads(p.read_text(encoding="utf-8"))
     raise NotConnected()
@@ -67,8 +71,7 @@ _busy = threading.Lock()                                                 # two o
 
 def saved_second(sha):
     """The enlarged second look at this page, if it was read before."""
-    f = REAL / f"{sha[:16]}_{closer.SIG}.json"
-    return closer.parse(p["raw"] for p in json.loads(f.read_text(encoding="utf-8"))["parts"]) if f.exists() else None
+    return closer.parse(p["raw"] for p in json.loads(f.read_text(encoding="utf-8"))["parts"]) if (f := _kept(sha, closer.SIG)) else None
 
 
 def second_look(path, sha, outlines):
@@ -82,6 +85,5 @@ def second_look(path, sha, outlines):
                 for i, s in enumerate(strips(im, {int(k): v for k, v in outlines.items()})):
                     f = pathlib.Path(d) / f"{i}.png"; s.save(f); raw, sec = rb.ask(f, closer.PROMPT); parts.append({"raw": raw, "seconds": round(sec, 2)})
         except Exception as e: raise ReadFailed(type(e).__name__) from e
-        REAL.mkdir(parents=True, exist_ok=True)
-        (REAL / f"{sha[:16]}_{closer.SIG}.json").write_text(json.dumps({"source": "patram", "model": os.environ.get("PATRAM_MODEL", "patram"), "parts": parts}, indent=1, ensure_ascii=False), encoding="utf-8")
+        _keep(sha, closer.SIG, {"source": "patram", "model": os.environ.get("PATRAM_MODEL", "patram"), "parts": parts})
         return closer.parse(p["raw"] for p in parts)

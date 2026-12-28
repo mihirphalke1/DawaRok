@@ -1,7 +1,7 @@
 """The failed list in use, and which lots match it. The matching rules themselves are in common.py and are not repeated here."""
 import csv
 from common import LOOKALIKE, check_row, clean_batch, month_year, split_batches
-from . import base
+from . import base, visitors
 from .evidence import show_month
 
 COLS = ("product", "brand", "batch", "expiry", "maker", "reason", "month")
@@ -49,9 +49,12 @@ def build(db):
 
 def current(db):
     """The list in use. Code that is changing the list must call build() instead, because its change may still be undone."""
-    v = db.execute("SELECT id, loaded_at FROM list_versions ORDER BY id DESC LIMIT 1").fetchone(); key = (str(base.DATA), *(v or ()))
+    v = db.execute("SELECT id, loaded_at FROM list_versions ORDER BY id DESC LIMIT 1").fetchone(); v = tuple(v or ()); key = ("" if visitors.ON and visitors.same_list(v) else str(base.data()), *v)
     f = _cache.get(key)
-    if f is None: f = build(db); _cache.clear(); _cache[key] = f
+    if f is None:
+        f = build(db)
+        while len(_cache) >= (6 if visitors.ON else 1): _cache.pop(next(iter(_cache)), None)
+        _cache[key] = f
     return f
 
 

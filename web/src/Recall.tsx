@@ -4,7 +4,7 @@ import { Decide } from "./Lot";
 import { Next } from "./icons";
 import { Batch, Failed, Files, Head, Loading, Section, Split } from "./ui";
 
-export function Recall() {
+export function Recall({ demo }: { demo: boolean }) {
   const [d, setD] = useState<Overview | null>(null);
   const [job, setJob] = useState<Job | null>(null);
   const [result, setResult] = useState<LoadResult | null>(null);
@@ -14,18 +14,19 @@ export function Recall() {
   const load = () => api<Overview>("/recall").then((o) => { setD(o); if (o.job.running) setJob(o.job); }).catch((e: ApiError) => setError(e.message));
   useEffect(() => { void load(); }, []);
   const running = !!job?.running;
+  const heard = (j: Job) => {
+    setJob(j);
+    if (j.running) return;
+    if (j.error) setError(j.error); else if (j.result) setResult(j.result);
+    void load(); dispatchEvent(new Event("changed"));
+  };
   useEffect(() => {
     if (!running) return;
-    const t = setInterval(() => api<Job>("/recall/cdsco").then((j) => {
-      setJob(j);
-      if (j.running) return;
-      if (j.error) setError(j.error); else if (j.result) setResult(j.result);
-      void load(); dispatchEvent(new Event("changed"));
-    }).catch((e: ApiError) => { setJob(null); setError(e.message); }), 1000);
+    const t = setInterval(() => api<Job>("/recall/cdsco").then(heard).catch((e: ApiError) => { setJob(null); setError(e.message); }), 1000);
     return () => clearInterval(t);
   }, [running]);
   const begin = () => { setError(null); setResult(null); };
-  const fetchList = () => { begin(); api<Job>("/recall/cdsco", "POST").then(setJob).catch((e: ApiError) => setError(e.message)); };
+  const fetchList = () => { begin(); setBusy(true); api<Job>("/recall/cdsco", "POST").then(heard).catch((e: ApiError) => setError(e.message)).finally(() => setBusy(false)); };
   const upload = async (f?: File) => {
     if (!f) return; begin(); setBusy(true); const b = new FormData(); b.append("file", f);
     try { setResult(await api<LoadResult>("/recall/file", "POST", b)); await load(); dispatchEvent(new Event("changed")); } catch (e) { setError((e as ApiError).message); } finally { setBusy(false); }
@@ -43,7 +44,7 @@ export function Recall() {
         <section aria-label="The failed list" className="sheet flex flex-wrap items-center justify-between gap-x-10 gap-y-5 p-5 sm:p-6">
           <dl className="grid grid-cols-2 gap-x-10 gap-y-4 sm:flex [&_dd]:text-2xl sm:[&_dd]:text-3xl"><div><dd className="text-3xl font-semibold">{l.up_to}</dd><dt className="mt-1 text-sm text-soft">newest month in {l.sample ? "this sample" : "your list"}</dt></div><div><dd className="text-3xl font-semibold">{count(l.batches)}</dd><dt className="mt-1 text-sm text-soft">failed batches since {l.since}</dt></div><div><dd className="text-3xl font-semibold">{count(d.lots)}</dd><dt className="mt-1 text-sm text-soft">batches you have received</dt></div></dl>
           <div className="flex flex-wrap gap-2">
-            <button type="button" className="btn btn-main min-h-14 grow px-6 sm:grow-0" disabled={running || busy} onClick={fetchList}>Get the newest list from CDSCO</button>
+            <button type="button" className="btn btn-main min-h-14 grow px-6 sm:grow-0" disabled={running || busy} onClick={fetchList}>{demo ? "Load the newest CDSCO list (saved copy)" : "Get the newest list from CDSCO"}</button>
             <button type="button" className="btn min-h-14 grow sm:grow-0" disabled={running || busy} onClick={() => file.current?.click()}>Load a list file</button>
             <input ref={file} type="file" accept=".csv,text/csv" className="hidden" onChange={(e) => { void upload(e.target.files?.[0]); e.target.value = ""; }} /></div>
           {running && <div role="status" className="w-full border-t border-line pt-4"><p className="font-semibold">Asking the CDSCO website{total ? `: month ${Math.min(done + 1, total)} of ${total}` : ""}</p>
