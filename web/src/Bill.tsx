@@ -156,7 +156,7 @@ function Question({ d, bill, busy, act, place, paper }: { d: Doubt; bill: B; bus
   const row = bill.rows.find((r) => r.id === d.row_id);
   const settle = (values: Values | null) => act("/settle", "POST", { key: d.key, values });
   const missing = d.grp.startsWith("missing:") ? d.grp.slice(8) : null;
-  const what = d.grp === "qty" ? "quantity and price" : d.fields[0] ? NAME[d.fields[0]].toLowerCase() : { doc_type: "Kind of page", incomplete: "Rows may be missing" }[d.grp] ?? (missing ? "Missing row" : "Repeated number");
+  const what = d.grp === "qty" ? "quantity and price" : d.fields[0] ? NAME[d.fields[0]].toLowerCase() : { doc_type: "Kind of page", incomplete: "Rows may be missing", unseen: "Check the batch numbers" }[d.grp] ?? (missing ? "Missing row" : "Repeated number");
   const listed = row?.list.listed_as;
   const field = d.fields[0] as Cell | undefined, bigger = row && d.fields.length === 1 ? d.reasons.find((r) => r.kind === "closer")?.text.match(/“(.+)”/)?.[1] : undefined;      // what the enlarged rows say
   const plain = (label: string, main = true) => <button type="button" className={`btn ${main ? "btn-main" : ""}`} disabled={busy} onClick={() => void settle(null)}>{label}</button>;
@@ -176,7 +176,7 @@ function Question({ d, bill, busy, act, place, paper }: { d: Doubt; bill: B; bus
           {(d.grp === "batch" || d.grp === "expiry") && <button type="button" className="btn" disabled={busy} onClick={() => void settle({ [d.grp]: "" })}>Not printed</button>}
           {d.grp === "total" && !bill.total && plain("No total printed", false)}
         </Cells>
-      ) : <div className="mt-4">{plain({ doc_type: "It is a purchase bill", incomplete: "All rows are here" }[d.grp] ?? "Both rows are correct")}</div>}
+      ) : <div className="mt-4">{plain({ doc_type: "It is a purchase bill", incomplete: "All rows are here", unseen: "I have compared them all" }[d.grp] ?? "Both rows are correct")}</div>}
     </Desk>
   );
 }

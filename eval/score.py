@@ -12,7 +12,8 @@ from app import closer, evidence as ev, lists, reader
 
 TODAY = datetime.date(2026, 12, 27)                                      # fixed, so the score is the same on any day
 CELLS, HEAD = ("product", "batch", "expiry", "qty", "rate", "amount"), ("distributor", "bill_no", "bill_date", "total")
-KINDS = {"unread": "blank", "maths": "maths", "serial": "maths", "expiry": "maths", "type": "maths", "list": "list", "name": "list", "twice": "twice", "closer": "zoom"}
+KINDS = {"unread": "blank", "maths": "maths", "serial": "maths", "expiry": "maths", "type": "maths", "list": "list", "name": "list", "twice": "twice", "closer": "zoom", "nodigit": "nodigit", "unseen": "unseen"}
+LATER = {"nodigit", "unseen"}                                            # checks added because of the first test. They are never counted in it
 # "fits" is a sum that is off by exactly a whole-percent discount, or a total that is off by exactly 5, 12 or 18% GST. The app asks about these too.
 MATHS = {"maths", "fits"}
 WAYS = [("Patram alone", {"blank"}), ("+ read twice", {"blank", "twice"}), ("+ bill maths and dates", {"blank", "twice", *MATHS}), ("+ failed list and medicine names", {"blank", "twice", "list", *MATHS}),
@@ -64,12 +65,15 @@ def fits(d, page, rows):
     return False
 
 
-def questions(page, second, zoom, check):
+def questions(page, second, zoom, check, later=False):
     """Every question about one page: [(kind, row index or None, fields, text)]. The app's own checks run unchanged."""
     rows = [{**r, "id": i, "confirmed": {}} for i, r in enumerate(page["rows"])]; bill = {**{h: page[h] for h in ("doc_type", *HEAD)}, "confirmed": {}}; out = []
-    for d in ev.find_doubts(bill, rows, page["complete"], check, TODAY, second=zoom or {}):
+    for d in ev.find_doubts(bill, rows, page["complete"], check, TODAY, second=zoom or {}, unseen=zoom == {}):
         f = d["fields"] or [d["grp"]]
-        for r in d["reasons"]: k = KINDS[r["kind"]]; out.append(("fits" if k == "maths" and fits(d, page, rows) else k, d["row_id"], tuple(f), r["text"]))
+        if d["grp"] == "unseen": later and out.extend(("unseen", i, ("batch",), d["reasons"][0]["text"]) for i in range(len(rows))); continue
+        for r in d["reasons"]:
+            k = KINDS[r["kind"]]
+            if later or k not in LATER: out.append(("fits" if k == "maths" and fits(d, page, rows) else k, d["row_id"], tuple(f), r["text"]))
     if second:
         for a, b in pair(rows, second["rows"]):
             if a is None: out.append(("twice", None, (f"missing:{number(b['sr'])}",), "Only the second read has this row"))
@@ -82,9 +86,9 @@ def questions(page, second, zoom, check):
     return out
 
 
-def score_page(name, truth, page, second, zoom, failed):
+def score_page(name, truth, page, second, zoom, failed, later=False):
     """One record per printed value, one per printed row, and any row that was never printed."""
-    qs = questions(page, second, zoom, failed.check); asked = collections.defaultdict(set)
+    qs = questions(page, second, zoom, failed.check, later); asked = collections.defaultdict(set)
     for kind, row, fields, _ in qs:
         for f in fields: asked[(row, f)].add(kind)
     for i, r in enumerate(page["rows"]):
@@ -133,7 +137,8 @@ class List(lists.FailedList):
     def __init__(self): super().__init__(lists.read_csv(lists.FULL), [{"source": "cdsco", "loaded_at": ""}]); self.keys = {r["key"] for r in self.rows}
 
 
-def score_set(which, folder=None, failed=None):
+def score_set(which, folder=None, failed=None, later=False):
+    """later: count the checks that were added after the first test."""
     import hashlib
     key = json.loads((ROOT / "bills" / f"eval_{which}" / "answers.json").read_text(encoding="utf-8")); folder = folder or f"eval_{which}"; failed = failed or List(); pages, sec = [], collections.defaultdict(list)
     for name, truth in key.items():
@@ -142,7 +147,7 @@ def score_set(which, folder=None, failed=None):
         if d["sha"] != hashlib.sha256((ROOT / "bills" / f"eval_{which}" / name).read_bytes()).hexdigest(): raise SystemExit(f"{name}: this reply is for a different picture")
         s, z = load(folder, "second", name), load(folder, "zoom", name)
         for k, x in (("first", d), ("second", s), ("zoom", z)): x and x["parts"] and sec[k].append(x["seconds"])
-        pages.append(score_page(name, truth, reader.parse_page(d["parts"][0]["raw"]), s and reader.parse_page(s["parts"][0]["raw"]), closer.parse([x["raw"] for x in z["parts"]]) if z else None, failed))
+        pages.append(score_page(name, truth, reader.parse_page(d["parts"][0]["raw"]), s and reader.parse_page(s["parts"][0]["raw"]), closer.parse([x["raw"] for x in z["parts"]]) if z else None, failed, later))
     return pages, sec, len(key)
 
 

@@ -13,7 +13,7 @@
 ## What was tested
 - **Our pages:** 36 pages, 311 medicine rows, 2010 printed values, 50 failed batches. Every page is a different synthetic bill, drawn by `eval/make_pages.py`, in six layouts that were not used for practice. A third are fair phone photos, a third poor, a third bad: folded, faded, tilted, ticked and stamped. The failed batches are real entries from the CDSCO list.
 - **The model:** `bharatgenai/Patram1.5-7B`, revision `02bef1fe7f87`, full weights in 16-bit (fp16) on 2 × Tesla T4, and 4-bit (NF4) on one Tesla T4, with the picture part and the last layer kept in 16-bit. Transformers 4.57.6, torch 2.11.0+cu130, no sampling.
-- **Frozen first:** every rule, prompt and page was fingerprinted at 2026-12-27T19:04:09+05:30, before any test page was read. Each page was read once per method. Nothing has changed since.
+- **Frozen first:** every rule, prompt and page was fingerprinted at 2026-12-27T19:04:09+05:30, before any test page was read. Each page was read once per method. Changed since then: `app/evidence.py`, `eval/score.py`.
 - **The 95% intervals** resample whole pages, because mistakes on one page tend to come together.
 
 ## How well Patram reads

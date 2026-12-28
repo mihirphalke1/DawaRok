@@ -4,7 +4,7 @@ A doubt is one question about one group of cells. It always carries the evidence
 Nothing here rejects a bill: discounts, GST and free strips can break the sums, so a person may keep any value."""
 import datetime, re
 from decimal import Decimal, InvalidOperation
-from common import month_year
+from common import clean_batch, month_year
 from . import closer
 from .names import near_known
 
@@ -53,7 +53,7 @@ def row_doubts(r, check, today, seen=frozenset(), second={}):
     if r["batch"] != "":                                    # '' means a person said none is printed
         status, why, _ = check(r)
         if status == "UNREAD": add("batch", ("unread", "Batch number could not be read"))
-        else: add("batch", *([("list", why)] if status == "CHECK" else []), *closer.reasons(r, "batch", second))
+        else: add("batch", *([("list", why)] if status == "CHECK" else []), *([("nodigit", f"“{r['batch']}” has no digit in it. Batch numbers nearly always do, so this may be the maker's code")] if not re.search(r"\d", clean_batch(r["batch"])) else []), *closer.reasons(r, "batch", second))
     if r["expiry"] != "":
         ym = month_year(r["expiry"])
         if r["expiry"] is None: add("expiry", ("unread", "Expiry could not be read"))
@@ -79,7 +79,8 @@ def missing_serials(rows):
     return [n for n in range(1 if min(s) <= 3 else min(s), max(s) + 1) if n not in s]
 
 
-def bill_doubts(bill, rows, complete, today, second={}):
+def bill_doubts(bill, rows, complete, today, second={}, unseen=False):
+    """unseen: Patram read the page, but its rows could not be found and enlarged, so nothing stands behind the first read."""
     out = []
     def add(grp, kind, text, fields=(), sig=""): out.append(_d(None, grp, [(kind, text)], fields, f"{sig}|{text}"))
     if bill["doc_type"] not in (None, "", "purchase_bill"): add("doc_type", "type", "This page does not look like a purchase bill")
@@ -90,6 +91,7 @@ def bill_doubts(bill, rows, complete, today, second={}):
         if d is None: add("bill_date", "expiry", f"“{bill['bill_date']}” is not a date", ("bill_date",))
         elif d > today: add("bill_date", "expiry", "The bill date is in the future", ("bill_date",))
     if not complete: add("incomplete", "unread", "The reply was cut off. Rows at the end may be missing")
+    if unseen: add("unseen", "unseen", "The app could not find the rows to enlarge them, so there was no second look at this page. Compare every batch number with the paper")
     for n in missing_serials(rows): add(f"missing:{n}", "serial", f"Row {n} was not read. The numbering skips it")
     s = serials(rows)
     for n in sorted(n for n in second if s and n > max(s)): add(f"missing:{n}", "closer", f"Row {n} was not read at first. It shows in the enlarged rows")
@@ -102,8 +104,8 @@ def bill_doubts(bill, rows, complete, today, second={}):
     return out
 
 
-def find_doubts(bill, rows, complete, check, today=None, seen=frozenset(), second={}):
+def find_doubts(bill, rows, complete, check, today=None, seen=frozenset(), second={}, unseen=False):
     """All doubts still open, rows first, then questions about the whole bill."""
     today = today or datetime.date.today(); out = []
     for r in rows: out += [d for d in row_doubts(r, check, today, seen, second) if r["confirmed"].get(d["grp"]) != d["sig"]]
-    return out + [d for d in bill_doubts(bill, rows, complete, today, second) if bill["confirmed"].get(d["grp"]) != d["sig"]]
+    return out + [d for d in bill_doubts(bill, rows, complete, today, second, unseen) if bill["confirmed"].get(d["grp"]) != d["sig"]]

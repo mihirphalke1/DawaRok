@@ -86,7 +86,8 @@ def seen_words(db):
     return frozenset(w for (p,) in db.execute("SELECT DISTINCT product FROM lots") for w in names.words(p))
 
 
-def doubts(db, b, rows): return ev.find_doubts(b, rows, b["complete"], lists.current(db).check, seen=seen_words(db), second=b["second"])
+def unseen(b): return b["source"] == "patram" and b["second_state"] in ("none", "done") and not b["second"]      # no second look was possible
+def doubts(db, b, rows): return ev.find_doubts(b, rows, b["complete"], lists.current(db).check, seen=seen_words(db), second=b["second"], unseen=unseen(b))
 
 
 def value_of(b, rows, d):
@@ -164,7 +165,7 @@ def _confirm(db, bid, row_id, grps, before):
     A value a person has just typed can hold a slip too. If it still looks wrong, it is asked about once more, not accepted in silence."""
     b, rows = load(db, bid); r = next((r for r in rows if r["id"] == row_id), None); target = b if row_id is None else r
     t = {**target, "confirmed": {}}; today = datetime.date.today()
-    found = ev.bill_doubts(t, rows, b["complete"], today, b["second"]) if row_id is None else ev.row_doubts(t, lists.current(db).check, today, seen_words(db), b["second"])
+    found = ev.bill_doubts(t, rows, b["complete"], today, b["second"], unseen(b)) if row_id is None else ev.row_doubts(t, lists.current(db).check, today, seen_words(db), b["second"])
     slip = lambda d: any(x["kind"] != "unread" for x in d["reasons"]) and any(before.get(f) != target[f] for f in d["fields"])
     c = {**target["confirmed"], **{d["grp"]: d["sig"] for d in found if d["grp"] in grps and not slip(d)}}
     db.execute(f"UPDATE {'bills' if row_id is None else 'bill_rows'} SET confirmed = ? WHERE id = ?", (json.dumps(c, ensure_ascii=False), target["id"]))
