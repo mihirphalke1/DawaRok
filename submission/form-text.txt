@@ -1,0 +1,45 @@
+TOPIC
+Dawa Rok: a medicine stock register that fills itself from paper bills, and finds failed medicines after they reach the ward
+
+TRACK
+Track 4, Built for Bharat
+
+ONE LINE
+Photograph a purchase bill. Patram 1.5 reads it, Python checks it, and every batch is matched against the government's list of failed medicines, now and each time a new list comes out.
+
+
+DESCRIPTION
+
+The problem
+Every month India's drug regulator, CDSCO, lists medicine batches that failed testing. September to November 2026 added about 960. A small hospital store or chemist has its batch numbers only on paper purchase bills, so checking each new list by hand is not realistic. The list also comes late: a failed batch may already be in a ward.
+
+The product
+Dawa Rok is a stock register for small hospital stores and chemists. The storekeeper photographs a bill and answers only the doubtful values, each shown beside its strip of paper. The bill is then in stock. When a new government list comes out, every batch ever received is checked again. The app shows which failed batches were bought, which wards have them, and which distributor and bill they came from. It also covers stock search, issue to wards, expiry, return notes, pack scanning, shelf labels, WhatsApp hold notices that a person sends, and Excel export. It works on a phone and a computer.
+
+How Patram 1.5 is used
+Patram does all the reading. Python makes every decision. Patram reads the whole page into rows, with no template for any distributor. The app then cuts out the rows, straightens and enlarges them, and Patram reads them again without being told its first answer. Patram is never asked how sure it is. Doubt comes from evidence: two reads that differ, sums that do not add up, impossible dates, and names or batches that are almost a known one. A person settles each doubt. The app never calls a medicine safe. Patram is self-hosted, so bills stay on machines the store chooses.
+
+Results
+We froze the rules, prompts and pages before reading any test page, and read each page once. The baseline is Patram alone.
+- First test, 36 synthetic bills, 2,010 values, full weights: wrong values accepted fell from 11.4% to 3.6%, and missed failed batches from 11 of 50 to 5.
+- Second test, 36 new bills, 2,064 values, 4-bit: wrong values accepted fell from 7.6% to 1.5%, and missed failed batches from 9 of 49 to 1.
+- No good batch was stopped, out of 532.
+- Public benchmark, 50 CORD v2 receipts: 95.7% of totals and 97.6% of prices right.
+- In 4-bit on one T4 GPU: 57 seconds a page, 1.06 pages a minute, $5.52 per 1,000 pages, against $15.30 for the full weights, with no clear difference in mistakes.
+One script, eval/run.py, prints every result again with no GPU and no key.
+
+What it cannot do yet
+The test bills are synthetic, and no store has used the app yet. It asks about 16 to 19% of values, and more than half of those were right. One failed batch still got through in the second test. Every mistake is listed in the repository.
+
+Next
+Ten real bills with written permission, one store for a month, and fewer needless questions about discounts and GST.
+
+Built with
+Patram 1.5 7B (self-hosted, 4-bit), Python, FastAPI, SQLite, React, TypeScript, Tailwind, Docker.
+
+Repository
+https://github.com/mihirphalke1/DawaRok
+
+
+SHORT DESCRIPTION (if the form has a small limit)
+Dawa Rok is a medicine stock register for small hospital stores and chemists. Photograph a paper purchase bill, and Patram 1.5 reads it. Python checks every value and asks a person only about the doubtful ones, beside the strip of paper. Every batch is then checked against the government's list of failed medicines, and again when a new list comes out, so the app can show which wards have a failed batch. On 36 new synthetic bills, missed failed batches fell from 9 of 49 to 1. Patram runs self-hosted in 4-bit on one small GPU, at $5.52 per 1,000 pages.

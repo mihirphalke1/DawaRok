@@ -59,4 +59,4 @@ On the second test, 4-bit took 63 s a page ($6.11). Cost is at $0.35 per T4 hour
 ## What it cannot do yet
 The bills are synthetic: real ones bring handwriting, carbon copies and thermal print. No store has used it yet. More than half of its questions are about values that were right. There is no login. The pack scanner has not met real packs. Next: ten real bills with permission, one store for a month, and fewer needless questions on discounts and GST.
 
-**Check it yourself:** every reply behind these tables is in the repository, and one command rebuilds each table with no GPU and no key. Every value Patram got wrong is listed, with what caught it or that nothing did.
+**Check it yourself:** every reply behind these tables is in the repository, and `eval/run.py` prints every table again with no GPU and no key. Every value Patram got wrong is listed, with what caught it or that nothing did.

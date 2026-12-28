@@ -94,10 +94,9 @@ After both tests we fixed one more thing they showed: every wrong distributor na
 
 Every table, accuracy for each field, and **every value Patram got wrong** are in [RESULTS.md](RESULTS.md) and [RESULTS_2.md](RESULTS_2.md).
 
-Everything can be rebuilt from the saved replies, with no GPU and no key:
+One script scores the saved replies again and prints every result, with no GPU and no key:
 ```bash
-.venv/bin/python eval/write_results.py        # RESULTS.md
-.venv/bin/python eval/second_test.py          # RESULTS_2.md
+.venv/bin/python eval/run.py
 ```
 To read the pages again on Kaggle's free GPUs, see `kaggle/eval_pages.ipynb` and `kaggle/pack.py`.
 
@@ -116,7 +115,8 @@ To read the pages again on Kaggle's free GPUs, see `kaggle/eval_pages.ipynb` and
 | `serve/` | runs Patram 1.5 on your own GPU |
 | `eval/` | the tests: how pages are drawn, frozen and scored |
 | `bills/`, `reads/` | synthetic bills, and every reply behind the test results |
-| `docs/` | [how it works in detail](docs/DETAILS.md), [the two-page write-up](docs/WRITEUP.md) |
+| `submission/` | the presentation, video, write-up, technical overview and snapshots |
+| `docs/` | [technical overview](docs/TECHNICAL.md), [how to run it](docs/HOW_TO_RUN.md), [every detail](docs/DETAILS.md), [the two-page write-up](docs/WRITEUP.md) |
 
 Tests: `.venv/bin/python -m pytest tests`
 
