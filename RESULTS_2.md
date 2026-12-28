@@ -6,7 +6,7 @@ The first test ([RESULTS.md](RESULTS.md)) found two faults in the app, and both 
 
 Pages that have been seen cannot prove a fix, so these are new: 36 pages, 320 medicine rows, 2,064 printed values, 49 failed batches, in six new layouts with other medicines, drawn by `eval/second_pages.py`.
 Three layouts have a maker column, against one in the first test, and two of the ten maker codes contain a digit, which the new check cannot notice.
-Rules and pages were fingerprinted at 2026-12-28T14:06:07+05:30, before any page was read. Changed since then: `app/lists.py`, `app/reader.py`, `eval/second_test.py`.
+Rules and pages were fingerprinted at 2026-12-28T14:06:07+05:30, before any page was read. Changed since then: `app/lists.py`, `app/reader.py`, `eval/after.py`, `eval/second_test.py`.
 Read once with `bharatgenai/Patram1.5-7B` in 4-bit (NF4) on one Tesla T4. The full weights were not run on these pages.
 
 | Way of checking | Wrong values accepted | 95% interval | of which batch numbers | Values sent to a person | Questions on right values | Failed batches missed | 95% interval | Good batches stopped |
@@ -26,7 +26,7 @@ Pages where the rows could not be found: test2_009. Time for the app's read and 
 - **Bad photos are the problem.** 21 of the 30 mistakes nobody was asked about are on the 12 bad pages, and only 2 are on the 12 fair ones. Half of the 30 are batch numbers, mostly look-alikes such as O for 0.
 - **A third fault, fixed after this test.** Every wrong distributor name in both tests was the buyer's name, and nobody was asked. The register now asks once about each distributor it has never bought from (`app/store.py`). That is not in these tables, and it is not tested on new pages.
 - These pages were easier for Patram than those of the first test, so the two tables should not be read as an improvement from one to the other.
-- **What changed after the freeze.** `app/lists.py` and `app/reader.py` changed only for the public demo: where files are kept, and remembering an answer instead of working it out again. `eval/second_test.py` gained only the line that adds this section. The frozen version (commit `976cb73`) gives the same tables from the same replies.
+- **What changed after the freeze.** `app/lists.py` and `app/reader.py` changed only for the public demo: where files are kept, and remembering an answer instead of working it out again. `eval/second_test.py` gained only the line that adds this section. `eval/after.py` now reads the columns Patram was not asked for from `eval/hidden.json`, because drawing them again needed the fonts of a Mac, and scoring stopped on other computers. The frozen version (commit `976cb73`) gives the same tables from the same replies.
 
 ## Failed batches the app still missed
 | Page | Kind | Row | Printed | Patram read | What went wrong |

@@ -57,3 +57,10 @@ def test_causes_are_told_apart():
 def test_drawing_the_pages_again_gives_the_same_answers():
     import after
     assert len(after.hidden("test")) == 36 and len(after.hidden("practice")) == 8
+
+
+@pytest.mark.skipif(not pathlib.Path("/System/Library/Fonts/Supplemental/Arial Narrow.ttf").exists(), reason="drawing the pages again needs the fonts of a Mac")
+@pytest.mark.parametrize("which", ["practice", "test", "test2"])
+def test_kept_columns_are_the_drawn_ones(which):
+    import after
+    assert {p: {n: {k: v for k, v in x.items() if k != "row"} for n, x in rows.items()} for p, rows in after.hidden(which).items()} == after.redraw(which)

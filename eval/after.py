@@ -1,24 +1,32 @@
 """Looks taken after the test, to explain the mistakes. Nothing here changes a frozen number.
   python eval/after.py"""
-import random, re
+import json, random, re
 import make_pages as m, report as r, score as s
 from common import LOOKALIKE, clean_batch
 
+HIDDEN = s.ROOT / "eval/hidden.json"
 APP = next(w for n, w in s.ALONE if n.startswith("the app:")); BARE = next(w for n, w in s.ALONE if n.startswith("the app without")); LADDER = dict(s.WAYS)
 fold = lambda x: clean_batch(x).translate(LOOKALIKE)
 num = lambda x: re.sub(r"[^0-9.]", "", str(x or "")).rstrip("0").rstrip(".")
 
 
-def hidden(which="test"):
-    """The columns Patram was not asked for (MRP, maker), drawn again from the same seeds. The rest must match the answer key exactly."""
-    import json
+def redraw(which):
+    """Draw the columns Patram was not asked for (MRP, maker) again from the same seeds. The rest must match the answer key exactly.
+    Only on a Mac: which medicines fit on a bill depends on its fonts."""
+    if which == "test2": import second_pages
     c = m.SETS[which]; key = json.loads((m.ROOT / f"bills/eval_{which}/answers.json").read_text(encoding="utf-8")); out = {}
     failed = [x for x in m.load_failed(m.ROOT / "data/failed_batches.csv") if x["exp"] and x["exp"] >= (2027, 1) and 5 <= len(x["key"]) <= 12 and 8 < len(x["product"]) < 60 and sum(ch in m.SWAP for ch in x["key"]) > 1 and x["product"].isascii()]
     for n in range(c["pages"]):
         rows = m.make_rows(random.Random(f"{c['seed']}-{n}"), which, m.LAYOUTS[c["layouts"][n % len(c["layouts"])]], failed); name = f"{which}_{n + 1:03d}.jpg"
         assert [{k: v for k, v in x.items() if k != "_"} for x in rows] == key[name]["rows"], name
-        shown = {col[0] for col in m.LAYOUTS[key[name]["layout"]]["cols"]}; out[name] = {str(x["sr"]): {**{k: v for k, v in x["_"].items() if k in shown}, "row": x} for x in rows}
+        shown = {col[0] for col in m.LAYOUTS[key[name]["layout"]]["cols"]}; out[name] = {str(x["sr"]): {k: v for k, v in x["_"].items() if k in shown} for x in rows}
     return out
+
+
+def hidden(which="test"):
+    """Those columns as kept in hidden.json, so that scoring runs on any computer. A test compares the file with redraw()."""
+    key = json.loads((m.ROOT / f"bills/eval_{which}/answers.json").read_text(encoding="utf-8")); kept = json.loads(HIDDEN.read_text(encoding="utf-8"))[which]
+    return {page: {str(x["sr"]): {**kept[page][str(x["sr"])], "row": x} for x in v["rows"]} for page, v in key.items()}
 
 
 def cause(v, page, H):
