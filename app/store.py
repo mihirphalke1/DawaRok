@@ -12,8 +12,8 @@ KINDS = {"JPEG": "jpg", "PNG": "png", "WEBP": "webp"}
 
 @functools.lru_cache(1)
 def samples():
-    """The synthetic bills anyone can try. practice/ holds one bill that the practice store has never seen."""
-    return {hashlib.sha256(p.read_bytes()).hexdigest(): p for d in ("practice", "eval_practice", "dev") for p in sorted((ROOT / "bills" / d).iterdir()) if p.suffix in (".png", ".jpg")}
+    """The synthetic bills anyone can try. practice/ holds one bill that the practice store has never seen. A store may delete them all."""
+    return {hashlib.sha256(p.read_bytes()).hexdigest(): p for d in ("practice", "eval_practice", "dev") if (ROOT / "bills" / d).is_dir() for p in sorted((ROOT / "bills" / d).iterdir()) if p.suffix in (".png", ".jpg")}
 
 
 @functools.lru_cache(1)

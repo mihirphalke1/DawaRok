@@ -122,6 +122,14 @@ def test_live_patram_is_used_once_and_never_mixed_with_pretend(db, page, monkeyp
     with pytest.raises(store.Problem) as e: store.add_page(db, page("bill002_clean"))
     assert e.value.code == "read_failed"                                      # a pretend reply exists for this page, and must not be used
 
+def test_a_store_may_delete_the_sample_bills(db, page, monkeypatch, tmp_path):
+    raw = json.dumps({"doc_type": "purchase_bill", "distributor": "New Seller", "rows": [{"sr": "1", "product": "Cetirizine Tablets 10mg", "batch": "AB123", "expiry": "08/2028", "qty": "10", "rate": "2.00", "amount": "20.00"}], "total": "20.00"})
+    monkeypatch.setattr(reader, "live", lambda: True); monkeypatch.setattr(reader.rb, "ask", lambda *a, **k: (raw, 1.0))
+    photo = page("bill002_clean"); monkeypatch.setattr(store, "ROOT", tmp_path); store.samples.cache_clear()
+    try: b = store.add_page(db, photo); assert b["source"] == "patram" and len(b["rows"]) == 1 and store.list_samples(db) == []
+    finally: store.samples.cache_clear()
+
+
 def test_a_typed_slip_is_asked_about_once_more(db, page):
     """Typing 2820 for 20 must not reach stock in silence. Saying it is printed like that is still allowed."""
     b = store.add_page(db, page("bill001_dirty")); row = lambda b, sr: next(r for r in b["rows"] if r["sr"] == sr); find = lambda b, k: next((d for d in b["doubts"] if d["sr"] and f"{d['sr']}:{d['grp']}" == k), None)
