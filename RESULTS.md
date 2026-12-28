@@ -13,7 +13,7 @@
 ## What was tested
 - **Our pages:** 36 pages, 311 medicine rows, 2010 printed values, 50 failed batches. Every page is a different synthetic bill, drawn by `eval/make_pages.py`, in six layouts that were not used for practice. A third are fair phone photos, a third poor, a third bad: folded, faded, tilted, ticked and stamped. The failed batches are real entries from the CDSCO list.
 - **The model:** `bharatgenai/Patram1.5-7B`, revision `02bef1fe7f87`, full weights in 16-bit (fp16) on 2 × Tesla T4, and 4-bit (NF4) on one Tesla T4, with the picture part and the last layer kept in 16-bit. Transformers 4.57.6, torch 2.11.0+cu130, no sampling.
-- **Frozen first:** every rule, prompt and page was fingerprinted at 2026-12-27T19:04:09+05:30, before any test page was read. Each page was read once per method. Changed since then: `app/evidence.py`, `eval/score.py`.
+- **Frozen first:** every rule, prompt and page was fingerprinted at 2026-12-27T19:04:09+05:30, before any test page was read. Each page was read once per method. Changed since then: `app/evidence.py`, `app/lists.py`, `app/reader.py`, `eval/score.py`.
 - **The 95% intervals** resample whole pages, because mistakes on one page tend to come together.
 
 ## How well Patram reads
@@ -165,6 +165,7 @@ The first 50 receipts of the test split of [CORD v2](https://huggingface.co/data
 - **Failed batches are few.** With 50 on the test pages, missing none would still leave room for a few in a hundred.
 - **QR codes are not in these numbers.** The reader was tested on codes we made ourselves, not on real packs.
 - **A list match is not a safety check.** A batch that is not on the list has only not been listed.
+- **What changed after this test.** `app/evidence.py` and `eval/score.py` gained two fixes, which are switched off in these tables. `app/lists.py` and `app/reader.py` changed only for the public demo: where files are kept, and remembering an answer instead of working it out again. The tables come out the same. Whether the fixes hold on new pages is in [RESULTS_2.md](RESULTS_2.md).
 
 ## Every value Patram got wrong on our pages, full weights
 | Page | Kind | Value | Printed | Patram read | Raised by |

@@ -1,0 +1,7 @@
+# The public demo on Render. In Render: New, Blueprint, choose this repository. Nothing else to fill in.
+services:
+  - type: web
+    name: dawa-rok
+    runtime: docker
+    plan: free
+    healthCheckPath: /

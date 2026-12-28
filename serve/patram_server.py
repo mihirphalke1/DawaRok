@@ -1,6 +1,6 @@
 """Run Patram 1.5 on your own GPU, at an address the app can use.
   pip install -r serve/requirements.txt
-  huggingface-cli login                                   after accepting the terms on the bharatgenai/Patram1.5-7B page
+  hf auth login                                           after accepting the terms on the bharatgenai/Patram1.5-7B page
   python serve/patram_server.py --port 8100               4-bit, one 16 GB GPU
   python serve/patram_server.py --port 8100 --full        full weights, 24 GB or two 16 GB GPUs
 Then start the app with PATRAM_API_URL=http://<this machine>:8100/v1

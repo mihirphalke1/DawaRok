@@ -1,7 +1,7 @@
 """Load a new failed list, recheck everything ever received, and record what a person decides."""
 import csv, importlib.util, io, threading
 from common import month_year, split_batches
-from . import base, lists, stock
+from . import base, lists, stock, visitors
 from .base import Problem, tx
 
 _spec = importlib.util.spec_from_file_location("get_list", base.ROOT / "1_get_list.py")
@@ -41,7 +41,7 @@ def start_cdsco():
 
 def saved_cdsco(db):
     """The public demo does not send visitors to the CDSCO site. It loads the copy of the full list that is saved in this project."""
-    return {"running": False, "result": load_rows(db, "CDSCO list, saved copy", "cdsco", lists.read_csv(lists.FULL)), "missed": []}
+    return {"running": False, "result": load_rows(db, "CDSCO list, saved copy", "cdsco", visitors.once("saved list", lambda: lists.read_csv(lists.FULL))), "missed": []}
 
 
 def _cdsco():

@@ -43,13 +43,14 @@ class FailedList:
         return out
 
 
-def build(db):
+def build(db): return visitors.shared(db, lambda: _build(db))
+def _build(db):
     return FailedList([dict(r) for r in db.execute(f"SELECT {', '.join(COLS)}, version_id FROM failed_rows ORDER BY id")], [dict(r) for r in db.execute("SELECT * FROM list_versions ORDER BY id")])
 
 
 def current(db):
     """The list in use. Code that is changing the list must call build() instead, because its change may still be undone."""
-    v = db.execute("SELECT id, loaded_at FROM list_versions ORDER BY id DESC LIMIT 1").fetchone(); key = visitors.shared_list(db) or (str(base.data()), *(v or ()))
+    v = db.execute("SELECT id, loaded_at FROM list_versions ORDER BY id DESC LIMIT 1").fetchone(); key = (str(base.data()), *(v or ()))
     f = _cache.get(key)
     if f is None:
         f = build(db)

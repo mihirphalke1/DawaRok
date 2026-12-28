@@ -17,3 +17,4 @@
 - **Failed batches are few.** With 50 on the test pages, missing none would still leave room for a few in a hundred.
 - **QR codes are not in these numbers.** The reader was tested on codes we made ourselves, not on real packs.
 - **A list match is not a safety check.** A batch that is not on the list has only not been listed.
+- **What changed after this test.** `app/evidence.py` and `eval/score.py` gained two fixes, which are switched off in these tables. `app/lists.py` and `app/reader.py` changed only for the public demo: where files are kept, and remembering an answer instead of working it out again. The tables come out the same. Whether the fixes hold on new pages is in [RESULTS_2.md](RESULTS_2.md).

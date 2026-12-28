@@ -1,8 +1,9 @@
-"""Make the folder for a free Hugging Face Space that runs the public demo. It holds only what the demo needs: no test pages, no keys.
+"""Make the folder for a Hugging Face Space that runs the public demo. It holds only what the demo needs: no test pages, no keys.
+Hugging Face asks for a paid plan to run a Docker Space. render.yaml is the free way.
   python deploy/space.py <empty folder>
   hf auth login                                                        your own account
-  hf repo create <your name>/dawa-rok --repo-type space --space_sdk docker
-  hf upload <your name>/dawa-rok <folder> . --repo-type space"""
+  hf repos create <your name>/dawa-rok --type space --space-sdk docker
+  hf upload <your name>/dawa-rok <folder> . --type space"""
 import pathlib, shutil, subprocess, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PARTS = ["Dockerfile", ".dockerignore", "requirements.txt", "common.py", "1_get_list.py", "3_read_bills.py", "app", "data", "bills/dev", "bills/practice", "bills/eval_practice", "reads/app", "reads/pretend", "web"]

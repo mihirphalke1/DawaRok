@@ -27,6 +27,19 @@ def test_a_list_file_of_ones_own_is_never_shared(public):
     assert a.post("/api/recall/file", files={"file": ("mine.csv", f)}).json()["added"] == 1 and a.get("/api/status").json()["list"]["up_to"] == "Dec 2026" != b.get("/api/status").json()["list"]["up_to"]
     b.post("/api/recall/cdsco"); assert b.get("/api/find", params={"q": "ZZ99881"}).json()["listed"] == [] and len(a.get("/api/find", params={"q": "ZZ99881"}).json()["listed"]) == 1
 
+def test_a_shared_list_gives_the_same_answers(public):
+    c = base.connect(); own = lists._build(c); both = visitors.shared(c, lambda: lists._build(c)); assert type(both).__name__ == "SharedList" and both.info == own.info
+    for _ in range(2):
+        for r in own.rows[::9]:
+            for row in ({"batch": r["key"], "product": r["product"], "expiry": r["expiry"]}, {"batch": r["key"][:-1] + "Z", "product": r["product"], "expiry": ""}, {"batch": r["key"], "product": "Paracetamol", "expiry": None}):
+                assert both.check(row) == own.check(row) and both.matches(row) == own.matches(row)
+    c.close()
+
+def test_what_is_worked_out_once_survives_a_restart(public, tmp_path):
+    visitors.prepare(); n = len(visitors._done); assert n > 3 and (tmp_path / "done.pickle").exists() and not (tmp_path / "trial").exists()
+    visitors._done.clear(); lists._cache.clear(); visitors.prepare(); assert len(visitors._done) == n
+    a = public(); assert len(a.get("/api/bills").json()) == 5 and a.post("/api/samples/practice_bill001_clean").status_code == 200 and a.post("/api/recall/cdsco").json()["result"]["failed"] > 0 and len(visitors._done) == n
+
 def test_the_cookie(public):
     r = public().get("/api/status"); c = r.headers["set-cookie"]; assert r.json()["demo"] and "HttpOnly" in c and "SameSite=Lax" in c
     assert "SameSite=None; Partitioned" in public(base_url="https://x.example").get("/api/status").headers["set-cookie"]
