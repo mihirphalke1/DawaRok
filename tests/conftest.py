@@ -21,7 +21,7 @@ def demo_files(tmp_path_factory):
     """The demo store, built once. Each test gets its own copy."""
     from app import demo
     with pytest.MonkeyPatch.context() as m:
-        d = tmp_path_factory.mktemp("demo") / "data"; m.setattr(base, "DATA", d); m.setattr(lists, "FULL", d / "none.csv"); m.setattr(reader, "live", lambda: False)
+        d = tmp_path_factory.mktemp("demo") / "data"; m.setattr(base, "DATA", d); m.setattr(lists, "FULL", d / "none.csv"); m.setattr(reader, "REAL", d / "none"); m.setattr(reader, "live", lambda: False)
         c = base.connect(); demo.build(c); c.close()
     return d
 

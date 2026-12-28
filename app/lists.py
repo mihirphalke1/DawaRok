@@ -49,7 +49,7 @@ def build(db):
 
 def current(db):
     """The list in use. Code that is changing the list must call build() instead, because its change may still be undone."""
-    v = db.execute("SELECT id, loaded_at FROM list_versions ORDER BY id DESC LIMIT 1").fetchone(); v = tuple(v or ()); key = ("" if visitors.ON and visitors.same_list(v) else str(base.data()), *v)
+    v = db.execute("SELECT id, loaded_at FROM list_versions ORDER BY id DESC LIMIT 1").fetchone(); key = visitors.shared_list(db) or (str(base.data()), *(v or ()))
     f = _cache.get(key)
     if f is None:
         f = build(db)

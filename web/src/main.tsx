@@ -34,7 +34,7 @@ function App() {
   const waiting: Record<string, number> = { bills: day?.drafts.length ?? 0, recall: (day?.held.length ?? 0) + (day?.look.length ?? 0), expiry: day?.expired ?? 0 };
   const badge = (k: string, rail: boolean): ReactNode => waiting[k] ? <span className={`${rail ? "ml-auto" : k === "bills" ? "absolute -top-6 left-1/2 ml-3.5 ring-2 ring-card" : "absolute top-1 left-1/2 ml-1.5"} min-w-5 rounded-full px-1.5 text-center text-xs leading-5 font-semibold ${k === "recall" && day?.held.length ? "bg-stop text-white" : rail ? "bg-white/20" : "bg-ink text-white"}`}><span className="sr-only">, </span>{waiting[k]}<span className="sr-only"> waiting</span></span> : null;
   const again = () => void api("/demo/start-again", "POST").then(() => { location.hash = "/"; location.reload(); }).catch(() => {});
-  const practice = status?.demo ? <p className="text-sm">Public demo with synthetic bills. This copy is only yours and is deleted after a day. <button type="button" className="min-h-11 font-semibold underline underline-offset-4 lg:min-h-0" onClick={again}>Start again</button></p>
+  const practice = status?.demo ? <p className="flex items-center justify-center gap-3 text-sm lg:block"><span className="lg:hidden">Public demo. Bills are synthetic.</span><span className="hidden lg:inline">Public demo with synthetic bills. This copy is only yours and is deleted after a day. </span><button type="button" className="min-h-9 shrink-0 font-semibold underline underline-offset-4 lg:min-h-0" onClick={again}>Start again</button></p>
     : status?.synthetic && <p className="text-sm">Practice store. All bills and stock are synthetic.</p>;
   return (
     <div className="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)]">

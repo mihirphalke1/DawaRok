@@ -10,7 +10,7 @@ def public(demo_files, tmp_path, monkeypatch):
     """The public demo, with a practice store that is already built."""
     import shutil
     monkeypatch.setattr(base, "DATA", tmp_path); monkeypatch.setattr(lists, "FULL", lists.SAMPLE); monkeypatch.setattr(reader, "REAL", tmp_path / "real"); monkeypatch.setattr(reader, "live", lambda: False)
-    monkeypatch.setattr(visitors, "ON", True); shutil.copytree(demo_files, tmp_path / "seed"); (tmp_path / "seed/ready").touch(); lists._cache.clear(); visitors._sent.clear()
+    monkeypatch.setattr(visitors, "ON", True); shutil.copytree(demo_files, tmp_path / "seed"); (tmp_path / "seed/ready").touch(); lists._cache.clear(); visitors._sent.clear(); visitors._done.clear()
     yield lambda **k: TestClient(visitors.PerVisitor(app), **k)
     lists._cache.clear()
 
@@ -20,6 +20,12 @@ def test_visitors_never_share_a_store(public):
     assert a.post("/api/samples/practice_bill001_clean").status_code == 200 and len(a.get("/api/bills").json()) == 6 and len(b.get("/api/bills").json()) == 5
     assert a.post("/api/recall/cdsco").json()["result"]["failed"] > 0 and a.get("/api/recall").json()["list"]["up_to"] != b.get("/api/recall").json()["list"]["up_to"] and b.get("/api/today").json()["totals"] == before
     assert a.post("/api/demo/start-again").status_code == 204 and len(a.get("/api/bills").json()) == 5
+
+def test_a_list_file_of_ones_own_is_never_shared(public):
+    a, b = public(), public(); a.get("/api/status"); b.get("/api/status")
+    f = "product,brand,batch,expiry,maker,reason,month\nLoperamide Hydrochloride Tablets IP 2 mg,,ZZ99881,01/2029,X,Assay,DEC-2026\n"
+    assert a.post("/api/recall/file", files={"file": ("mine.csv", f)}).json()["added"] == 1 and a.get("/api/status").json()["list"]["up_to"] == "Dec 2026" != b.get("/api/status").json()["list"]["up_to"]
+    b.post("/api/recall/cdsco"); assert b.get("/api/find", params={"q": "ZZ99881"}).json()["listed"] == [] and len(a.get("/api/find", params={"q": "ZZ99881"}).json()["listed"]) == 1
 
 def test_the_cookie(public):
     r = public().get("/api/status"); c = r.headers["set-cookie"]; assert r.json()["demo"] and "HttpOnly" in c and "SameSite=Lax" in c

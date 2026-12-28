@@ -3,6 +3,7 @@ import pytest
 from common import clean_batch, clean_name, month_year
 from app import base, reader, stock, store
 from app.demo import answer as finish
+from app.pretend import HEAD
 
 EXPECT = {  # every question each page should raise: the planted mistakes, and batches one character from the failed list
     "bill001_clean": {"3:qty", "8:batch", "6:batch", "total"}, "bill001_dirty": {"3:qty", "8:batch", "6:batch", "11:expiry"},
@@ -24,14 +25,14 @@ def test_unsure_means_not_in_stock(db, page):
 def test_stock_equals_the_printed_bills(db, page, key):
     want = collections.Counter()
     for i in range(1, 6):
-        name = f"bill{i:03d}_clean"; truth = key[name + ".png"]; b = finish(db, store.add_page(db, page(name)), truth); store.save(db, b["id"])
+        name = f"bill{i:03d}_clean"; truth = key[name + ".png"]; b = finish(db, store.add_page(db, page(name)), truth, HEAD[name[:7]]); store.save(db, b["id"])
         for t in truth: want[(clean_name(t["product"]), clean_batch(t["batch"]), "%d-%02d" % month_year(t["expiry"]))] += t["qty"]
     got = {(clean_name(l["product"]), clean_batch(l["batch"]), l["expiry"]): l["left"] for l in stock.search(db)["lots"]}
     assert got == dict(want) and sum(got.values()) == sum(t["qty"] for i in range(1, 6) for t in key[f"bill{i:03d}_clean.png"])
     for l in stock.search(db)["lots"]: assert sum(s["qty"] for s in l["sources"]) == l["left"]       # every number opens its bill
 
 def test_failed_batches_go_on_hold_and_only_those(db, page, key):
-    for i in range(1, 6): n = f"bill{i:03d}_clean"; store.save(db, finish(db, store.add_page(db, page(n)), key[n + ".png"])["id"])
+    for i in range(1, 6): n = f"bill{i:03d}_clean"; store.save(db, finish(db, store.add_page(db, page(n)), key[n + ".png"], HEAD[n[:7]])["id"])
     held = {clean_batch(l["batch"]) for l in stock.search(db)["lots"] if l["state"] == "held"}
     assert held == {t["batch"] for i in range(1, 6) for t in key[f"bill{i:03d}_clean.png"] if t["failed"]}
 
@@ -50,7 +51,7 @@ def test_same_photo_opens_the_same_bill(db, page):
 
 def test_second_photo_of_a_saved_bill_is_stopped(db, page, key):
     store.save(db, store.add_page(db, page("bill005_clean"))["id"]); before = stock.search(db)
-    b = finish(db, store.add_page(db, page("bill005_dirty")), key["bill005_dirty.png"])
+    b = finish(db, store.add_page(db, page("bill005_dirty")), key["bill005_dirty.png"], HEAD["bill005"])
     with pytest.raises(store.Problem) as e: store.save(db, b["id"])
     assert e.value.code == "same_bill" and stock.search(db) == before
     store.save(db, b["id"], another_page=True); assert sum(l["left"] for l in stock.search(db)["lots"]) == 2 * sum(l["left"] for l in before["lots"])

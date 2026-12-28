@@ -66,8 +66,8 @@ def test_close_match_that_becomes_exact_goes_on_hold(demo):
     assert m["kind"] == "close"; recall.decide(demo, m["id"], "not_same", None); recall.load_file(demo, "b.csv", as_csv([row])); assert state(demo)["NON09"] == "held"
 
 def test_a_number_confirmed_on_the_bill_is_not_asked_again(db, page, key):
-    from app.demo import answer
-    b = answer(db, store.add_page(db, page("bill001_clean")), key["bill001_clean.png"]); store.save(db, b["id"]); assert state(db) == {}
+    from app.demo import answer; from app.pretend import HEAD
+    b = answer(db, store.add_page(db, page("bill001_clean")), key["bill001_clean.png"], HEAD["bill001"]); store.save(db, b["id"]); assert state(db) == {}
     assert [(r["failed_batch"], r["decision"]) for r in db.execute("SELECT * FROM recall_matches")] == [("S635001", "not_same")]
 
 @pytest.mark.parametrize("data", [b"", b"hello", b"a,b\n1,2\n", as_csv([]), as_csv([{**{c: "x" for c in lists.COLS}, "month": "soon"}]), as_csv([{**{c: "" for c in lists.COLS}, "month": "Oct-2026"}])])

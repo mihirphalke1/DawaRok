@@ -2,7 +2,7 @@
 import datetime, functools, hashlib, io, json, re
 from PIL import Image, UnidentifiedImageError
 from common import clean_batch, clean_name, month_year
-from . import base, evidence as ev, lists, names, reader
+from . import base, evidence as ev, lists, names, reader, visitors
 from .base import Problem, ROOT, tx
 from .lines import row_outlines
 
@@ -51,7 +51,7 @@ def add_page(db, data):
     except reader.ReadFailed as e: raise Problem(502, f"Patram did not answer ({e}). Your photo is fine. Try again.", "read_failed")
     page = reader.parse_page(got["raw"])
     if not page["rows"]: raise Problem(422, "No medicine rows were found on this page. Take the photo again with the whole table in view.", "no_rows")
-    nums = ev.serials(page["rows"]); outlines = row_outlines(f, max(nums)) if nums else {}
+    nums = ev.serials(page["rows"]); outlines = visitors.once((sha, max(nums)), lambda: row_outlines(f, max(nums))) if nums else {}
     second = reader.saved_second(sha) if got["source"] == "patram" else None      # pretend reads never get a real second look
     state = "done" if second is not None else "waiting" if got["source"] == "patram" and outlines and reader.live() else "none"
     with tx(db):

@@ -8,9 +8,9 @@ from app import closer, reader
 def pack(out):
     out = pathlib.Path(out); out.mkdir(parents=True, exist_ok=True)
     if any(out.iterdir()): raise SystemExit(f"{out} is not empty")
-    for f in ("eval/kaggle_go.py", "eval/kaggle_read.py", "eval/prompts.py", "eval/FROZEN.json", "app/lines.py"): shutil.copy(ROOT / f, out)
+    for f in ("eval/kaggle_go.py", "eval/kaggle_read.py", "eval/prompts.py", "eval/FROZEN.json", "eval/kaggle_second.py", "eval/FROZEN_2.json", "app/lines.py"): shutil.copy(ROOT / f, out)
     (out / "app_prompt.txt").write_text(reader.PROMPT, encoding="utf-8"); (out / "closer_prompt.txt").write_text(closer.PROMPT, encoding="utf-8")
-    for name in ("practice", "test"):
+    for name in ("practice", "test", "test2"):
         (out / name).mkdir()
         for p in sorted((ROOT / f"bills/eval_{name}").glob("*.jpg")): shutil.copy(p, out / name)
     return out
